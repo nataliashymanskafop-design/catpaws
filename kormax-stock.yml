@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-11-29 01:53">
+<yml_catalog date="2026-11-29 08:32">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -2482,8 +2482,8 @@
         <vendorCode>NPSC45671</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC45672" available="true">
@@ -2972,6 +2972,24 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
+      <offer id="NPSC47841" available="true">
+        <name>Nature's Protection Superior Care Dark Coat Grain Free Lamb&amp;Krill Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з темним забарвленням з ягням і крилем, 1,5 кг</name>
+        <vendorCode>NPSC47841</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC47852" available="true">
+        <name>Nature's Protection Superior Care Dark Coat Salmon&amp;Rice Junior All Sizes Сухий корм для юніорів усіх порід з темним забарвленням з лососем і рисом, 1,5 кг</name>
+        <vendorCode>NPSC47852</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
       <offer id="NPSC47908" available="true">
         <name>Вологий корм для стерилізованих котів з кроликом, куркою і журавлиною Nature's Protection Superior Care Sterilised Grain Free Adult Cats with Rabbit, Chicken Breast and Cranberries , 85 г</name>
         <vendorCode>NPSC47908</vendorCode>
@@ -3024,6 +3042,78 @@
         <categoryId>1</categoryId>
         <quantity_in_stock>4</quantity_in_stock>
         <stock>4</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48464" available="true">
+        <name>Nature's Protection Superior Care White Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з качкою, 1,5 кг</name>
+        <vendorCode>NPSC48464</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48465" available="true">
+        <name>Nature's Protection Superior Care White Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з качкою, 10 кг</name>
+        <vendorCode>NPSC48465</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48466" available="true">
+        <name>Nature's Protection Superior Care Red Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з рудим забарвленням з качкою, 1,5 кг</name>
+        <vendorCode>NPSC48466</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48467" available="true">
+        <name>Nature's Protection Superior Care Red Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з рудим забарвленням з качкою, 10 кг</name>
+        <vendorCode>NPSC48467</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48468" available="true">
+        <name>Nature's Protection Superior Care Dark Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з темним забарвленням з качкою, 1,5 кг</name>
+        <vendorCode>NPSC48468</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48469" available="true">
+        <name>Nature's Protection Superior Care Dark Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з темним забарвленням з качкою, 10 кг</name>
+        <vendorCode>NPSC48469</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48476" available="true">
+        <name>Nature's Protection Superior Care White Coat Grain Free Rabbit Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з кроликом, 1,5 кг</name>
+        <vendorCode>NPSC48476</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
+      </offer>
+      <offer id="NPSC48477" available="true">
+        <name>Nature's Protection Superior Care White Coat Grain Free Rabbit Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з кроликом, 10 кг</name>
+        <vendorCode>NPSC48477</vendorCode>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC70465-K2" available="false">

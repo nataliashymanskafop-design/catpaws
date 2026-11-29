@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T23:54:33Z",
-  "total": 1086,
+  "updatedAt": "2026-11-29T06:33:21Z",
+  "total": 1104,
   "data": [
     {
       "code": "1018100",
@@ -10755,6 +10755,34 @@
       "manufacture": null
     },
     {
+      "code": "58440",
+      "price": 1079,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "211483",
       "price": 1199,
       "old_price": null,
@@ -14172,8 +14200,8 @@
     },
     {
       "code": "024845",
-      "price": 3963,
-      "old_price": 4954,
+      "price": 4954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -14228,8 +14256,8 @@
     },
     {
       "code": "024945",
-      "price": 4029,
-      "old_price": 5036,
+      "price": 5036,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -14536,8 +14564,8 @@
     },
     {
       "code": "024645",
-      "price": 4210,
-      "old_price": 5262,
+      "price": 5262,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -14984,8 +15012,8 @@
     },
     {
       "code": "040690",
-      "price": 1879,
-      "old_price": 3131,
+      "price": 3131,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -15124,8 +15152,8 @@
     },
     {
       "code": "041390",
-      "price": 1706,
-      "old_price": 2843,
+      "price": 2843,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -15152,8 +15180,8 @@
     },
     {
       "code": "041290",
-      "price": 1715,
-      "old_price": 2858,
+      "price": 2858,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -15348,8 +15376,8 @@
     },
     {
       "code": "040790",
-      "price": 1726,
-      "old_price": 2876,
+      "price": 2876,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warehouses": [
@@ -15460,8 +15488,36 @@
     },
     {
       "code": "700297 - 2328",
-      "price": 1026,
-      "old_price": 1368,
+      "price": 1368,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "700197 - 1321",
+      "price": 1141,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -15488,8 +15544,8 @@
     },
     {
       "code": "700597 - 5329",
-      "price": 1316,
-      "old_price": 1755,
+      "price": 1755,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -15544,8 +15600,8 @@
     },
     {
       "code": "700097 - 0324",
-      "price": 1026,
-      "old_price": 1368,
+      "price": 1368,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -15600,8 +15656,8 @@
     },
     {
       "code": "700397 - 3325",
-      "price": 1026,
-      "old_price": 1368,
+      "price": 1368,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -16471,11 +16527,11 @@
       "price": 1019,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 5
         }
       ],
       "warranty_type": "no",
@@ -18792,8 +18848,8 @@
     },
     {
       "code": "1173",
-      "price": 2363,
-      "old_price": 2954,
+      "price": 2954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19016,8 +19072,8 @@
     },
     {
       "code": "1364",
-      "price": 2363,
-      "old_price": 2954,
+      "price": 2954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19072,8 +19128,8 @@
     },
     {
       "code": "1258",
-      "price": 2363,
-      "old_price": 2954,
+      "price": 2954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19128,8 +19184,8 @@
     },
     {
       "code": "1296",
-      "price": 2363,
-      "old_price": 2954,
+      "price": 2954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19156,8 +19212,8 @@
     },
     {
       "code": "1210",
-      "price": 2363,
-      "old_price": 2954,
+      "price": 2954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19212,8 +19268,8 @@
     },
     {
       "code": "1326",
-      "price": 2363,
-      "old_price": 2954,
+      "price": 2954,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19520,8 +19576,8 @@
     },
     {
       "code": "1517",
-      "price": 1025,
-      "old_price": 1281,
+      "price": 1281,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -19884,8 +19940,8 @@
     },
     {
       "code": "1159 H270300",
-      "price": 1689,
-      "old_price": 1987,
+      "price": 1987,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -20220,8 +20276,8 @@
     },
     {
       "code": "8760",
-      "price": 9204,
-      "old_price": 10828,
+      "price": 10828,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -20248,8 +20304,8 @@
     },
     {
       "code": "1061",
-      "price": 2274,
-      "old_price": 2675,
+      "price": 2675,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -20276,8 +20332,8 @@
     },
     {
       "code": "1078",
-      "price": 2274,
-      "old_price": 2675,
+      "price": 2675,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -20696,8 +20752,8 @@
     },
     {
       "code": "9789",
-      "price": 2543,
-      "old_price": 3391,
+      "price": 3391,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -20724,8 +20780,8 @@
     },
     {
       "code": "9279",
-      "price": 1973,
-      "old_price": 2631,
+      "price": 2631,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -20752,8 +20808,8 @@
     },
     {
       "code": "9316",
-      "price": 2875,
-      "old_price": 3833,
+      "price": 3833,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -20780,8 +20836,8 @@
     },
     {
       "code": "9118 SHGINKO300",
-      "price": 1411,
-      "old_price": 1881,
+      "price": 1881,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -21115,6 +21171,34 @@
       "manufacture": null
     },
     {
+      "code": "0396 BIFHC250",
+      "price": 1794,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "0099 SHAAL1000",
       "price": 1438,
       "old_price": null,
@@ -21256,8 +21340,8 @@
     },
     {
       "code": "8080 THERMOMILLE",
-      "price": 1019,
-      "old_price": 2038,
+      "price": 2038,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warehouses": [
@@ -21285,6 +21369,34 @@
     {
       "code": "6631 / 19395",
       "price": 1127,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "719// 31383/A",
+      "price": 1204,
       "old_price": null,
       "availability": true,
       "stock": 2,
@@ -21452,8 +21564,8 @@
     },
     {
       "code": "H1SH2MO3800HYKNN",
-      "price": 5171,
-      "old_price": 6464,
+      "price": 6464,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -21480,8 +21592,8 @@
     },
     {
       "code": "H1SH2VL3800HYKNN",
-      "price": 5171,
-      "old_price": 6464,
+      "price": 6464,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -21649,6 +21761,118 @@
     {
       "code": "H1SH2VL1500HYKNN",
       "price": 2977,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "H1SH1WH0500HYKNN",
+      "price": 1446,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "H1SH1BA0500HYKNN",
+      "price": 1446,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "H1SH1AL0500HYKNN",
+      "price": 1446,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "H1SH1AL0500NOKNN",
+      "price": 1442,
       "old_price": null,
       "availability": true,
       "stock": 2,
@@ -22040,8 +22264,8 @@
     },
     {
       "code": "H1SH1RT1500HYKNN",
-      "price": 2449,
-      "old_price": 4082,
+      "price": 4082,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -22208,8 +22432,8 @@
     },
     {
       "code": "H3PW1GC0100NOKNN",
-      "price": 2434,
-      "old_price": 3478,
+      "price": 3478,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -22664,6 +22888,202 @@
         {
           "id": "TERRAVET",
           "stock": 16
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48464",
+      "price": 1059,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48465",
+      "price": 5688,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48476",
+      "price": 1143,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48477",
+      "price": 6780,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48466",
+      "price": 1092,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48467",
+      "price": 5688,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "NPSC48469",
+      "price": 5280,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -26380,8 +26800,8 @@
     },
     {
       "code": "1579",
-      "price": 1025,
-      "old_price": 1281,
+      "price": 1281,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -26408,8 +26828,8 @@
     },
     {
       "code": "1456",
-      "price": 1025,
-      "old_price": 1281,
+      "price": 1281,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -26632,8 +27052,8 @@
     },
     {
       "code": "8089",
-      "price": 1267,
-      "old_price": 1491,
+      "price": 1491,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -27108,8 +27528,8 @@
     },
     {
       "code": "9132",
-      "price": 1477,
-      "old_price": 1969,
+      "price": 1969,
+      "old_price": null,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -27472,8 +27892,8 @@
     },
     {
       "code": "9591 SHAPLUS3000",
-      "price": 9166,
-      "old_price": 12221,
+      "price": 12221,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -27500,8 +27920,8 @@
     },
     {
       "code": "1135 SHAPLUS1000",
-      "price": 3875,
-      "old_price": 5166,
+      "price": 5166,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -27564,6 +27984,34 @@
         {
           "id": "PETIMPEX",
           "stock": 1
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "9676 GELSOS100",
+      "price": 1533,
+      "old_price": null,
+      "availability": true,
+      "stock": 2,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -27808,8 +28256,8 @@
     },
     {
       "code": "1105 PHASE 1",
-      "price": 1372,
-      "old_price": 2745,
+      "price": 2745,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -27836,8 +28284,36 @@
     },
     {
       "code": "1136 PHASE 2",
-      "price": 1372,
-      "old_price": 2745,
+      "price": 2745,
+      "old_price": null,
+      "availability": true,
+      "stock": 1,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 1
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "1150 PHASE 4",
+      "price": 1533,
+      "old_price": null,
       "availability": true,
       "stock": 1,
       "warehouses": [
@@ -28116,8 +28592,8 @@
     },
     {
       "code": "617// KITCOLL",
-      "price": 2790,
-      "old_price": 3720,
+      "price": 3720,
+      "old_price": null,
       "availability": true,
       "stock": 2,
       "warehouses": [
@@ -29097,6 +29573,34 @@
     {
       "code": "H1CD3AL0500HYKNN",
       "price": 2296,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "PETIMPEX",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "H1SH1VL0500HYKNN",
+      "price": 1442,
       "old_price": null,
       "availability": false,
       "stock": 0,
