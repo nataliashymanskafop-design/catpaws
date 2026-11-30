@@ -41,8 +41,19 @@ class MonoBlackFridayTests(unittest.TestCase):
 
     def test_prom_helper_still_uses_supplier_discount_and_preserves_the_regular_price(self):
         self.assertEqual(mono_black_friday_prices(offer("3199100", 3101, 4134, "HOME FOOD")), (3308, 4134, 20))
-        self.assertEqual(mono_black_friday_prices(offer("3058110", 2955, 3940, "HOME FOOD")), (3152, 3940, 20))
         self.assertEqual(mono_black_friday_prices(offer("3058004", 152, 217, "HOME FOOD")), (163, 217, 25))
+
+    def test_ended_home_food_promotions_do_not_return(self):
+        for sku, regular in [("1028100", 3091), ("3058110", 3940)]:
+            with self.subTest(sku=sku):
+                source = offer(sku, regular, vendor="HOME FOOD")
+                self.assertIsNone(mono_black_friday_prices(source))
+                result = mono.build_offer(source, {}, {sku: 2})
+                self.assertEqual(result["price"], regular)
+                self.assertIsNone(result["old_price"])
+                # An old campaign snapshot must not activate the removed rule.
+                self.assertIsNone(mono_black_friday_prices(
+                    offer(sku, round(regular * 0.75), regular, "HOME FOOD")))
 
     def test_mono_home_food_matches_the_site_without_changing_prom_rules(self):
         for sku, price, regular in [

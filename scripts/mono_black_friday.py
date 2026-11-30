@@ -23,8 +23,9 @@ JOSERA_BLACK_FRIDAY_SKUS = {
 HOME_FOOD_BLACK_FRIDAY_DISCOUNTS = {
     "3058004": 30, "1047007": 30, "3048016": 30, "1128016": 30,
     "3199100": 25, "1018100": 25, "7000004": 25, "7000005": 25,
-    "1028100": 25, "3058110": 25,
 }
+# Natalia ended the promotions for 1028100 and 3058110 on 2026-11-30.
+# Both now follow the site's regular price without the campaign adjustment.
 
 
 def mono_black_friday_prices(offer):

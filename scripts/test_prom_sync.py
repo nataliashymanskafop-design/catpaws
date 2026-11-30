@@ -238,11 +238,23 @@ class SyncTests(unittest.TestCase):
                 self.assertEqual((item['price'], item['oldprice']), (163, 217))
 
     def test_prom_home_food_large_and_beauty_keep_supplier_twenty(self):
-        for sku in ('3199100', '1018100', '1028100', '3058110', '7000004', '7000005'):
+        for sku in ('3199100', '1018100', '7000004', '7000005'):
             with self.subTest(sku=sku):
                 source = self.campaign_offer(sku, 3101, 4134, 'HOME FOOD')
                 item = self.build(source, sku=sku)
                 self.assertEqual((item['price'], item['oldprice']), (3308, 4134))
+
+    def test_ended_home_food_promotions_explicitly_reset_prom_discount(self):
+        for sku, regular in (('1028100', 3091), ('3058110', 3940)):
+            with self.subTest(sku=sku):
+                source = self.offer(str(regular))
+                etree.SubElement(source, 'vendorCode').text = sku
+                etree.SubElement(source, 'vendor').text = 'HOME FOOD'
+                item = self.build(source, sku=sku)
+                self.assertEqual((item['price'], item['oldprice']), (regular, regular))
+                source.set('available', 'false')
+                self.assertEqual(self.build(source, sku=sku),
+                                 {'id': 1, 'presence': 'not_available', 'discount': None})
 
     def test_prom_josicat_and_josidog_fifteen_are_preserved(self):
         for sku, vendor, price, regular in (
