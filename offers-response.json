@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T22:49:01Z",
+  "updatedAt": "2026-11-30T04:02:33Z",
   "total": 1104,
   "data": [
     {
       "code": "1018100",
-      "price": 2171,
-      "old_price": 2894,
+      "price": 2894,
+      "old_price": null,
       "availability": true,
       "stock": 20,
       "warehouses": [
@@ -592,7 +592,7 @@
     },
     {
       "code": "1028100",
-      "price": 2318,
+      "price": 2627,
       "old_price": 3091,
       "availability": true,
       "stock": 1,
@@ -676,8 +676,8 @@
     },
     {
       "code": "3199100",
-      "price": 3101,
-      "old_price": 4134,
+      "price": 4134,
+      "old_price": null,
       "availability": true,
       "stock": 14,
       "warehouses": [
@@ -732,7 +732,7 @@
     },
     {
       "code": "3058110",
-      "price": 2955,
+      "price": 3349,
       "old_price": 3940,
       "availability": true,
       "stock": 13,
