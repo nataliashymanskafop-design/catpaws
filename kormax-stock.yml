@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-11-30 18:00">
+<yml_catalog date="2026-11-30 19:49">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -313,8 +313,8 @@
         <vendorCode>CAN63292</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="CAN63293" available="false">
@@ -731,14 +731,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK45097" available="true">
+      <offer id="KIK45097" available="false">
         <name>Вологий корм для дорослих собак всіх порід з яловичиною та індичкою Nature's Protection Adult Beef&amp;Turkey 400г</name>
         <vendorCode>KIK45097</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="KIK45100" available="true">
         <name>Вологий корм для кошенят з індичкою та лососем Nature's Protection Kitten Turkey&amp;Salmon 400г</name>
@@ -2475,15 +2475,6 @@
         <categoryId>1</categoryId>
         <quantity_in_stock>20</quantity_in_stock>
         <stock>20</stock>
-        <in_stock>1</in_stock>
-      </offer>
-      <offer id="NPSC45671" available="true">
-        <name>Сухий беззерновий корм для юніорів усіх порід з лососем, 1,5 кг Nature's Protection Superior Care White Dogs Grain Free Salmon Junior All Breeds</name>
-        <vendorCode>NPSC45671</vendorCode>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC45672" available="true">

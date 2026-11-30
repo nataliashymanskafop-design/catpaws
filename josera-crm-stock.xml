@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-11-30 18:00">
+<yml_catalog date="2026-11-30 19:49">
   <shop>
     <offers>
       <offer id="30001650" available="true">
@@ -110,19 +110,19 @@
         <currencyId>UAH</currencyId>
         <vendorprice>896.00</vendorprice>
       </offer>
-      <offer id="30001660" available="true">
+      <offer id="30001660" available="false">
         <vendorCode>30001660</vendorCode>
         <name>Вологий корм для дорослих котів Філе Курка з яловичиною Josera Filet Huhn mit Rind 70 г</name>
-        <quantity_in_stock>60</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <price>73.00</price>
         <oldprice>73.00</oldprice>
         <currencyId>UAH</currencyId>
         <vendorprice>56.00</vendorprice>
       </offer>
-      <offer id="30001660_box" available="true">
+      <offer id="30001660_box" available="false">
         <vendorCode>30001660_box</vendorCode>
         <name>Вологий корм для дорослих котів Філе Курка з яловичиною Josera Filet Huhn mit Rind 70 г * 16 шт</name>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <price>1168.00</price>
         <oldprice>1168.00</oldprice>
         <currencyId>UAH</currencyId>
