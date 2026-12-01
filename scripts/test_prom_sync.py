@@ -65,9 +65,9 @@ class SyncTests(unittest.TestCase):
         return sync.build_updates({sku: {'id': 1, 'sku': sku}}, set(),
                                   {sku: offer}, rafi or set())[0]
 
-    def test_ended_discount_uses_equal_prices(self):
+    def test_ended_discount_explicitly_clears(self):
         self.assertEqual(self.build(self.offer()),
-                         {'id': 1, 'presence': 'available', 'price': 630, 'oldprice': 630})
+                         {'id': 1, 'presence': 'available', 'price': 630, 'discount': None})
 
     def test_active_discount(self):
         item = self.build(self.offer('504', '630'))
@@ -77,11 +77,11 @@ class SyncTests(unittest.TestCase):
     def test_bavaro_task_supplier_sale_is_cleared_at_regular_price(self):
         item = self.build(self.offer('1760', '2070'), sku='50005182')
         self.assertEqual(item, {'id': 1, 'presence': 'available',
-                                'price': 2070, 'oldprice': 2070})
+                                'price': 2070, 'discount': None})
 
     def test_bavaro_task_regular_price_keeps_updating(self):
         item = self.build(self.offer('2199'), sku='50005182')
-        self.assertEqual((item['price'], item['oldprice']), (2199, 2199))
+        self.assertEqual((item['price'], item['discount']), (2199, None))
 
     def test_bavaro_task_unavailable_clears_discount_without_repricing(self):
         item = self.build(self.offer('1760', '2070', available='false'), sku='50005182')
@@ -117,7 +117,7 @@ class SyncTests(unittest.TestCase):
     def test_confirmed_barpi_is_available_despite_cached_site_export(self):
         item = self.build(self.offer('399', available='false'), sku='A-00003')
         self.assertEqual(item, {'id': 1, 'presence': 'available',
-                                'price': 399, 'oldprice': 399})
+                                'price': 399, 'discount': None})
         self.assertEqual(self.build(self.offer('399', available='false'), sku='A-00004'),
                          {'id': 1, 'presence': 'not_available', 'discount': None})
 
@@ -170,7 +170,7 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(duplicates, {'740197-1329'})
         self.assertEqual(sync.build_updates(cards, duplicates, {'740197-1329': self.offer()}, set()), [])
 
-    def test_josera_source_uses_single_pack_price_and_sale(self):
+    def test_josera_source_preserves_site_prices_and_ignores_supplier_sale(self):
         products = {'50014710': self.offer('999'), '50009044': self.offer('999')}
         rows = {
             '50014710': {'available': True, 'price': '320.40', 'sale_price': None},
@@ -182,10 +182,10 @@ class SyncTests(unittest.TestCase):
         response.json.return_value = state
         with patch.object(sync.requests, 'get', return_value=response), patch.object(sync, 'read_supplier', return_value={}), patch.object(sync, 'map_catalog', return_value=(rows, [])):
             result = sync.apply_josera_source(products)
-        self.assertEqual(result['50014710'].findtext('price'), '320.40')
+        self.assertEqual(result['50014710'].findtext('price'), '999')
         self.assertIsNone(result['50014710'].findtext('oldprice'))
-        self.assertEqual(result['50009044'].findtext('price'), '1520.00')
-        self.assertEqual(result['50009044'].findtext('oldprice'), '2280.00')
+        self.assertEqual(result['50009044'].findtext('price'), '999')
+        self.assertIsNone(result['50009044'].findtext('oldprice'))
         self.assertEqual(products['50014710'].findtext('price'), '999')
 
     def apply_supplier(self, sku, offer, regular, sale=None, stock=20):
@@ -230,19 +230,19 @@ class SyncTests(unittest.TestCase):
         item = self.build(result, sku='50005511')
         self.assertEqual((item['price'], item['oldprice']), (3293, 4390))
 
-    def test_prom_home_food_small_packs_keep_supplier_twenty_five(self):
+    def test_prom_home_food_small_packs_keep_site_price(self):
         for sku in ('3058004', '1047007', '3048016', '1128016'):
             with self.subTest(sku=sku):
                 source = self.campaign_offer(sku, 152, 217, 'HOME FOOD')
                 item = self.build(source, sku=sku)
-                self.assertEqual((item['price'], item['oldprice']), (163, 217))
+                self.assertEqual((item['price'], item['oldprice']), (152, 217))
 
-    def test_prom_home_food_large_and_beauty_keep_supplier_twenty(self):
+    def test_prom_home_food_large_and_beauty_keep_site_price(self):
         for sku in ('3199100', '1018100', '7000004', '7000005'):
             with self.subTest(sku=sku):
                 source = self.campaign_offer(sku, 3101, 4134, 'HOME FOOD')
                 item = self.build(source, sku=sku)
-                self.assertEqual((item['price'], item['oldprice']), (3308, 4134))
+                self.assertEqual((item['price'], item['oldprice']), (3101, 4134))
 
     def test_ended_home_food_promotions_explicitly_reset_prom_discount(self):
         for sku, regular in (('1028100', 3091), ('3058110', 3940)):
@@ -251,7 +251,7 @@ class SyncTests(unittest.TestCase):
                 etree.SubElement(source, 'vendorCode').text = sku
                 etree.SubElement(source, 'vendor').text = 'HOME FOOD'
                 item = self.build(source, sku=sku)
-                self.assertEqual((item['price'], item['oldprice']), (regular, regular))
+                self.assertEqual((item['price'], item['discount']), (regular, None))
                 source.set('available', 'false')
                 self.assertEqual(self.build(source, sku=sku),
                                  {'id': 1, 'presence': 'not_available', 'discount': None})
@@ -287,23 +287,23 @@ class SyncTests(unittest.TestCase):
         first = self.build(source, sku='3199100')
         self.assertEqual(self.build(source, sku='3199100'), first)
         product = {'price': 4134, 'presence': 'available',
-                   'discount': {'type': 'amount', 'value': 826}}
+                   'discount': {'type': 'amount', 'value': 1033}}
         self.assertEqual(sync.state_mismatches(first, product), [])
-        product['discount']['value'] = 1033
+        product['discount']['value'] = 826
         self.assertEqual(sync.state_mismatches(first, product), ['discount'])
 
     def test_cleared_site_promotion_is_not_recreated_from_old_site_value(self):
-        result = self.apply_supplier('50009044', self.offer('2280'), '2280')
+        result = self.apply_supplier('50009044', self.offer('2280'), '2280', '1938')
         self.assertEqual(result.findtext('price'), '2280')
         self.assertIsNone(result.findtext('oldprice'))
 
-    def test_stale_site_base_price_falls_back_to_current_supplier(self):
+    def test_site_price_remains_authoritative_when_supplier_differs(self):
         result = self.apply_supplier('50009044', self.offer('1938', '2280'), '2400', '2040')
-        self.assertEqual((result.findtext('price'), result.findtext('oldprice')), ('2040', '2400'))
+        self.assertEqual((result.findtext('price'), result.findtext('oldprice')), ('1938', '2280'))
 
-    def test_unselected_supplier_promotions_are_unchanged(self):
+    def test_unselected_site_promotions_are_unchanged(self):
         result = self.apply_supplier('UNSELECTED', self.offer('2250', '3000'), '3000', '2550')
-        self.assertEqual((result.findtext('price'), result.findtext('oldprice')), ('2550', '3000'))
+        self.assertEqual((result.findtext('price'), result.findtext('oldprice')), ('2250', '3000'))
 
     def test_black_friday_zero_stock_still_blocks_sales(self):
         result = self.apply_supplier('50009044', self.offer('1938', '2280'), '2280', stock=0)
@@ -409,7 +409,7 @@ class SyncTests(unittest.TestCase):
         catalog['OTHER'] = self.offer()
         updates = sync.build_updates(cards, set(), catalog, excluded)
         self.assertEqual(updates, [
-            {'id': 3, 'presence': 'available', 'price': 630, 'oldprice': 630},
+            {'id': 3, 'presence': 'available', 'price': 630, 'discount': None},
         ])
 
     def test_discontinued_products_are_disabled(self):
@@ -451,7 +451,7 @@ class SyncTests(unittest.TestCase):
             sync.get_horoshop_products()
 
     def test_active_discount_readback_amount_and_percent(self):
-        item = {'id': 1, 'presence': 'available', 'price': 504, 'oldprice': 630}
+        item = {'id': 1, 'presence': 'available', 'price': 504, 'discount': None}
         for discount in ({'type': 'amount', 'value': 126},
                          {'type': 'percent', 'value': 20}):
             self.assertEqual(sync.state_mismatches(item,
@@ -464,7 +464,7 @@ class SyncTests(unittest.TestCase):
                           'discount': {'type': 'amount', 'value': 126}}), ['discount'])
 
     def test_expired_or_future_promotion_is_not_matching(self):
-        item = {'price': 504, 'oldprice': 630}
+        item = {'price': 504, 'discount': None}
         for dates in ({'date_end': '01.01.2000'}, {'date_start': '01.01.2099'}):
             discount = {'type': 'amount', 'value': 126, **dates}
             self.assertEqual(sync.state_mismatches(item, {'price': 630, 'discount': discount}),
