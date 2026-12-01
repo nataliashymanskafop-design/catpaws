@@ -451,7 +451,7 @@ class SyncTests(unittest.TestCase):
             sync.get_horoshop_products()
 
     def test_active_discount_readback_amount_and_percent(self):
-        item = {'id': 1, 'presence': 'available', 'price': 504, 'discount': None}
+        item = {'id': 1, 'presence': 'available', 'price': 504, 'oldprice': 630}
         for discount in ({'type': 'amount', 'value': 126},
                          {'type': 'percent', 'value': 20}):
             self.assertEqual(sync.state_mismatches(item,
@@ -464,7 +464,7 @@ class SyncTests(unittest.TestCase):
                           'discount': {'type': 'amount', 'value': 126}}), ['discount'])
 
     def test_expired_or_future_promotion_is_not_matching(self):
-        item = {'price': 504, 'discount': None}
+        item = {'price': 504, 'oldprice': 630}
         for dates in ({'date_end': '01.01.2000'}, {'date_start': '01.01.2099'}):
             discount = {'type': 'amount', 'value': 126, **dates}
             self.assertEqual(sync.state_mismatches(item, {'price': 630, 'discount': discount}),
