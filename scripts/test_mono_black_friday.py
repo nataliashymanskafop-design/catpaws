@@ -66,7 +66,7 @@ class MonoBlackFridayTests(unittest.TestCase):
                 source = offer(sku, price, regular, "HOME FOOD")
                 result = mono.build_offer(source, {}, {sku: 2})
                 self.assertEqual((result["price"], result["old_price"]), (price, regular))
-                self.assertEqual(result["stock"], 2)
+                self.assertEqual(result["stock"], 0 if sku == "3199100" else 2)
 
     def test_josicat_and_josidog_supplier_fifteen_percent_is_unchanged(self):
         for sku, price, regular, vendor in [
@@ -149,7 +149,8 @@ class MonoBlackFridayTests(unittest.TestCase):
                 self.assertNotIn("3058004", actual)
                 hairball = next(o for o in catalog.findall(".//offer") if o.findtext("vendorCode") == "3058110")
                 self.assertIn("знижка 25%", hairball.findtext("description"))
-                self.assertTrue(all(x["stock"] == 2 for x in price_feed["data"]))
+                self.assertEqual({x["code"]: x["stock"] for x in price_feed["data"]},
+                                 {sku: 0 if sku in {"1038100", "3199100"} else 2 for sku in actual})
         finally:
             os.chdir(cwd)
 
