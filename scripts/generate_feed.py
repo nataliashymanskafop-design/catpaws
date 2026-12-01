@@ -20,6 +20,7 @@ OWN_STOCK_STATE_FILE = "public/own-stock-state.json"
 MIN_PRICE = 1000
 # Confirmed unavailable; only restore after the supplier confirms stock.
 FORCE_ZERO_SKUS = {
+    "1038100",  # Confirmed unavailable by owner on 2026-12-01.
     # Natalia confirmed no stock on 2026-11-25; include the 12-pouch bundle.
     "NPSC70465-K2",
     "NPSC70465-K2-12",
