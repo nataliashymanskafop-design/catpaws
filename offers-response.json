@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:45:52Z",
+  "updatedAt": "2026-12-01T20:22:13Z",
   "total": 1112,
   "data": [
     {
@@ -34,12 +34,12 @@
       "code": "1038100",
       "price": 2746,
       "old_price": 3231,
-      "availability": true,
-      "stock": 14,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 14
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -678,12 +678,12 @@
       "code": "3199100",
       "price": 4134,
       "old_price": null,
-      "availability": true,
-      "stock": 14,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 14
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -16779,11 +16779,11 @@
       "price": 8146,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 20
+          "stock": 10
         }
       ],
       "warranty_type": "no",
