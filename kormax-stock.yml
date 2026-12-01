@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-01 08:42">
+<yml_catalog date="2026-12-01 20:43">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -155,14 +155,14 @@
         <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="041053" available="true">
+      <offer id="041053" available="false">
         <name>Високоживильний шампунь з маслом Аргана для довгошерстих порід. Omega Argan shampoo 250мл</name>
         <vendorCode>041053</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="041054" available="true">
         <name>Високоживильний бальзам з маслом кокума для цуценят / кошенят і тварин в процесі линьки. Omega Kokum balsam 250мл</name>
@@ -902,14 +902,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIKNPLS47206" available="false">
+      <offer id="KIKNPLS47206" available="true">
         <name>Беззернові ласощі з лососем для молодих собак всіх порід Nature's Protection Lifestyle Grain Free Salmon Healthy Skin &amp; Coat Support, 160г</name>
         <vendorCode>KIKNPLS47206</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="KIKNPLS47207" available="true">
         <name>Беззернові ласощі з білою рибою для активних дорослих собак всіх порід Nature's Protection Lifestyle Grain Free White fish Healthy Motion, 110г</name>
@@ -1046,14 +1046,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIKNPSC47657" available="false">
+      <offer id="KIKNPSC47657" available="true">
         <name>Беззернові ласощі для юніорів із білим забарвленням з чутливим травленням з лососем, 150 г Nature's Protection Superior Care White Dogs Sensitive Care</name>
         <vendorCode>KIKNPSC47657</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="KIKNPSC47658" available="true">
         <name>Беззернові ласощі для юніорів із рудим забарвленням з протеїном комах, 150 г Nature's Protection Superior Care Red Coat Gums &amp; Oral Care</name>
@@ -1136,14 +1136,14 @@
         <stock>16</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIKNPSC70540" available="true">
+      <offer id="KIKNPSC70540" available="false">
         <name>Ласощі для собак кролячі вушка з начинкою з качки, 75 г Nature's Protection Superior Care Rabbit Ears with Duck Filling</name>
         <vendorCode>KIKNPSC70540</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="KIKNPSC70542" available="false">
         <name>Ласощі для собак кролячі вушка з начинкою з кролика, 75 г Nature's Protection Superior Care Rabbit Ears with Rabbit Filling</name>
@@ -1307,14 +1307,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPB46038" available="true">
+      <offer id="NPB46038" available="false">
         <name>Сухий корм для дорослих стерилізованих котів та кішок для профілактики та лікування СКХ Nature's Protection Urinary Formula-S 18кг</name>
         <vendorCode>NPB46038</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPB46039" available="true">
         <name>Сухий корм для дорослих собак всіх порід з лососем Extra Salmon Adult All Breeds 18кг</name>
@@ -2230,8 +2230,8 @@
         <vendorCode>NPS45766</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45767" available="true">
@@ -2504,14 +2504,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC45796" available="false">
+      <offer id="NPSC45796" available="true">
         <name>Сухий гіпоалергенний беззерновий корм для дорослих собак усіх порід з лососем, 1,5 кг Nature's Protection Superior Care Hypoallergenic Grain Free Adult All Breeds</name>
         <vendorCode>NPSC45796</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC45797" available="true">
         <name>Сухий гіпоалергенний беззерновий корм для дорослих собак всіх порід Superior Care Hypoallergenic Grain Free Adult All Breeds 10кг</name>
@@ -2521,15 +2521,6 @@
         <quantity_in_stock>20</quantity_in_stock>
         <stock>20</stock>
         <in_stock>1</in_stock>
-      </offer>
-      <offer id="NPSC45829" available="false">
-        <name>Сухий беззерновий корм для юніорів малих порід з білою рибою, 1,5 кг Nature's Protection Superior Care White Dogs Grain Free White Fish Junior Small Breeds</name>
-        <vendorCode>NPSC45829</vendorCode>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
       </offer>
       <offer id="NPSC45830" available="true">
         <name>Сухий беззерновий корм для цуценят малих порід з білим забарвленням шерсті Superior Care White Dogs Grain Free Junior Small and Mini Breeds 10 кг</name>
@@ -3107,32 +3098,32 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC70465-K2" available="false">
+      <offer id="NPSC70465-K2" available="true">
         <name>Вологий корм для собак з білим забарвленням з білою рибою і крилем, 85 г Nature's Protection Superior Care White Dogs Grain Free Adult All White Fish and Krill 85 г</name>
         <vendorCode>NPSC70465-K2</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
+        <stock>60</stock>
+        <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC70465-K2-12" available="false">
+      <offer id="NPSC70465-K2-12" available="true">
         <name>Вологий корм для собак з білим забарвленням з білою рибою і крилем, 85 г Nature's Protection Superior Care White Dogs Grain Free Adult All White Fish and Krill 85 г * 12 шт</name>
         <vendorCode>NPSC70465-K2-12</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC70466-K2" available="false">
+      <offer id="NPSC70466-K2" available="true">
         <name>Вологий корм для собак з рудим забарвленням з лососем і крилем, 85 г Nature's Protection Superior Care Red Coat Grain Free Adult Salmon and Krill 85 г</name>
         <vendorCode>NPSC70466-K2</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>40</quantity_in_stock>
+        <stock>40</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC70467" available="true">
         <name>Вологий корм для собак з темним забарвленням з форелью і крилем, 85 г Nature's Protection Superior Care Dark Coat Grain Free Adult Trout and Krill 85 г</name>
@@ -3310,8 +3301,8 @@
         <vendorCode>SNK46122</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="SNK46124" available="true">
@@ -3845,14 +3836,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63617" available="true">
+      <offer id="TPL63617" available="false">
         <name>Шампунь для глибокого очищення шерсті та шкіри собак і котів білого, світлого забарвлення TAURO PRO LINE Ultra Natural Care, 3785 мл</name>
         <vendorCode>TPL63617</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="TPL63618" available="true">
         <name>Інтенсивно зволожуючий шампунь для шерсті та шкіри собак і котів білого, світлого забарвлення TAURO PRO LINE Ultra Natural Care, 400 мл</name>
@@ -3931,8 +3922,8 @@
         <vendorCode>TPL63740</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63790" available="true">
