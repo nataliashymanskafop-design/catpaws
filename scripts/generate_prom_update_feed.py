@@ -16,7 +16,6 @@ from manual_availability import MANUAL_AVAILABLE_SKUS
 from mono_black_friday import (
     HOME_FOOD_BLACK_FRIDAY_DISCOUNTS,
     JOSERA_BLACK_FRIDAY_SKUS,
-    mono_black_friday_prices,
 )
 
 # Also disable existing Prom cards after the site stops exporting them.
@@ -141,23 +140,7 @@ def apply_josera_source(products):
         key = normalize_code(code)
         offer = deepcopy(products[key])
         offer.set("available", "true" if row["available"] and int(stock[code]) > 0 else "false")
-        site_price = parse_price(get_text(offer, "price"))
-        site_oldprice = parse_price(get_text(offer, "oldprice"))
-        keep_site_promotion = (
-            key in SITE_PROMOTION_SKUS
-            and site_price is not None and site_price > 0
-            and site_oldprice is not None and site_oldprice > site_price
-            and prices_equal(site_oldprice, row["price"])
-        )
-        if keep_site_promotion:
-            print("Preserved site promotion:", code, site_price, site_oldprice)
-        else:
-            for old in list(offer.findall("price")) + list(offer.findall("oldprice")):
-                offer.remove(old)
-            if row["price"] is not None:
-                etree.SubElement(offer, "price").text = row["sale_price"] or row["price"]
-                if row["sale_price"]:
-                    etree.SubElement(offer, "oldprice").text = row["price"]
+        # Horoshop is authoritative for prices and promotions; supplier stock only.
         result[key] = offer
     print("Josera direct Prom source:", len(rows), "site cards; missing:", missing)
     return result
@@ -520,15 +503,6 @@ def build_updates(
         price = parse_price(get_text(horoshop_offer, "price"))
         oldprice_text = get_text(horoshop_offer, "oldprice")
         oldprice = parse_price(oldprice_text)
-        # Apply the same approved campaign rule as Mono, after the supplier
-        # source has checked Josera's current regular price. Work on the API
-        # values only: site prices and JosiCat/JosiDog's 15% stay unchanged.
-        promotion = mono_black_friday_prices(horoshop_offer)
-        if promotion:
-            price, oldprice, discount = promotion
-            oldprice_text = str(oldprice)
-            print("Prom Black Friday supplier discount:", sku, discount,
-                  "price:", price, "regular:", oldprice)
         valid_price = price is not None and price > 0
         if sku in NO_PROMOTION_SKUS and valid_price:
             # apply_josera_source puts sale_price in price and the regular
@@ -607,9 +581,8 @@ def build_updates(
 
             item["oldprice"] = oldprice
         elif clear_discount:
-            # Prom also documents equal price/oldprice as a reset.
-            # Use it for available goods, retaining null for unavailable goods.
-            item["oldprice"] = price
+            # Explicitly clear expired promotions via the Prom API.
+            item["discount"] = None
 
         updates.append(item)
 
