@@ -196,6 +196,39 @@ class JoseraTests(unittest.TestCase):
                     ("50014710", site_weight, title)], vendor=vendor), source)
                 self.assertEqual(rows["50014710"]["price"], expected)
 
+    def test_total_bundle_weights_keep_shared_stock_and_prices(self):
+        for weight, title in (
+            ("4,5 кг", "Сухий корм 900 г*5"),
+            ("4,5 кг", "Сухий корм 900г*5"),
+            ("4,5 кг", "Сухий корм 900 г.*5"),
+        ):
+            with self.subTest(title=title), patch.object(j, "MIN_SOURCE_PRODUCTS", 1), patch.object(j, "MIN_SITE_PRODUCTS", 1):
+                supplier = j.read_supplier(self.supplier_payload())
+                rows, missing = j.map_catalog(self.catalog([
+                    ("50014710", "900 г", "Сухий корм 900 г"),
+                    ("50014710*5", weight, title),
+                ]), supplier)
+                self.assertEqual(missing, [])
+                self.assertEqual(rows["50014710*5"]["price"], "1602.00")
+                self.assertEqual(j.calculate(rows, None, [], True)[2],
+                                 {"50014710": 20, "50014710*5": 4})
+                self.assertEqual(j.calculate(rows, {"base_stock": {"50014710": 20}},
+                    [{"id": 1, "products": [{"sku": "50014710*5", "amount": 1}]}])[2],
+                    {"50014710": 15, "50014710*5": 3})
+
+    def test_bundle_title_must_agree_with_total_weight_and_sku(self):
+        with patch.object(j, "MIN_SOURCE_PRODUCTS", 1), patch.object(j, "MIN_SITE_PRODUCTS", 1):
+            supplier = j.read_supplier(self.supplier_payload())
+            for code, weight, title in (
+                ("50014710*5", "3 кг", "Сухий корм 900 г*5"),
+                ("50014710*5", "4,5 кг", "Сухий корм 900 г*4"),
+                ("50014710", "4,5 кг", "Сухий корм 4,5 кг"),
+            ):
+                with self.subTest(code=code, weight=weight, title=title):
+                    rows, missing = j.map_catalog(self.catalog([(code, weight, title)]), supplier)
+                    self.assertEqual(missing, [code])
+                    self.assertIsNone(rows[code]["price"])
+
     def test_unavailable_disables_both(self):
         _, _, stock = j.calculate(self.mapped("out of stock"), None, [], True)
         self.assertEqual(set(stock.values()), {0})
