@@ -54,7 +54,7 @@ def pack_weight(text):
     if not match:
         return None
     unit = Decimal(match[1].replace(",", ".")) * (1000 if match[2] == "кг" else 1)
-    after = re.search(r"\b(?:кг|г)\s*\*\s*(\d+)", text)
+    after = re.search(r"(?:кг|г)\.?\s*\*\s*(\d+)", text)
     before = re.search(r"(\d+)\s*\*\s*\d+(?:[.,]\d+)?\s*(?:кг|г)\b", text)
     count = int(after[1]) if after else int(before[1]) if before else 1
     return unit, count
@@ -132,6 +132,18 @@ def map_catalog(payload, supplier):
         if pack is None:
             raise RuntimeError(f"Missing site pack weight: {code}")
         unit, count = pack
+        # The site may publish the total bundle weight in the shared Weight
+        # filter. Recover unit/count only when the title proves the same total.
+        if source is not None and abs(unit - source["unit_grams"]) > Decimal("1"):
+            title_pack = pack_weight(offer.findtext("name_ua") or offer.findtext("name"))
+            if title_pack is not None:
+                title_unit, title_count = title_pack
+                suffix = re.search(r"\*(\d+)$", code)
+                if (title_count > 1
+                        and (suffix is None or int(suffix[1]) == title_count)
+                        and abs(title_unit - source["unit_grams"]) <= Decimal("1")
+                        and abs(unit * count - title_unit * title_count) <= Decimal("1")):
+                    unit, count = title_pack
         # A matching numeric SKU alone is insufficient: also verify unit size.
         matched = source is not None and abs(unit - source["unit_grams"]) <= Decimal("1")
         if not matched:
