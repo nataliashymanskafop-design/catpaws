@@ -41,7 +41,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      SALESDRIVE_ORDER_LIMIT_FILE: ${{ runner.temp }}/salesdrive-order-daily-limit
+      SALESDRIVE_ORDER_LIMIT_FILE: ${{ github.workspace }}/.salesdrive-order-daily-limit
 
     steps:
       - uses: actions/checkout@v4
