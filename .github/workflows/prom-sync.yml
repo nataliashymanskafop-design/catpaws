@@ -16,9 +16,10 @@ on:
       - scripts/josera_stock.py
       - scripts/generate_terravet_stock.py
       - scripts/generate_home_food_stock.py
+      - scripts/test_salesdrive_limits.py
       - .github/workflows/prom-sync.yml
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "17 */6 * * *"
 
 concurrency:
   group: prom-product-sync
@@ -30,6 +31,8 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    env:
+      SALESDRIVE_ORDER_LIMIT_FILE: ${{ runner.temp }}/salesdrive-order-daily-limit
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -37,6 +40,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
+      - name: Test SalesDrive quota handling
+        run: python -m unittest discover -s scripts -p test_salesdrive_limits.py
       - name: Test promotion and availability synchronization
         run: python -m unittest discover -s scripts -p test_prom_sync.py
       - name: Test shared marketplace Black Friday prices

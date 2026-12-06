@@ -27,6 +27,7 @@ on:
       - data/josera-purchase-prices.json
       - scripts/test_josera_stock.py
       - scripts/test_quadromidas_stock.py
+      - scripts/test_salesdrive_limits.py
       - .github/workflows/update-feed.yml
   workflow_dispatch:
   schedule:
@@ -39,6 +40,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      SALESDRIVE_ORDER_LIMIT_FILE: ${{ runner.temp }}/salesdrive-order-daily-limit
 
     steps:
       - uses: actions/checkout@v4
@@ -48,6 +51,8 @@ jobs:
           python-version: "3.11"
 
       - run: pip install -r requirements.txt
+      - name: Test SalesDrive quota handling
+        run: python -m unittest discover -s scripts -p test_salesdrive_limits.py
 
       - name: Verify discontinued product exclusions
         run: python -m unittest discover -s scripts -p test_discontinued_products.py

@@ -267,6 +267,13 @@ def parse_api_time(value):
 
 
 def api_json(url, api_key, params=None, payload=None):
+    # One runner shares this marker between stock generators. Keep product
+    # writes available: SalesDrive's order-list quota does not apply to them.
+    limit_file = os.environ.get("SALESDRIVE_ORDER_LIMIT_FILE")
+    is_order_list = url == ORDER_LIST_URL
+    if is_order_list and limit_file and os.path.exists(limit_file):
+        raise RuntimeError("SalesDrive daily order-list limit already reached in this run")
+
     if params:
         url = f"{url}?{urlencode(params)}"
 
@@ -296,7 +303,15 @@ def api_json(url, api_key, params=None, payload=None):
                 and "API limit reached" in details
             )
 
-            if rate_limited and attempt < 2:
+            daily_limit = rate_limited and "API period: 24 hour." in details
+            if daily_limit and is_order_list and limit_file:
+                os.makedirs(os.path.dirname(os.path.abspath(limit_file)), exist_ok=True)
+                with open(limit_file, "w", encoding="utf-8") as handle:
+                    handle.write("Daily order-list limit reached; preserve previous stock.\n")
+
+            # A daily quota cannot recover after a one-minute wait. Preserve
+            # the error so callers never publish a successful empty snapshot.
+            if rate_limited and not daily_limit and attempt < 2:
                 wait_seconds = 65
                 print(
                     "SalesDrive API limit reached. "
