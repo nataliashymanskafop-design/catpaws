@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:47:31Z",
+  "updatedAt": "2026-12-06T14:19:35Z",
   "total": 1120,
   "data": [
     {
@@ -23946,12 +23946,12 @@
       "code": "018197",
       "price": 4500,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
