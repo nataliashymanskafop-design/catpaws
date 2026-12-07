@@ -17,6 +17,27 @@ import generate_prom_update_feed as sync
 
 
 class SyncTests(unittest.TestCase):
+    def test_storefront_fallback_requires_exact_sku_price_currency_and_stock(self):
+        item = {'id': 2977675125, 'price': 930,
+                'discount': {'type': 'amount', 'value': 324}}
+        product = {'sku': '024952', 'discount': None}
+        base = {'@type': 'Product', 'sku': '024952', 'offers': {
+            'price': '606.00', 'priceCurrency': 'UAH',
+            'availability': 'http://schema.org/InStock'}}
+        cases = [(base, '930 ₴', True),
+                 ({**base, 'sku': 'OTHER'}, '930 ₴', False),
+                 ({**base, 'offers': {**base['offers'], 'price': '930'}}, '930 ₴', False),
+                 ({**base, 'offers': {**base['offers'], 'priceCurrency': 'USD'}}, '930 ₴', False),
+                 ({**base, 'offers': {**base['offers'], 'availability': 'http://schema.org/OutOfStock'}}, '930 ₴', False),
+                 (base, '1000 ₴', False)]
+        for data, regular, expected in cases:
+            response = unittest.mock.Mock(content=(
+                '<script type="application/ld+json">'+json.dumps(data)+'</script>'
+                +f'<button data-product-price="{regular}"></button>').encode())
+            with patch.object(sync.requests, 'get', return_value=response), \
+                    patch.object(sync, 'doms_december_promotion_is_current', return_value=True):
+                self.assertEqual(sync.storefront_confirms_current_price(item, product), expected)
+
     def test_individual_readback_confirms_stale_list_without_assuming_success(self):
         item = {'id': 42, 'price': 930, 'presence': 'available',
                 'discount': {'type': 'amount', 'value': 324,

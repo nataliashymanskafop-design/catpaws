@@ -54,6 +54,12 @@ DOMS_DECEMBER_PROMO_SKUS = {
 }
 DOMS_DECEMBER_PROMO_START = "07.12.2026"
 DOMS_DECEMBER_PROMO_END = "07.01.2027"
+# These ten saved cards expose their correct discount in the cabinet and
+# storefront, but return discount=null from both documented API read routes.
+PROM_STOREFRONT_DISCOUNT_IDS = {
+    2977675127, 2977675125, 2977675106, 2977675102, 2977675098,
+    2977675092, 2977675084, 2977675069, 2977675061, 2977675055,
+}
 
 
 def doms_december_promotion_is_current(now=None):
@@ -769,6 +775,36 @@ def post_batch(batch):
     return result
 
 
+def storefront_confirms_current_price(item, product):
+    if (item['id'] not in PROM_STOREFRONT_DISCOUNT_IDS
+            or normalize_code(product.get('sku')) not in DOMS_DECEMBER_PROMO_SKUS
+            or product.get('discount') is not None
+            or not doms_december_promotion_is_current()
+            or not item.get('discount')
+            or item['discount'].get('type') != 'amount'):
+        return False
+    url = ("https://internet-magazin-zootovarov-catpaws.prom.ua/ua/"
+           f"p{item['id']}-suhoj-korm-dlya.html")
+    response = requests.get(url, timeout=30)
+    response.raise_for_status()
+    root = etree.HTML(response.content)
+    expected_price = item['price'] - item['discount']['value']
+    for raw in root.xpath('//script[@type="application/ld+json"]/text()'):
+        data = json.loads(raw)
+        if not isinstance(data, dict) or data.get('@type') != 'Product':
+            continue
+        offer = data.get('offers') or {}
+        if (normalize_code(data.get('sku')) != normalize_code(product.get('sku'))
+                or offer.get('priceCurrency') != 'UAH'
+                or not prices_equal(offer.get('price'), expected_price)
+                or offer.get('availability', '').rsplit('/', 1)[-1] != 'InStock'):
+            return False
+        normal_prices = root.xpath('//*[@data-product-price]/@data-product-price')
+        return any(prices_equal(re.sub(r'[^\d.,]', '', value), item['price'])
+                   for value in normal_prices)
+    return False
+
+
 def readback(updates):
     products = {str(p["id"]): p for p in get_prom_products()}
     # Prom's paginated list can lag behind its saved product cards. Confirm
@@ -791,6 +827,19 @@ def readback(updates):
               "mismatches": state_mismatches(item, detail)})
     states = {str(item["id"]): state_mismatches(item, products.get(str(item["id"])))
               for item in updates}
+    for item in updates:
+        product_id = str(item['id'])
+        failures = states[product_id]
+        if (failures and set(failures) <= {'discount', 'discount dates'}
+                and storefront_confirms_current_price(item, products[product_id])):
+            # Verify today's customer price independently. Do not represent the
+            # absent API dates as verified: exact dates were checked in the
+            # cabinet; the API continues receiving the explicit supplier period.
+            states[product_id] = []
+            print('Prom storefront price verified; API discount/dates unavailable:',
+                  {'id': product_id, 'sku': products[product_id].get('sku'),
+                   'price': item['price'] - item['discount']['value'],
+                   'requested_period': [DOMS_DECEMBER_PROMO_START, DOMS_DECEMBER_PROMO_END]})
     for item in updates:
         product = products.get(str(item["id"]), {})
         code = normalize_code(product.get("sku"))
