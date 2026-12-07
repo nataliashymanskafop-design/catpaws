@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-07 14:47">
+<yml_catalog date="2026-12-07 19:49">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -862,8 +862,8 @@
         <vendorCode>KIKNPLF63358</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIKNPLF63359" available="true">
@@ -1757,15 +1757,6 @@
         <stock>4</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPPR47920" available="false">
-        <name>Сет вологого корму для котів Nature's Protection Prime Multiple Functions Cats Set Adult , 4x85 г</name>
-        <vendorCode>NPPR47920</vendorCode>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
-      </offer>
       <offer id="NPPR47924" available="true">
         <name>Вологий корм для собак для контролю ваги з куркою і білою рибою Nature's Protection Prime Weight Control Adult Dogs Chicken and White Fish, 85 г</name>
         <vendorCode>NPPR47924</vendorCode>
@@ -2225,14 +2216,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS45759" available="true">
+      <offer id="NPS45759" available="false">
         <name>Сухий корм для кошенят Nature's Protection Kitten 7кг</name>
         <vendorCode>NPS45759</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPS45760" available="true">
         <name>Сухий корм для дорослих котів з довгою шерстю Nature's Protection Long hair 400г</name>
@@ -2504,14 +2495,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS48482" available="true">
+      <offer id="NPS48482" available="false">
         <name>Nature's Protection Prime Sterilised Adult Cats Duck&amp;Turkey Сухий корм для стерилізованих дорослих котів з качкою та індичкою, 7 кг</name>
         <vendorCode>NPS48482</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPS48483" available="true">
         <name>Nature's Protection Prime Indoor Adult Cats Duck&amp;Turkey Сухий корм для хатніх дорослих котів з качкою та індичкою, 400 г</name>
@@ -2941,8 +2932,8 @@
         <vendorCode>NPSC47601</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC47622" available="true">
@@ -3265,8 +3256,8 @@
         <vendorCode>NPSCVET47580</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSCVET47581" available="true">
@@ -3625,8 +3616,8 @@
         <vendorCode>TPL63396</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63397" available="true">
@@ -3746,14 +3737,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63590" available="true">
+      <offer id="TPL63590" available="false">
         <name>Шампунь для глибокого очищення шкіри та шерсті собак і котів TAURO PRO LINE Ultra Natural Care Deep Clean Shampoo, 1000 мл</name>
         <vendorCode>TPL63590</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="TPL63592" available="true">
         <name>Інтенсивно зволожуючий шампунь для шерсті та шкіри собак та котів TAURO PRO LINE Ultra Natural Care Intense Hydrate Shampoo, 400 мл</name>
