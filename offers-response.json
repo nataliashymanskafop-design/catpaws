@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:14:24Z",
+  "updatedAt": "2026-12-07T12:48:47Z",
   "total": 1120,
   "data": [
     {
@@ -14202,12 +14202,12 @@
       "code": "024845",
       "price": 4954,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 1,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "no",
@@ -15267,11 +15267,11 @@
       "price": 2701,
       "old_price": null,
       "availability": true,
-      "stock": 2,
+      "stock": 1,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 2
+          "stock": 1
         }
       ],
       "warranty_type": "no",
@@ -15378,12 +15378,12 @@
       "code": "040790",
       "price": 2876,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -21034,12 +21034,12 @@
       "code": "4844 BNSHACAM10000",
       "price": 3581,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -21062,12 +21062,12 @@
       "code": "4837 BNSHALAT10000",
       "price": 3581,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22211,11 +22211,11 @@
       "price": 3648,
       "old_price": null,
       "availability": true,
-      "stock": 1,
+      "stock": 2,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 1
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -25374,12 +25374,12 @@
       "code": "056750",
       "price": 3906,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 0
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -25406,7 +25406,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -25434,7 +25434,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -25462,7 +25462,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -28007,11 +28007,11 @@
       "price": 6229,
       "old_price": null,
       "availability": true,
-      "stock": 2,
+      "stock": 1,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 2
+          "stock": 1
         }
       ],
       "warranty_type": "no",
@@ -28038,7 +28038,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -28066,7 +28066,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -28174,12 +28174,12 @@
       "code": "9798 NK101",
       "price": 2640,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -28398,12 +28398,12 @@
       "code": "0213 NSHAZOL1000",
       "price": 2456,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
-          "stock": 1
+          "id": "SUPPLIER",
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -28426,12 +28426,12 @@
       "code": "9958 NSHAZOL250",
       "price": 1055,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -28566,12 +28566,12 @@
       "code": "9737 TONNUT3000",
       "price": 7100,
       "old_price": null,
-      "availability": true,
-      "stock": 1,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
-          "stock": 1
+          "id": "SUPPLIER",
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -28794,7 +28794,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -30026,7 +30026,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -30054,7 +30054,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -30110,7 +30110,7 @@
       "stock": 0,
       "warehouses": [
         {
-          "id": "PETIMPEX",
+          "id": "SUPPLIER",
           "stock": 0
         }
       ],
@@ -30246,12 +30246,12 @@
       "code": "H1MS1MX0006MNKNS",
       "price": 1446,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -30274,12 +30274,12 @@
       "code": "H1FS2MX0008STKNS",
       "price": 2415,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -30302,12 +30302,12 @@
       "code": "H1FS3MX0007STKNS",
       "price": 3021,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "PETIMPEX",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
