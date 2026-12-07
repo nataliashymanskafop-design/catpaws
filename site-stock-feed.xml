@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-07 19:58">
+<yml_catalog date="2026-12-07 20:05">
   <shop>
     <offers>
       <offer id="1018100" available="true">
@@ -772,7 +772,7 @@
       </offer>
       <offer id="NPSC47236" available="true">
         <vendorCode>NPSC47236</vendorCode>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
       </offer>
       <offer id="NPSC47237" available="true">
         <vendorCode>NPSC47237</vendorCode>
@@ -798,9 +798,9 @@
         <vendorCode>KIKNPLF63357</vendorCode>
         <quantity_in_stock>20</quantity_in_stock>
       </offer>
-      <offer id="KIKNPLF63358" available="true">
+      <offer id="KIKNPLF63358" available="false">
         <vendorCode>KIKNPLF63358</vendorCode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="KIKNPLF63359" available="true">
         <vendorCode>KIKNPLF63359</vendorCode>
@@ -1332,7 +1332,7 @@
       </offer>
       <offer id="KIK45093" available="true">
         <vendorCode>KIK45093</vendorCode>
-        <quantity_in_stock>40</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
       </offer>
       <offer id="50012164" available="true">
         <vendorCode>50012164</vendorCode>
@@ -2049,9 +2049,9 @@
         <vendorCode>KIKNPSC47713</vendorCode>
         <quantity_in_stock>20</quantity_in_stock>
       </offer>
-      <offer id="KIKNPSC47712" available="true">
+      <offer id="KIKNPSC47712" available="false">
         <vendorCode>KIKNPSC47712</vendorCode>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="NPSC47630" available="true">
         <vendorCode>NPSC47630</vendorCode>
