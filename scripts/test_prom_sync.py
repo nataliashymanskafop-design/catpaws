@@ -17,6 +17,29 @@ import generate_prom_update_feed as sync
 
 
 class SyncTests(unittest.TestCase):
+    def test_individual_readback_confirms_stale_list_without_assuming_success(self):
+        item = {'id': 42, 'price': 930, 'presence': 'available',
+                'discount': {'type': 'amount', 'value': 324,
+                             'date_start': '07.12.2026', 'date_end': '07.01.2027'}}
+        stale = {'id': 42, 'sku': '024952', 'price': 930,
+                 'presence': 'available', 'discount': None}
+        for actual_discount, expected_failures in (
+                (item['discount'], []), (None, ['discount', 'discount dates'])):
+            response = unittest.mock.Mock()
+            response.json.return_value = {'product': {**stale, 'discount': actual_discount}}
+            with patch.object(sync, 'get_prom_products', return_value=[stale]), \
+                    patch.object(sync.requests, 'get', return_value=response) as get:
+                self.assertEqual(sync.readback([item]), {'42': expected_failures})
+                self.assertTrue(get.call_args.args[0].endswith('/products/42'))
+
+    def test_individual_readback_rejects_wrong_product(self):
+        response = unittest.mock.Mock()
+        response.json.return_value = {'product': {'id': 7}}
+        with patch.object(sync, 'get_prom_products', return_value=[]), \
+                patch.object(sync.requests, 'get', return_value=response):
+            with self.assertRaisesRegex(RuntimeError, 'Invalid Prom individual'):
+                sync.readback([{'id': 42, 'price': 930}])
+
     def test_doms_campaign_uses_exact_amount_and_supplier_dates(self):
         with patch.object(sync, 'doms_december_promotion_is_current', return_value=True):
             item = self.build(self.offer('606', '930'), sku='024952')

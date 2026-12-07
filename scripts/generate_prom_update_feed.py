@@ -42,8 +42,8 @@ MIN_SOURCE_PRODUCTS = 2000
 # retail price, but never recreate its sale_price for this exact 18 kg SKU.
 NO_PROMOTION_SKUS = {"50005182"}  # BAVARO Task 23/9, 18 kg (2026-11-03).
 # Supplier workbook Акція_ТТ_12.2026: exact dates, inclusive. Prom's
-# oldprice shortcut chooses a 30-day window and did not apply discounts to
-# ten Chicopee cards. Send the documented explicit discount for this campaign.
+# oldprice shortcut chooses a 30-day window. Send the documented explicit
+# discount so the campaign ends on the supplier's exact date.
 DOMS_DECEMBER_PROMO_SKUS = {
     "023061", "023078", "024952", "015196", "015318", "024990",
     "015233", "015516", "015530", "015110", "022972", "378652",
@@ -771,6 +771,24 @@ def post_batch(batch):
 
 def readback(updates):
     products = {str(p["id"]): p for p in get_prom_products()}
+    # Prom's paginated list can lag behind its saved product cards. Confirm
+    # mismatches against the documented individual product endpoint before
+    # retrying a write; never accept an acknowledgment in place of actual data.
+    for item in updates:
+        product_id = str(item["id"])
+        if not state_mismatches(item, products.get(product_id)):
+            continue
+        response = requests.get(
+            f"https://my.prom.ua/api/v1/products/{product_id}",
+            headers={"Authorization": f"Bearer {PROM_API_TOKEN}"}, timeout=30,
+        )
+        response.raise_for_status()
+        detail = response.json().get("product")
+        if not isinstance(detail, dict) or str(detail.get("id")) != product_id:
+            raise RuntimeError(f"Invalid Prom individual product readback: {product_id}")
+        products[product_id] = detail
+        print("Individual Prom readback:", {"id": product_id,
+              "mismatches": state_mismatches(item, detail)})
     states = {str(item["id"]): state_mismatches(item, products.get(str(item["id"])))
               for item in updates}
     for item in updates:
