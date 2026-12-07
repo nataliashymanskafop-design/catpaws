@@ -52,6 +52,34 @@ class PetimpexSiteAvailabilityTests(unittest.TestCase):
             self.assertEqual(o.get("available"), "false" if blocked else "true")
             self.assertEqual(o.findtext("quantity_in_stock"), "0" if blocked else "25")
 
+    def test_fresh_supplier_availability_replaces_stale_site_without_exact_counts(self):
+        self.add_offer("fresh-in", available="false")
+        self.add_offer("fresh-out", available="true")
+        self.add_offer("own", available="false")
+        root, _ = site.build_feed(self.catalog, {"own": 3}, {},
+            petimpex_availability={"fresh-in": True, "fresh-out": False, "own": False})
+        rows = {o.get("id"): o for o in root.findall(".//offer")}
+        self.assertEqual(rows["fresh-in"].get("available"), "true")
+        self.assertEqual(rows["fresh-out"].get("available"), "false")
+        self.assertIsNone(rows["fresh-in"].find("quantity_in_stock"))
+        self.assertEqual(rows["own"].findtext("quantity_in_stock"), "3")
+
+    def test_only_recent_complete_supplier_feed_can_replace_manual_site_snapshot(self):
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        root = etree.Element("yml_catalog", date="07.12.2026 7:40:34")
+        offers = etree.SubElement(root, "offers")
+        for i in range(1000):
+            o = etree.SubElement(offers, "offer", id=str(i), available="true")
+            etree.SubElement(o, "quantity_in_stock").text = "2"
+        now = datetime(2026,12,7,14,0,tzinfo=ZoneInfo("Europe/Kyiv"))
+        result = site.fresh_petimpex_availability(etree.tostring(root), {"1", "absent"}, now)
+        self.assertEqual(result, {"1": True, "absent": False})
+        root.set("date", "19.11.2026 7:40:34")
+        self.assertIsNone(site.fresh_petimpex_availability(etree.tostring(root), {"1"}, now))
+        with self.assertRaises(RuntimeError):
+            site.fresh_petimpex_availability(b"<yml_catalog/>", {"1"}, now)
+
     def test_public_site_status_overrides_both_stale_xml_directions(self):
         self.add_offer("absent", available="false"); self.add_offer("present", available="true")
         rows = self.build(supplier={"absent": 25, "present": 0})

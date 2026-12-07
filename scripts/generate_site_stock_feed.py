@@ -148,7 +148,7 @@ def resolve_quantity(sku, own_stock, supplier_stock):
 
 
 def build_feed(catalog_root, own_stock, supplier_stock, retail_prices=None,
-               petimpex_catalog_root=None):
+               petimpex_catalog_root=None, petimpex_availability=None):
     retail_prices = retail_prices or {}
     root = etree.Element(
         "yml_catalog",
@@ -222,6 +222,12 @@ def build_feed(catalog_root, own_stock, supplier_stock, retail_prices=None,
             # A confirmed available status is not an exact warehouse count.
             quantity = own_stock.get(sku) or None
             availability, source = True, "manual"
+        elif (vendor in PETIMPEX_SITE_VENDORS and own_stock.get(sku, 0) <= 0
+              and petimpex_availability is not None and sku in petimpex_availability):
+            # A fresh supplier feed supersedes the old manually imported snapshot.
+            # Its conditional 2-unit allowance is binary availability, not exact stock.
+            availability = petimpex_availability[sku]
+            quantity, source = None, "petimpex_site"
         elif vendor in PETIMPEX_SITE_VENDORS and own_stock.get(sku, 0) <= 0:
             # Read only availability already published in the public site catalog.
             # Do not upload a private warehouse snapshot or invent exact stock
@@ -278,6 +284,29 @@ def petimpex_payload():
     return download(PETIMPEX_XML_URL)
 
 
+def fresh_petimpex_availability(payload, tracked_skus, now=None):
+    source = etree.fromstring(payload)
+    offers = source.findall(".//offer")
+    if len(offers) < 1000:
+        raise RuntimeError("Fresh PetImpex availability source is incomplete")
+    try:
+        updated = datetime.strptime(source.get("date", ""), "%d.%m.%Y %H:%M:%S").replace(tzinfo=ZoneInfo("Europe/Kyiv"))
+    except ValueError:
+        return None
+    current = now or datetime.now(ZoneInfo("Europe/Kyiv"))
+    age = (current - updated).total_seconds()
+    if not 0 <= age <= 3 * 86400:
+        return None
+    by_sku = {clean(o.get("id")): o for o in offers}
+    result = {}
+    for sku in tracked_skus:
+        offer = by_sku.get(sku)
+        result[sku] = (offer is not None and offer.get("available") == "true"
+                       and to_quantity(offer.findtext("quantity_in_stock")) > 0)
+    print(f"Fresh PetImpex availability: {updated.isoformat()}, {len(result)} tracked articles")
+    return result
+
+
 def main():
     print("Downloading current CatPaws catalog...")
     catalog_root = etree.fromstring(download(CATALOG_XML_URL))
@@ -286,10 +315,10 @@ def main():
 
     own_stock = load_state(OWN_STOCK_STATE_FILE)
     supplier_stock = load_supplier_stock()
-    retail_prices = load_petimpex_prices(
-        petimpex_payload(),
-        load_state(PETIMPEX_STATE_FILE),
-    )
+    supplier_payload = petimpex_payload()
+    petimpex_tracked = load_state(PETIMPEX_STATE_FILE)
+    retail_prices = load_petimpex_prices(supplier_payload, petimpex_tracked)
+    petimpex_availability = fresh_petimpex_availability(supplier_payload, petimpex_tracked)
     with open("public/terravet-stock-state.json", encoding="utf-8") as handle:
         terravet_state = json.load(handle)
     josera_prices = terravet_state.get("retail_prices", {})
@@ -306,6 +335,7 @@ def main():
         supplier_stock,
         retail_prices,
         petimpex_catalog_root,
+        petimpex_availability,
     )
 
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
