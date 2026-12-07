@@ -1,4 +1,5 @@
 import json
+from manual_availability import MANUAL_UNAVAILABLE_SKUS
 import os
 from datetime import timedelta
 
@@ -186,7 +187,7 @@ def select_products(
                 or site_catalog.get(sku)
                 or sku
             ),
-            "stock": int(
+            "stock": 0 if sku in MANUAL_UNAVAILABLE_SKUS else int(
                 (supplier_item or {}).get("stock", 0)
             ),
         }

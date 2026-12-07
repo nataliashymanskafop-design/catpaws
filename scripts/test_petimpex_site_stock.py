@@ -25,6 +25,33 @@ class PetimpexSiteAvailabilityTests(unittest.TestCase):
                                       prices or {}, public_catalog)
         return {o.get("id"): o for o in root.findall(".//offer")}
 
+    def test_confirmed_intestinal_absence_overrides_stale_site_own_and_supplier_stock(self):
+        from manual_availability import MANUAL_UNAVAILABLE_SKUS
+        from generate_petimpex_catalog import clean_catalog
+        from generate_petimpex_stock import select_products
+        for sku in MANUAL_UNAVAILABLE_SKUS:
+            self.add_offer(sku, "Dolina Noteci", available="true")
+        rows = self.build(own={sku: 8 for sku in MANUAL_UNAVAILABLE_SKUS},
+                          supplier={sku: 25 for sku in MANUAL_UNAVAILABLE_SKUS})
+        for sku in MANUAL_UNAVAILABLE_SKUS:
+            self.assertEqual(rows[sku].get("available"), "false")
+            self.assertEqual(rows[sku].findtext("quantity_in_stock"), "0")
+        supplier = {sku: {"stock": 25, "name": sku} for sku in MANUAL_UNAVAILABLE_SKUS}
+        supplier["unrelated"] = {"stock": 7, "name": "Other product"}
+        selected = select_products(supplier, set(supplier), {})
+        self.assertTrue(all(selected[sku]["stock"] == 0 for sku in MANUAL_UNAVAILABLE_SKUS))
+        self.assertEqual(selected["unrelated"]["stock"], 7)
+        raw = etree.Element("yml_catalog"); offers = etree.SubElement(raw, "offers")
+        for sku in list(MANUAL_UNAVAILABLE_SKUS) + [f"unrelated-{i}" for i in range(1000)]:
+            o = etree.SubElement(offers, "offer", id=sku, available="true")
+            etree.SubElement(o, "price").text = "100"
+            etree.SubElement(o, "quantity_in_stock").text = "25"
+        clean, *_ = clean_catalog(etree.tostring(raw))
+        for o in clean.findall(".//offer"):
+            blocked = o.get("id") in MANUAL_UNAVAILABLE_SKUS
+            self.assertEqual(o.get("available"), "false" if blocked else "true")
+            self.assertEqual(o.findtext("quantity_in_stock"), "0" if blocked else "25")
+
     def test_public_site_status_overrides_both_stale_xml_directions(self):
         self.add_offer("absent", available="false"); self.add_offer("present", available="true")
         rows = self.build(supplier={"absent": 25, "present": 0})

@@ -3,3 +3,10 @@
 # 2026-11-23: Barpi beef-liver appetiser, 280 ml.
 # 2026-12-06: Chicopee HNL Urinary for cats, 8 kg (Sviatopetrivske).
 MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197"})
+
+# 2026-12-07: Dolina Noteci Perfect Care Intestinal, 185 g / 400 g.
+# The supplier XML is stale (19.11); Natalia confirmed both sizes unavailable.
+MANUAL_UNAVAILABLE_SKUS = frozenset({
+    "DN 185 (254)", "DN 185 (254)_box", "DN 185 (254)-12",
+    "DN 400 (315)", "DN 400 (315)_box", "DN 400 (315)-6", "DN 400 (315)-12",
+})

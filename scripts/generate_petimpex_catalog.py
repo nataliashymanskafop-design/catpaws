@@ -1,5 +1,6 @@
 """PetImpex retail catalog with import-safe prices and supplier SKU identifiers."""
 import os
+from manual_availability import MANUAL_UNAVAILABLE_SKUS
 from lxml import etree
 from generate_home_food_stock import download
 from normalize_feed_prices import normalize_feed_prices, normalize_price
@@ -21,6 +22,13 @@ def clean_catalog(payload):
         if not code or code in seen:
             raise RuntimeError(f"Missing or duplicate PetImpex article: {code}")
         seen.add(code)
+        if code in MANUAL_UNAVAILABLE_SKUS:
+            offer.set("available", "false")
+            for field, value in (("quantity_in_stock", "0"), ("stock", "0"), ("in_stock", "0")):
+                node = offer.find(field)
+                if node is None:
+                    node = etree.SubElement(offer, field)
+                node.text = value
         # Original vendorCode contains EAN, while offer id contains the SKU.
         # Use the actual SKU in both fields so an import cannot confuse EAN/id.
         vendor_code = offer.find("vendorCode")

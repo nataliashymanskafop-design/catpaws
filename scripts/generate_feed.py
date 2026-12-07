@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 import requests
 from lxml import etree
 from discontinued_products import DISCONTINUED_SKUS, is_discontinued_offer
+from manual_availability import MANUAL_UNAVAILABLE_SKUS
 
 
 XML_URL = "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml"
@@ -42,7 +43,7 @@ FORCE_ZERO_SKUS = {
     "6062",  # Exclusion Sterilized Chicken, 300 g.
     "6025",  # Exclusion Sterilized 7+ Chicken, 300 g.
     "6027",  # Exclusion Sterilized Giant Chicken, 300 g.
-} | UNAVAILABLE_TREAT_SKUS
+} | UNAVAILABLE_TREAT_SKUS | MANUAL_UNAVAILABLE_SKUS
 
 
 # Mono-only exclusions: delivery costs make these products unprofitable.
