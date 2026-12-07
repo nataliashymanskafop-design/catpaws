@@ -17,6 +17,35 @@ import generate_prom_update_feed as sync
 
 
 class SyncTests(unittest.TestCase):
+    def test_doms_campaign_uses_exact_amount_and_supplier_dates(self):
+        with patch.object(sync, 'doms_december_promotion_is_current', return_value=True):
+            item = self.build(self.offer('606', '930'), sku='024952')
+        self.assertEqual(item, {
+            'id': 1, 'presence': 'available', 'price': 930,
+            'discount': {'type': 'amount', 'value': 324,
+                         'date_start': '07.12.2026', 'date_end': '07.01.2027'},
+        })
+        self.assertNotIn('oldprice', item)
+        product = {'price': 930, 'presence': 'available', 'discount': item['discount']}
+        self.assertEqual(sync.state_mismatches(item, product), [])
+        self.assertIn('discount', sync.state_mismatches(item, {**product, 'discount': None}))
+        wrong_end = {**item['discount'], 'date_end': '06.01.2027'}
+        self.assertEqual(sync.state_mismatches(item, {**product, 'discount': wrong_end}), ['discount dates'])
+
+    def test_doms_campaign_boundaries_are_inclusive(self):
+        for day, expected in [('2026-12-06', False), ('2026-12-07', True),
+                              ('2027-01-07', True), ('2027-01-08', False)]:
+            self.assertEqual(sync.doms_december_promotion_is_current(
+                sync.datetime.strptime(day, '%Y-%m-%d')), expected)
+
+    def test_doms_campaign_does_not_restore_cleared_or_unavailable_sale(self):
+        with patch.object(sync, 'doms_december_promotion_is_current', return_value=True):
+            cleared = self.build(self.offer('930'), sku='024952')
+            unavailable = self.build(self.offer('606', '930', 'false'), sku='024952')
+        self.assertEqual(cleared['discount'], None)
+        self.assertEqual(cleared['price'], 930)
+        self.assertEqual(unavailable, {'id': 1, 'presence': 'not_available'})
+
     def test_interrupted_second_page_retries_the_same_cursor_without_losing_products(self):
         first=unittest.mock.Mock(status_code=200)
         first.json.return_value={'products':[{'id':i} for i in range(1,101)]}

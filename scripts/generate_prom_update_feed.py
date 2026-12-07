@@ -41,6 +41,27 @@ MIN_SOURCE_PRODUCTS = 2000
 # Natalia removed this promotion on Prom twice. Keep the supplier's regular
 # retail price, but never recreate its sale_price for this exact 18 kg SKU.
 NO_PROMOTION_SKUS = {"50005182"}  # BAVARO Task 23/9, 18 kg (2026-11-03).
+# Supplier workbook Акція_ТТ_12.2026: exact dates, inclusive. Prom's
+# oldprice shortcut chooses a 30-day window and did not apply discounts to
+# ten Chicopee cards. Send the documented explicit discount for this campaign.
+DOMS_DECEMBER_PROMO_SKUS = {
+    "023061", "023078", "024952", "015196", "015318", "024990",
+    "015233", "015516", "015530", "015110", "022972", "378652",
+    "378010", "378492", "018036", "017978", "026536", "017985",
+    "018043", "020718", "018128", "76144100", "144117", "019149",
+    "011112", "011111", "011115", "011110", "011116", "653606",
+    "653644", "653637", "653620",
+}
+DOMS_DECEMBER_PROMO_START = "07.12.2026"
+DOMS_DECEMBER_PROMO_END = "07.01.2027"
+
+
+def doms_december_promotion_is_current(now=None):
+    today = (now or datetime.now(ZoneInfo("Europe/Kyiv"))).date()
+    return (datetime.strptime(DOMS_DECEMBER_PROMO_START, "%d.%m.%Y").date()
+            <= today
+            <= datetime.strptime(DOMS_DECEMBER_PROMO_END, "%d.%m.%Y").date())
+
 # The Black Friday selection is managed on the site: Josera 25%,
 # JosiDog/JosiCat 15%. Keep its active site price instead of replacing it
 # with the supplier's unrelated promotion. A cleared site promotion falls
@@ -578,8 +599,16 @@ def build_updates(
         # ----------------------------------------------------
 
         if has_discount:
-
-            item["oldprice"] = oldprice
+            if sku in DOMS_DECEMBER_PROMO_SKUS and doms_december_promotion_is_current():
+                item["price"] = oldprice
+                item["discount"] = {
+                    "type": "amount",
+                    "value": round(oldprice - price, 2),
+                    "date_start": DOMS_DECEMBER_PROMO_START,
+                    "date_end": DOMS_DECEMBER_PROMO_END,
+                }
+            else:
+                item["oldprice"] = oldprice
         elif clear_discount:
             # Explicitly clear expired promotions via the Prom API.
             item["discount"] = None
@@ -709,6 +738,17 @@ def state_mismatches(item, product):
     elif "discount" in item and item["discount"] is None:
         if product.get("discount") is not None:
             failures.append("discount")
+    elif item.get("discount") is not None:
+        expected = item["discount"]
+        actual = product.get("discount") or {}
+        expected_amount = expected["value"]
+        if expected["type"] == "percent":
+            expected_amount = item["price"] * expected_amount / 100
+        if not prices_equal(discount_amount(product), expected_amount):
+            failures.append("discount")
+        if any(actual.get(field) != expected.get(field)
+               for field in ("date_start", "date_end")):
+            failures.append("discount dates")
     return failures
 
 
@@ -737,6 +777,7 @@ def readback(updates):
         product = products.get(str(item["id"]), {})
         code = normalize_code(product.get("sku"))
         control = (code in {"653651", "5578", "018197", "7000008", "50014710", "50014710Р", "30001660_BOX", "50009044", "50005182", "7010029", "70100_BOX3", "70100_BOX4"}
+                   or code in DOMS_DECEMBER_PROMO_SKUS
                    or code in JOSERA_BLACK_FRIDAY_SKUS
                    or code in HOME_FOOD_BLACK_FRIDAY_DISCOUNTS
                    or code in MANUAL_AVAILABLE_SKUS
