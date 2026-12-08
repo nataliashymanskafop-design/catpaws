@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-08 09:57">
+<yml_catalog date="2026-12-08 10:12">
   <shop>
     <offers>
       <offer id="1018100" available="true">
@@ -2643,9 +2643,9 @@
         <vendorCode>TPL63398</vendorCode>
         <quantity_in_stock>20</quantity_in_stock>
       </offer>
-      <offer id="TPL63397" available="true">
+      <offer id="TPL63397" available="false">
         <vendorCode>TPL63397</vendorCode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="TPL63399" available="true">
         <vendorCode>TPL63399</vendorCode>
@@ -3189,7 +3189,7 @@
       </offer>
       <offer id="ЗС000350" available="true">
         <vendorCode>ЗС000350</vendorCode>
-        <quantity_in_stock>49</quantity_in_stock>
+        <quantity_in_stock>47</quantity_in_stock>
       </offer>
       <offer id="ЗС000352" available="true">
         <vendorCode>ЗС000352</vendorCode>
@@ -4271,7 +4271,7 @@
       </offer>
       <offer id="ЗС000253" available="true">
         <vendorCode>ЗС000253</vendorCode>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
       </offer>
       <offer id="ЗС000254" available="true">
         <vendorCode>ЗС000254</vendorCode>
@@ -4299,7 +4299,7 @@
       </offer>
       <offer id="ЗС000426" available="true">
         <vendorCode>ЗС000426</vendorCode>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
       </offer>
       <offer id="ЗС000427" available="true">
         <vendorCode>ЗС000427</vendorCode>
@@ -5817,9 +5817,9 @@
         <vendorCode>KIKNPSC70538</vendorCode>
         <quantity_in_stock>0</quantity_in_stock>
       </offer>
-      <offer id="KIKNPSC70540" available="true">
+      <offer id="KIKNPSC70540" available="false">
         <vendorCode>KIKNPSC70540</vendorCode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="KIKNPSC70542" available="false">
         <vendorCode>KIKNPSC70542</vendorCode>
