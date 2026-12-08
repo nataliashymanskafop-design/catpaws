@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-08 13:11">
+<yml_catalog date="2026-12-08 22:44">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -560,14 +560,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK24629" available="true">
+      <offer id="KIK24629" available="false">
         <name>Вологий корм для дорослих собак всіх порід з телятиною Nature's Protection Adult Veal 400г</name>
         <vendorCode>KIK24629</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="KIK24630" available="true">
         <name>Вологий корм для дорослих собак всіх порід з куркою та індичкою Nature's Protection Adult Chicken&amp;Turkey 400г</name>
@@ -592,8 +592,8 @@
         <vendorCode>KIK24632</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>40</quantity_in_stock>
-        <stock>40</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIK24633" available="true">
@@ -2311,8 +2311,8 @@
         <vendorCode>NPS45769</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>19</quantity_in_stock>
+        <stock>19</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45770" available="true">
