@@ -6,7 +6,9 @@ MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197"})
 
 # 2026-12-07: Dolina Noteci Perfect Care Intestinal, 185 g / 400 g.
 # The supplier XML is stale (19.11); Natalia confirmed both sizes unavailable.
+# 2026-12-08: NUEVO ADULT Beef for cats, 400 g, single can and 6-can bundle.
 MANUAL_UNAVAILABLE_SKUS = frozenset({
+    "95111", "95111-6",
     "DN 185 (254)", "DN 185 (254)_box", "DN 185 (254)-12",
     "DN 400 (315)", "DN 400 (315)_box", "DN 400 (315)-6", "DN 400 (315)-12",
 })
