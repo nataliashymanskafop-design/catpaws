@@ -34,7 +34,11 @@ SUPPLIER_STATE_FILES = (
 )
 FORCE_ZERO_BRANDS = {"rafi"}
 # Site-only override requested by Natalia on 2026-10-28 for MODES Tofu litter.
-SITE_FORCE_ZERO_SKUS = {"ЗС000355", "ЗС000356", "ЗС000357", "ЗС000358", "ЗС000359"}
+SITE_FORCE_ZERO_SKUS = {
+    "ЗС000355", "ЗС000356", "ЗС000357", "ЗС000358", "ЗС000359",
+    # 2026-12-08: Natalia confirmed these NUEVO singles and six-packs unavailable.
+    "95105", "95105-6", "95117", "95117-6",
+}
 # Keep the inquiry status selected manually in Horoshop, even if stock returns.
 PRESERVE_INQUIRY_STATUS_SKUS = {
     "ЗС000375",  # Анавірин, eye/nasal drops 10 ml, MODES.
