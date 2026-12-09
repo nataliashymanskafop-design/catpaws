@@ -783,8 +783,9 @@ def storefront_confirms_current_price(item, product):
             or not item.get('discount')
             or item['discount'].get('type') != 'amount'):
         return False
-    url = ("https://internet-magazin-zootovarov-catpaws.prom.ua/ua/"
-           f"p{item['id']}-suhoj-korm-dlya.html")
+    # Use the actual marketplace product page (the buyer-facing price), not
+    # the legacy shop subdomain, which can expose a different representation.
+    url = f"https://prom.ua/ua/p{item['id']}-suhoj-korm-dlya.html"
     response = requests.get(url, timeout=30)
     response.raise_for_status()
     root = etree.HTML(response.content)
