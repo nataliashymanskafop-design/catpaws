@@ -30,13 +30,21 @@ class SyncTests(unittest.TestCase):
                  ({**base, 'offers': {**base['offers'], 'priceCurrency': 'USD'}}, '930 ₴', False),
                  ({**base, 'offers': {**base['offers'], 'availability': 'http://schema.org/OutOfStock'}}, '930 ₴', False),
                  (base, '1000 ₴', False)]
-        for data, regular, expected in cases:
-            response = unittest.mock.Mock(content=(
-                '<script type="application/ld+json">'+json.dumps(data)+'</script>'
-                +f'<button data-product-price="{regular}"></button>').encode())
-            with patch.object(sync.requests, 'get', return_value=response), \
-                    patch.object(sync, 'doms_december_promotion_is_current', return_value=True):
-                self.assertEqual(sync.storefront_confirms_current_price(item, product), expected)
+        for layout in ('legacy', 'marketplace', 'unrelated'):
+            for data, regular, expected in cases:
+                if layout == 'legacy':
+                    markup = f'<button data-product-price="{regular}"></button>'
+                else:
+                    marker = 'old_price' if layout == 'marketplace' else 'other_price'
+                    markup = f'<span data-qaid="{marker}" data-qaprice="{regular}">{regular}</span>'
+                response = unittest.mock.Mock(content=(
+                    '<script type="application/ld+json">'+json.dumps(data)+'</script>'
+                    +markup).encode())
+                with self.subTest(layout=layout, data=data, regular=regular), \
+                        patch.object(sync.requests, 'get', return_value=response), \
+                        patch.object(sync, 'doms_december_promotion_is_current', return_value=True):
+                    self.assertEqual(sync.storefront_confirms_current_price(item, product),
+                                     expected and layout != 'unrelated')
 
     def test_individual_readback_confirms_stale_list_without_assuming_success(self):
         item = {'id': 42, 'price': 930, 'presence': 'available',

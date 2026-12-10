@@ -800,7 +800,13 @@ def storefront_confirms_current_price(item, product):
                 or not prices_equal(offer.get('price'), expected_price)
                 or offer.get('availability', '').rsplit('/', 1)[-1] != 'InStock'):
             return False
-        normal_prices = root.xpath('//*[@data-product-price]/@data-product-price')
+        # The marketplace page exposes its crossed-out regular price through
+        # old_price/data-qaprice; the shop page used data-product-price.
+        # Retain both layouts and still require the exact regular price.
+        normal_prices = root.xpath(
+            '//*[@data-qaid="old_price"]/@data-qaprice | '
+            '//*[@data-product-price]/@data-product-price'
+        )
         return any(prices_equal(re.sub(r'[^\d.,]', '', value), item['price'])
                    for value in normal_prices)
     return False
