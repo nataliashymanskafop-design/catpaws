@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-10 11:40">
+<yml_catalog date="2026-12-11 03:55">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -1253,14 +1253,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPB46032" available="true">
+      <offer id="NPB46032" available="false">
         <name>Сухий корм для дорослих спортивних, мисливських та службових собак Active Sport Adult All Breeds 18кг</name>
         <vendorCode>NPB46032</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPB46033" available="true">
         <name>Сухий корм для стерилізованих котів та кішок Nature's Protection Sterilised 18кг</name>
@@ -1307,14 +1307,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPB46038" available="true">
+      <offer id="NPB46038" available="false">
         <name>Сухий корм для дорослих стерилізованих котів та кішок для профілактики та лікування СКХ Nature's Protection Urinary Formula-S 18кг</name>
         <vendorCode>NPB46038</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPB46039" available="true">
         <name>Сухий корм для дорослих собак всіх порід з лососем Extra Salmon Adult All Breeds 18кг</name>
@@ -2527,8 +2527,8 @@
         <vendorCode>NPS48485</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC45663N" available="true">
@@ -3202,8 +3202,8 @@
         <vendorCode>NPSC48477</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC70465-K2" available="true">
@@ -3241,15 +3241,6 @@
         <quantity_in_stock>40</quantity_in_stock>
         <stock>40</stock>
         <in_stock>1</in_stock>
-      </offer>
-      <offer id="NPSCVET47579" available="false">
-        <name>Ветеринарний дієтичний гіпоалергенний корм для собак NP Superior Care Veterinary Diet Hypoallergenic Insect Adult All Breed Dogs з білком комах, 10кг</name>
-        <vendorCode>NPSCVET47579</vendorCode>
-        <currencyId>UAH</currencyId>
-        <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
       </offer>
       <offer id="NPSCVET47580" available="true">
         <name>Ветеринарний дієтичний корм для здоров'я шкіри та шерсті собак NP Superior Care Veterinary Diet Dermatosis Salmon Adult All Breed Dogs з лососем, 1,5кг</name>
@@ -3296,14 +3287,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="SNK46102" available="true">
+      <offer id="SNK46102" available="false">
         <name>Ласощі для собак, смужки з курки з кунжутом, Nature's Protection snack for dogs chicken strips with sesame, 75г</name>
         <vendorCode>SNK46102</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="SNK46103" available="true">
         <name>Ласощі для собак, снеки з качки, Nature's Protection snack for dogs duck breast meat, 75г</name>
