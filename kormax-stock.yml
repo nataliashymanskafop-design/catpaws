@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-14 07:27">
+<yml_catalog date="2026-12-14 12:42">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -353,14 +353,14 @@
         <stock>9</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="CAN63298" available="true">
+      <offer id="CAN63298" available="false">
         <name>Харчова добавка для покращення стану шкіри і шерсті дорослих собак, 80 таблеток Nature's Protection Beauty Formula</name>
         <vendorCode>CAN63298</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="CAN63299" available="false">
         <name>Харчова добавка для зміцнення імунітету та покращення травлення у котів, 120 таблеток Nature's Protection Daily Vitamin Formula</name>
