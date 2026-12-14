@@ -358,10 +358,19 @@ class SyncTests(unittest.TestCase):
             self.assertEqual((item['price'], item['oldprice']), (price, regular))
 
     def test_prom_campaign_does_not_reprice_unavailable_goods(self):
-        source = self.campaign_offer('3199100', 3101, 4134, 'HOME FOOD')
+        source = self.campaign_offer('1018100', 3101, 4134, 'HOME FOOD')
         source.set('available', 'false')
-        self.assertEqual(self.build(source, sku='3199100'),
+        self.assertEqual(self.build(source, sku='1018100'),
                          {'id': 1, 'presence': 'not_available'})
+
+    def test_confirmed_home_food_restock_overrides_stale_site_status(self):
+        for sku in ('1038100', '3199100'):
+            with self.subTest(sku=sku):
+                source = self.campaign_offer(sku, 3101, 4134, 'HOME FOOD')
+                source.set('available', 'false')
+                item = self.build(source, sku=sku)
+                self.assertEqual(item['presence'], 'available')
+                self.assertEqual((item['price'], item['oldprice']), (3101, 4134))
 
     def test_prom_campaign_repeated_sync_is_stable_and_readback_rejects_old_discount(self):
         source = self.campaign_offer('3199100', 3101, 4134, 'HOME FOOD')
