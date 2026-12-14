@@ -5,6 +5,7 @@ from lxml import etree
 from generate_feed import DISCONTINUED_SKUS, FORCE_ZERO_SKUS, is_mono_excluded
 from normalize_feed_prices import normalize_feed_prices
 from discontinued_products import is_discontinued_offer
+from manual_availability import MANUAL_AVAILABLE_SKUS
 
 
 XML_URL = "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml"
@@ -50,6 +51,8 @@ def main():
 
         if vendor_code.strip() in FORCE_ZERO_SKUS:
             offer.set("available", "false")
+        elif vendor_code.strip() in MANUAL_AVAILABLE_SKUS:
+            offer.set("available", "true")
 
         old_code = offer.find("code")
 
