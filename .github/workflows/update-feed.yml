@@ -13,6 +13,8 @@ on:
       # Keep Mono's catalog refreshed alongside promotion synchronization changes.
       - scripts/generate_prom_update_feed.py
       - scripts/test_prom_sync.py
+      - scripts/generate_darwin_stock.py
+      - scripts/test_darwin_stock.py
       - scripts/generate_doms_stock.py
       - scripts/generate_home_food_stock.py
       - scripts/generate_kormax_stock.py
@@ -62,6 +64,9 @@ jobs:
 
       - name: Verify site availability and manual confirmations
         run: python -m unittest discover -s scripts -p test_petimpex_site_stock.py
+
+      - name: Verify Darwin stock survives missing CRM products
+        run: python -m unittest discover -s scripts -p test_darwin_stock.py
 
       # Keep a validated previous catalog if PetImpex returns truncated XML.
       # Supplier catalog availability must not block Mono stock updates.

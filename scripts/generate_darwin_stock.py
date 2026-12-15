@@ -180,12 +180,15 @@ def main():
     # Darwin не передає точну кількість. Для товарів, які постачальник
     # позначає доступними, тримаємо обережний залишок 2. Це також
     # виправляє від'ємні та нульові залишки в SalesDrive.
+    # Persist validated supplier availability before CRM writes. New site cards
+    # can be missing from the CRM catalog; a 422 must not freeze site/Mono stock.
+    # Every run retries the full CRM snapshot, so no failed write is skipped.
+    save_state(warehouse_id, published_stock)
     update_salesdrive_stock(
         api_key,
         warehouse_id,
         published_stock,
     )
-    save_state(warehouse_id, published_stock)
 
     available = sum(quantity > 0 for quantity in published_stock.values())
     unavailable = len(published_stock) - available
