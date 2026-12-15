@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:20:49Z",
+  "updatedAt": "2026-12-15T16:25:59Z",
   "total": 2418,
   "data": [
     {
@@ -56034,12 +56034,12 @@
       "code": "5600760440853",
       "price": 1519,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "SUPPLIER",
-          "stock": 0
+          "id": "DARWIN",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -56062,12 +56062,12 @@
       "code": "5600760440495",
       "price": 1519,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "SUPPLIER",
-          "stock": 0
+          "id": "DARWIN",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -56090,12 +56090,12 @@
       "code": "5600760440273",
       "price": 2201,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "SUPPLIER",
-          "stock": 0
+          "id": "DARWIN",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -56118,12 +56118,12 @@
       "code": "5600758049877",
       "price": 3018,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "SUPPLIER",
-          "stock": 0
+          "id": "DARWIN",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -56146,12 +56146,12 @@
       "code": "5600758049020",
       "price": 90,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "SUPPLIER",
-          "stock": 0
+          "id": "DARWIN",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
