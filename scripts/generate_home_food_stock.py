@@ -15,7 +15,7 @@ from home_food_treats import CAT_TREAT_BUNDLES, TREAT_CATALOG, UNAVAILABLE_TREAT
 SOURCE_CATALOG_SKUS = None
 
 
-CATALOG_XML_URL = "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml"
+CATALOG_XML_URL = "https://catpaws.com.ua/content/export/662cd88f90355628d5b10786f126be34.xml"
 OUTPUT_FILE = "public/home-food-stock.yml"
 STATE_FILE = "public/home-food-stock-state.json"
 

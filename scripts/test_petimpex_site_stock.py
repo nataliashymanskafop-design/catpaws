@@ -162,6 +162,30 @@ class PetimpexSiteAvailabilityTests(unittest.TestCase):
         self.assertEqual(len(rows), 501)
         self.assertNotIn("old-pet", rows)
 
+    def test_new_inaba_and_mps_cards_receive_fresh_supplier_status(self):
+        public = self.public_petimpex_catalog()
+        for sku, vendor in (("EUD723-1", "INABA"), ("MPS-new", "MPS")):
+            offer = etree.SubElement(public, "offer", id=sku, available="true")
+            etree.SubElement(offer, "vendorCode").text = sku
+            etree.SubElement(offer, "vendor").text = vendor
+        root, _ = site.build_feed(
+            self.catalog, {}, {}, {}, public,
+            petimpex_availability={"EUD723-1": False, "MPS-new": True},
+        )
+        rows = {o.get("id"): o for o in root.findall(".//offer")}
+        self.assertEqual(rows["EUD723-1"].get("available"), "false")
+        self.assertEqual(rows["MPS-new"].get("available"), "true")
+        self.assertIsNone(rows["MPS-new"].find("quantity_in_stock"))
+
+    def test_stock_generators_read_unfiltered_catalog_for_new_brands(self):
+        import generate_home_food_stock as home
+        import generate_petimpex_stock as pet
+        import generate_kormax_stock as kormax
+        expected = site.PETIMPEX_SITE_CATALOG_XML_URL
+        for actual in (site.CATALOG_XML_URL, home.CATALOG_XML_URL,
+                       pet.CATALOG_XML_URL, kormax.CATALOG_XML_URL):
+            self.assertEqual(actual, expected)
+
     def test_incomplete_current_catalog_cannot_erase_previous_petimpex_cards(self):
         with self.assertRaises(RuntimeError):
             self.build(public_catalog=etree.Element("offers"))

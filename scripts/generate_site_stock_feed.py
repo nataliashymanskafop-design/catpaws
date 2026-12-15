@@ -19,7 +19,7 @@ from manual_availability import MANUAL_AVAILABLE_SKUS
 # застосовуються обмеження за ціною, брендом або категорією.
 CATALOG_XML_URL = os.environ.get(
     "SITE_CATALOG_XML_URL",
-    "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml",
+    "https://catpaws.com.ua/content/export/662cd88f90355628d5b10786f126be34.xml",
 )
 OUTPUT_FILE = "public/site-stock-feed.xml"
 
@@ -49,12 +49,12 @@ PETIMPEX_STATE_FILE = "public/petimpex-stock-state.json"
 PETIMPEX_SITE_CATALOG_XML_URL = (
     "https://catpaws.com.ua/content/export/662cd88f90355628d5b10786f126be34.xml"
 )
-# These public site brands are supplied by PETIMPEX. The November warehouse
-# workbook has already been applied in Horoshop. Preserve the site's confirmed
-# binary availability instead of restoring the older October supplier XML.
+# Include new site brands in the same PetImpex availability pipeline.
+# A fresh supplier feed replaces the site's status; old source snapshots retain
+# the manually confirmed site status instead of restoring stale inventory.
 PETIMPEX_SITE_VENDORS = {
     "camon", "dolina noteci", "hyponic", "iv san bernard", "mera",
-    "maxi paws", "nuevo",
+    "maxi paws", "nuevo", "inaba", "mps",
 }
 
 

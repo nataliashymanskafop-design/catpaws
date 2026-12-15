@@ -20,7 +20,7 @@ from generate_home_food_stock import (
 
 CATALOG_XML_URL = (
     "https://catpaws.com.ua/content/export/"
-    "5d007701b07c6dab399214f2c0d6743c.xml"
+    "662cd88f90355628d5b10786f126be34.xml"
 )
 KORMAX_XLSX_URL = "https://b2b.kormaxtrade.com.ua/feeds/edq0mnq846.xlsx"
 
