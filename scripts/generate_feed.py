@@ -26,21 +26,15 @@ FORCE_ZERO_SKUS = {
     "NPSC70465-K2-12",
     # Confirmed unavailable by Natalia on 2026-11-24.
     "50014714р",  # JOSERA Mini Adult Chicken & Rice (Miniwell), 900 g x 5.
-    "5684",  # Ambrosia duck/turkey for senior/sterilized cats, 1.5 kg.
     "254181",  # Start & Go puppy/maternity 10 kg: confirmed unavailable 2026-10-14.
-    "5578",  # happyOne Insect Protein 10 kg, Darwin
     "ЗС000410",  # MODES VetSmile anti-inflammatory gum gel 25 ml: unavailable 2026-11-10.
     # Exclusion cat food 300 g: confirmed unavailable on 2026-11-11.
-    "5191",  # Exclusion Kitten Chicken, 300 g.
-    "04543",  # Exclusion Kitten Beef, 0.3 kg, 300 g.
     "5194",  # Exclusion Adult Beef, 300 g.
-    "5196",  # Exclusion Adult Tuna, 300 g.
     "5545",  # Exclusion Adult Chicken, 300 g.
     "5198",  # Exclusion Sterilized Beef, 300 g.
     "5201",  # Exclusion Sterilized Tuna, 300 g.
     "6062",  # Exclusion Sterilized Chicken, 300 g.
     "6025",  # Exclusion Sterilized 7+ Chicken, 300 g.
-    "6027",  # Exclusion Sterilized Giant Chicken, 300 g.
 } | UNAVAILABLE_TREAT_SKUS | MANUAL_UNAVAILABLE_SKUS
 
 
