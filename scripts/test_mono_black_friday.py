@@ -27,6 +27,22 @@ def offer(sku, price, regular=None, vendor="JOSERA", description=None):
 
 
 class MonoBlackFridayTests(unittest.TestCase):
+    def test_confirmed_exclusion_price_only_corrects_the_stale_snapshot(self):
+        for date, price, expected in [
+            ("2026-12-15 03:37", 664, 2549),
+            ("2026-12-15 03:37", 2549, 2549),
+            ("2026-12-15 03:37", 2400, 2400),
+            ("2026-12-15 14:01", 664, 664),
+            ("2026-12-16 03:00", 2000, 2000),
+        ]:
+            with self.subTest(date=date, price=price):
+                root = etree.Element("yml_catalog", date=date)
+                root.append(offer("5159", price, vendor="Exclusion"))
+                root.append(offer("5158", 664, vendor="Exclusion"))
+                mono.apply_confirmed_catalog_prices(root)
+                self.assertEqual(int(root[0].findtext("price")), expected)
+                self.assertEqual(int(root[1].findtext("price")), 664)
+
     def test_new_contract_assortment_is_identical_in_both_mono_formats(self):
         source = etree.Element("yml_catalog")
         offers = etree.SubElement(etree.SubElement(source, "shop"), "offers")

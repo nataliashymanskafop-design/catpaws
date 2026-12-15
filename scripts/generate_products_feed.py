@@ -2,7 +2,7 @@ from home_food_treats import restore_confirmed_treats
 import os
 import requests
 from lxml import etree
-from generate_feed import DISCONTINUED_SKUS, FORCE_ZERO_SKUS, is_mono_excluded
+from generate_feed import DISCONTINUED_SKUS, FORCE_ZERO_SKUS, is_mono_excluded, apply_confirmed_catalog_prices
 from normalize_feed_prices import normalize_feed_prices
 from discontinued_products import is_discontinued_offer
 from manual_availability import MANUAL_AVAILABLE_SKUS
@@ -19,6 +19,7 @@ def main():
 
     root = etree.fromstring(response.content)
     restore_confirmed_treats(root)
+    apply_confirmed_catalog_prices(root)
     normalize_feed_prices(root)
 
     updated = 0

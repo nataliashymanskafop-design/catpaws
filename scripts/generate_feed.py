@@ -91,6 +91,20 @@ def is_modes_bowl(offer):
     )
 
 
+def apply_confirmed_catalog_prices(root):
+    """Correct only the stale catalog snapshot predating Natalia's site fix."""
+    catalog_date = root.get("date", "")
+    if not catalog_date or catalog_date > "2026-12-15 13:58":
+        return
+    for offer in root.findall(".//offer"):
+        if ((offer.findtext("vendorCode") or "").strip() == "5159"
+                and to_int(offer.findtext("price")) == 664):
+            # Exclusion Chicken Small Breed 7 kg: confirmed site price 2549.
+            # Do not freeze prices in regenerated catalogs or override another price.
+            offer.find("price").text = "2549"
+            print("Corrected stale Exclusion 5159 price: 664 -> 2549")
+
+
 STOCK_SOURCES = (
     {
         "name": "HOME FOOD",
@@ -552,6 +566,7 @@ def main():
         response.content
     )
     restore_confirmed_treats(root)
+    apply_confirmed_catalog_prices(root)
 
     previous_feed = load_previous_feed()
     stock_by_sku = load_stock_sources(previous_feed)
