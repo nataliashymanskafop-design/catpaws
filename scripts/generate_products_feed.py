@@ -9,7 +9,6 @@ from manual_availability import MANUAL_AVAILABLE_SKUS
 
 
 XML_URL = "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml"
-MIN_PRICE = 1000
 
 
 def main():
@@ -37,13 +36,15 @@ def main():
             price = 0
 
         # Prices and campaign text must match the site without marketplace overrides.
-        if price <= MIN_PRICE:
+        # No commercial minimum price; invalid/non-positive prices stay out.
+        if price <= 0:
             offer.getparent().remove(offer)
             continue    
         offer.find("price").text = format(price, ".2f")
         vendor_code = offer.findtext("vendorCode")
 
-        if not vendor_code:
+        if not vendor_code or not vendor_code.strip():
+            offer.getparent().remove(offer)
             continue
         if vendor_code.strip() == "NPS24432" or is_discontinued_offer(offer):
             offer.getparent().remove(offer)
@@ -82,4 +83,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

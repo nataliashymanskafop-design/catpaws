@@ -1,6 +1,7 @@
 from home_food_treats import UNAVAILABLE_TREAT_SKUS, restore_confirmed_treats
 import json
 import os
+import re
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
@@ -18,7 +19,6 @@ PREVIOUS_FEED_FILE = "previous-offers-response.json"
 
 DEFAULT_WAREHOUSE_ID = "SUPPLIER"
 OWN_STOCK_STATE_FILE = "public/own-stock-state.json"
-MIN_PRICE = 1000
 # Confirmed unavailable; only restore after the supplier confirms stock.
 FORCE_ZERO_SKUS = {
     # Natalia confirmed no stock on 2026-11-25; include the 12-pouch bundle.
@@ -44,11 +44,20 @@ FORCE_ZERO_SKUS = {
 } | UNAVAILABLE_TREAT_SKUS | MANUAL_UNAVAILABLE_SKUS
 
 
-# Mono-only exclusions: delivery costs make these products unprofitable.
 # Private customer product; exclude from both Mono feeds.
-MONO_EXCLUDED_SKUS = {"3158100"}
+MONO_EXCLUDED_SKUS = {
+    "3158100",
+    # Different packs currently share a vendorCode in the source catalog.
+    # A shared Mono code/stock would let the wrong pack be sold at its price.
+    "ЗС000378",  # MODES shampoo: 15 ml and 20 x 15 ml.
+    "ЗС000379",  # MODES shampoo: 15 ml and 20 x 15 ml.
+    "ЗС000441",  # MODES Unofen: 5 ml and 10 ml.
+}
 
-MONO_EXCLUDED_BRANDS = {"rafi", "gattino", "clearcat", "catroyale", "catroyal"}
+# The new Mono contract removes price, litter and training-pad restrictions.
+# Keep the previous RAFI and toilet exclusions, plus bowls and toys of any brand.
+MONO_EXCLUDED_BRANDS = {"rafi", "gattino"}
+MONO_EXCLUDED_CATEGORY_IDS = {"1112", "1113", "1119"}
 
 
 def is_mono_excluded(offer):
@@ -62,13 +71,14 @@ def is_mono_excluded(offer):
     if vendor in MONO_EXCLUDED_BRANDS:
         return True
 
-    return vendor in {"modes", "модес"} and (
-        is_modes_bowl(offer)
-        or any(keyword in name for keyword in (
-            "пелюш", "пелен", "pee pad", "training pad", "puppy pad",
-            "absorbent pad", "diaper",
-        ))
-    )
+    if (offer.findtext("categoryId") or "").strip() in MONO_EXCLUDED_CATEGORY_IDS:
+        return True
+
+    # Also protect against missing/changed category mappings. Word matching
+    # avoids excluding pet food simply because its name contains "toy breed".
+    return bool(re.search(r"\b(?:миска|миски|миску|мисок|bowl|bowls)\b", name)) or any(
+        keyword in name for keyword in ("іграш", "игруш", "dog toy", "cat toy", "pet toy")
+    ) or bool(re.match(r"toys?\b", name))
 
 
 def is_modes_bowl(offer):
@@ -326,15 +336,13 @@ def build_offer(offer, stock_by_sku, own_stock):
     # Mono must publish the site's exact price, including HOME FOOD promotions.
     price = to_int(offer.findtext("price"))
 
-    price_allowed = price > MIN_PRICE
-
-    # Товари нижче мінімальної ціни відсутні у products-feed.xml,
-    # тому не залишаємо їх і в offers-response.json навіть з нульовим
-    # залишком. Обидва Mono-фіди повинні містити однаковий набір кодів.
-    if not price_allowed:
+    # No commercial minimum price. Reject only invalid/non-positive prices.
+    if price <= 0:
         return None
 
     normalized_code = code.strip()
+    if not normalized_code:
+        return None
     if normalized_code == "NPS24432" or normalized_code in DISCONTINUED_SKUS:
         return None
     stock_source = stock_by_sku.get(" ".join(normalized_code.split()))
@@ -343,13 +351,13 @@ def build_offer(offer, stock_by_sku, own_stock):
     if own_quantity > 0:
         # Викуплений або повернений товар фізично лежить на власному складі,
         # незалежно від його початкового постачальника.
-        stock = own_quantity if price_allowed else 0
+        stock = own_quantity
         warehouse_id = DEFAULT_WAREHOUSE_ID
         days_to_dispatch = get_days_to_dispatch()
     elif stock_source:
         # Для підключених складів джерелом наявності є складський стан,
         # а не ознака available із сайту, яка може оновитися пізніше.
-        stock = stock_source["stock"] if price_allowed else 0
+        stock = stock_source["stock"]
         warehouse_id = stock_source["warehouse_id"]
         days_to_dispatch = get_days_to_dispatch(
             stock_source["dispatch_days"],
@@ -601,4 +609,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

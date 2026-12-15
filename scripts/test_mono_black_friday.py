@@ -27,6 +27,61 @@ def offer(sku, price, regular=None, vendor="JOSERA", description=None):
 
 
 class MonoBlackFridayTests(unittest.TestCase):
+    def test_new_contract_assortment_is_identical_in_both_mono_formats(self):
+        source = etree.Element("yml_catalog")
+        offers = etree.SubElement(etree.SubElement(source, "shop"), "offers")
+        cases = [
+            ("cheap-food", 5, "HOME FOOD", "Корм для котів", "", True),
+            ("former-boundary", 1000, "JOSERA", "Корм для собак", "", True),
+            ("catroyal-litter", 297, "CATROYALE", "Наповнювач CAT ROYAL", "1118", True),
+            ("clearcat-litter", 300, "CLEARCAT", "Наповнювач CLEARCAT", "1118", True),
+            ("modes-litter", 299, "ModeS", "Наповнювач MODES", "1118", True),
+            ("modes-pads", 412, "ModeS", "Пелюшки PetSanit", "1094", True),
+            ("english-pads", 50, "MODES", "Puppy training pads", "", True),
+            ("toy-breed-food", 100, "OTHER", "Корм для собак toy breed", "", True),
+            ("other-bowl", 1250, "OTHER", "Миска для кота", "", False),
+            ("bowl-category", 1500, "OTHER", "Stainless steel 2 litres", "1112", False),
+            ("other-toy", 1200, "OTHER", "Іграшка для собак", "", False),
+            ("toy-category", 1200, "OTHER", "М'яч LED", "1113", False),
+            ("english-toy", 99, "OTHER", "Dog toy ball", "", False),
+            ("toilet", 1500, "CATROYALE", "Туалет для кота", "1119", False),
+            ("rafi", 10, "RAFI", "Корм RAFI", "", False),
+            ("3158100", 3500, "HOME FOOD", "Приватний товар", "", False),
+            ("ЗС000378", 31, "MODES", "Шампунь 15 мл", "", False),
+            ("ЗС000378", 670, "MODES", "Шампунь 20 x 15 мл", "", False),
+            ("ЗС000379", 42, "MODES", "Шампунь 15 мл", "", False),
+            ("ЗС000441", 113, "MODES", "Унофен 10 мл", "", False),
+            ("zero-price", 0, "OTHER", "Корм", "", False),
+            ("  ", 10, "OTHER", "Корм", "", False),
+        ]
+        for sku, price, vendor, name, category, allowed in cases:
+            row = offer(sku, price, vendor=vendor)
+            row.find("name").text = name
+            if category:
+                etree.SubElement(row, "categoryId").text = category
+            offers.append(row)
+        expected = {sku for sku, _, _, _, _, allowed in cases if allowed}
+        response = Mock(content=etree.tostring(source))
+        response.raise_for_status.return_value = None
+        cwd = os.getcwd()
+        try:
+            with tempfile.TemporaryDirectory() as temp, patch.object(mono.requests, "get", return_value=response), \
+                 patch.object(mono, "load_stock_sources", return_value={}), \
+                 patch.object(mono, "load_own_stock", return_value={sku: 2 for sku in expected}), \
+                 patch.object(mono, "restore_confirmed_treats", side_effect=lambda root: root), \
+                 patch.object(products, "restore_confirmed_treats", side_effect=lambda root: root), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                os.chdir(temp)
+                mono.main()
+                products.main()
+                data = json.loads(Path("public/offers-response.json").read_text())["data"]
+                catalog = etree.parse("public/products-feed.xml")
+                self.assertEqual({item["code"] for item in data}, expected)
+                self.assertEqual({row.findtext("code") for row in catalog.findall(".//offer")}, expected)
+                self.assertTrue(all(item["stock"] == 2 for item in data))
+        finally:
+            os.chdir(cwd)
+
     def test_josera_uses_the_exact_site_price_for_both_discount_levels(self):
         for sku, price, regular in [
             ("50003279", 2888, 3610),
@@ -101,7 +156,7 @@ class MonoBlackFridayTests(unittest.TestCase):
         update_black_friday_description(source, 20)
         self.assertEqual(source.findtext("description"), "ЧОРНА П’ЯТНИЦЯ HOME FOOD: знижка 20%. Протеїн 25%.")
 
-    def test_both_mono_formats_match_the_site_and_apply_the_existing_price_floor(self):
+    def test_both_mono_formats_match_the_site_without_a_minimum_price(self):
         source = etree.Element("yml_catalog")
         offers = etree.SubElement(etree.SubElement(source, "shop"), "offers")
         rows = [
@@ -144,9 +199,9 @@ class MonoBlackFridayTests(unittest.TestCase):
                 self.assertEqual(actual["1038100"], (2746, 3231))
                 self.assertEqual(actual["3199100"], (3101, 4134))
                 self.assertEqual(actual["3058110"], (2955, 3940))
-                self.assertNotIn("1018100", actual)  # The site's 975 UAH stays below the strict floor.
-                self.assertNotIn("1028100", actual)
-                self.assertNotIn("3058004", actual)
+                self.assertEqual(actual["1018100"], (975, 1300))
+                self.assertEqual(actual["1028100"], (938, 1250))
+                self.assertEqual(actual["3058004"], (152, 217))
                 hairball = next(o for o in catalog.findall(".//offer") if o.findtext("vendorCode") == "3058110")
                 self.assertIn("знижка 25%", hairball.findtext("description"))
                 self.assertEqual({x["code"]: x["stock"] for x in price_feed["data"]},
