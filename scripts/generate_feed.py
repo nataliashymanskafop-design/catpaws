@@ -54,8 +54,8 @@ MONO_EXCLUDED_SKUS = {
     "ЗС000441",  # MODES Unofen: 5 ml and 10 ml.
 }
 
-# The new Mono contract removes price, litter and training-pad restrictions.
-# Keep the previous RAFI and toilet exclusions, plus bowls and toys of any brand.
+# No commercial minimum price; training pads remain allowed.
+# Keep RAFI/toilet/bowl/toy exclusions and omit MODES/happyOne litter.
 MONO_EXCLUDED_BRANDS = {"rafi", "gattino"}
 MONO_EXCLUDED_CATEGORY_IDS = {"1112", "1113", "1119"}
 
@@ -69,6 +69,13 @@ def is_mono_excluded(offer):
     name = " ".join((offer.findtext("name") or "").split()).casefold()
 
     if vendor in MONO_EXCLUDED_BRANDS:
+        return True
+
+    # Natalia requested these litters removed from Mono on 2026-12-15.
+    # Match the product type so their food, pads and waste bags stay allowed.
+    if vendor in {"modes", "модес", "happyone"} and any(
+        keyword in name for keyword in ("наповню", "наполн", "litter")
+    ):
         return True
 
     if (offer.findtext("categoryId") or "").strip() in MONO_EXCLUDED_CATEGORY_IDS:
