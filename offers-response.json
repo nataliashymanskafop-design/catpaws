@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:13:07Z",
+  "updatedAt": "2026-12-15T12:10:42Z",
   "total": 2426,
   "data": [
     {
@@ -2555,11 +2555,11 @@
       "price": 254,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 5
         }
       ],
       "warranty_type": "no",
@@ -17868,7 +17868,7 @@
     },
     {
       "code": "5159",
-      "price": 664,
+      "price": 2549,
       "old_price": null,
       "availability": true,
       "stock": 2,
@@ -19747,11 +19747,11 @@
       "price": 131,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 48,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 50
+          "stock": 48
         }
       ],
       "warranty_type": "no",
@@ -23723,11 +23723,11 @@
       "price": 97,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 49,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 50
+          "stock": 49
         }
       ],
       "warranty_type": "no",
@@ -35847,11 +35847,11 @@
       "price": 412,
       "old_price": null,
       "availability": true,
-      "stock": 41,
+      "stock": 39,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 41
+          "stock": 39
         }
       ],
       "warranty_type": "no",
@@ -41727,34 +41727,6 @@
       "price": 557,
       "old_price": null,
       "availability": true,
-      "stock": 13,
-      "warehouses": [
-        {
-          "id": "TERRAVET",
-          "stock": 13
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 1,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "ЗС000477",
-      "price": 564,
-      "old_price": null,
-      "availability": true,
       "stock": 33,
       "warehouses": [
         {
@@ -41779,15 +41751,43 @@
       "manufacture": null
     },
     {
+      "code": "ЗС000477",
+      "price": 564,
+      "old_price": null,
+      "availability": true,
+      "stock": 32,
+      "warehouses": [
+        {
+          "id": "TERRAVET",
+          "stock": 32
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 1,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "ЗС000478",
       "price": 525,
       "old_price": null,
       "availability": true,
-      "stock": 43,
+      "stock": 42,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 43
+          "stock": 42
         }
       ],
       "warranty_type": "no",
@@ -54690,12 +54690,12 @@
       "code": "ЗС000357",
       "price": 174,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 50,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 0
+          "stock": 50
         }
       ],
       "warranty_type": "no",
@@ -54746,12 +54746,12 @@
       "code": "ЗС000359",
       "price": 174,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 50,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 0
+          "stock": 50
         }
       ],
       "warranty_type": "no",
@@ -57435,11 +57435,11 @@
       "price": 183,
       "old_price": null,
       "availability": true,
-      "stock": 1,
+      "stock": 23,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 1
+          "stock": 23
         }
       ],
       "warranty_type": "no",
@@ -59002,12 +59002,12 @@
       "code": "ЗС000255",
       "price": 58,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
