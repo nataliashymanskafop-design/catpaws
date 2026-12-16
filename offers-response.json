@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:36:21Z",
+  "updatedAt": "2026-12-16T07:53:53Z",
   "total": 2415,
   "data": [
     {
@@ -7,11 +7,11 @@
       "price": 2460,
       "old_price": 2894,
       "availability": true,
-      "stock": 4,
+      "stock": 3,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 4
+          "stock": 3
         }
       ],
       "warranty_type": "no",
@@ -371,11 +371,11 @@
       "price": 2884,
       "old_price": null,
       "availability": true,
-      "stock": 12,
+      "stock": 11,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 12
+          "stock": 11
         }
       ],
       "warranty_type": "no",
@@ -35004,8 +35004,8 @@
     },
     {
       "code": "720474 - 142",
-      "price": 176,
-      "old_price": 271,
+      "price": 1056,
+      "old_price": 1625,
       "availability": true,
       "stock": 2,
       "warehouses": [
