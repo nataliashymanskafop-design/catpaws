@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:54:53Z",
+  "updatedAt": "2026-12-16T08:06:33Z",
   "total": 2415,
   "data": [
     {
@@ -55278,12 +55278,12 @@
       "code": "NPPR10088-K2",
       "price": 48,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
