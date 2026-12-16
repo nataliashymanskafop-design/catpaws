@@ -10,7 +10,7 @@ from lxml import etree
 from generate_home_food_stock import download
 from generate_feed import FORCE_ZERO_SKUS, is_modes_bowl
 from normalize_feed_prices import normalize_price
-from petimpex_retail_units import retail_pack_price
+from petimpex_retail_units import add_retail_packs
 from generate_petimpex_catalog import OUTPUT_FILE as CLEAN_PETIMPEX_FILE
 from discontinued_products import is_discontinued_offer
 from manual_availability import MANUAL_AVAILABLE_SKUS
@@ -60,7 +60,7 @@ PETIMPEX_SITE_VENDORS = {
 
 
 def load_petimpex_prices(payload, tracked_skus):
-    supplier_root = etree.fromstring(payload)
+    supplier_root = add_retail_packs(etree.fromstring(payload))
     offers = supplier_root.xpath(".//offer")
     if len(offers) < 1000:
         raise RuntimeError("PetImpex price source is empty or incomplete")
@@ -73,7 +73,7 @@ def load_petimpex_prices(payload, tracked_skus):
         # Supplier bundles without retail prices must not overwrite site prices.
         if value is None:
             continue
-        price = retail_pack_price(sku, value)
+        price = normalize_price(value)
         if float(price) <= 0:
             continue
         prices[sku] = price
@@ -290,7 +290,7 @@ def petimpex_payload():
 
 
 def fresh_petimpex_availability(payload, tracked_skus, now=None):
-    source = etree.fromstring(payload)
+    source = add_retail_packs(etree.fromstring(payload))
     offers = source.findall(".//offer")
     if len(offers) < 1000:
         raise RuntimeError("Fresh PetImpex availability source is incomplete")

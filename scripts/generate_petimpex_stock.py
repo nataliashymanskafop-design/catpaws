@@ -1,3 +1,4 @@
+from petimpex_retail_units import add_retail_packs
 import json
 from manual_availability import MANUAL_UNAVAILABLE_SKUS
 import os
@@ -51,7 +52,7 @@ def load_supplier_feed():
             payload = handle.read()
     else:
         payload = download(PETIMPEX_XML_URL)
-    root = etree.fromstring(payload)
+    root = add_retail_packs(etree.fromstring(payload))
     products = {}
 
     for offer in root.xpath(".//offer"):
