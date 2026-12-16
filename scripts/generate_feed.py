@@ -41,6 +41,11 @@ FORCE_ZERO_SKUS = {
 # Private customer product; exclude from both Mono feeds.
 MONO_EXCLUDED_SKUS = {
     "3158100",
+    # Natalia excluded hay from Mono on 2026-12-16.
+    "ЗС000252",  # Planina Original Mix.
+    "ЗС000253",  # Planina Herbal Mint.
+    "ЗС000254",  # Planina Detox Hay.
+    "ЗС000255",  # Planina Energy Hay.
     # Different packs currently share a vendorCode in the source catalog.
     # A shared Mono code/stock would let the wrong pack be sold at its price.
     "ЗС000378",  # MODES shampoo: 15 ml and 20 x 15 ml.
