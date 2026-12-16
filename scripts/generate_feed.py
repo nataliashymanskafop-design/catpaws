@@ -100,6 +100,22 @@ def is_modes_bowl(offer):
 def apply_confirmed_catalog_prices(root):
     """Correct only the stale catalog snapshot predating Natalia's site fix."""
     catalog_date = root.get("date", "")
+    # The 09:51 export still reflects the temporary kit-on-single edit. The
+    # site single was restored and separate kit variants saved afterwards.
+    # Correct this exact stale snapshot only; regenerated catalogs own prices.
+    if catalog_date and catalog_date <= "2026-12-16 09:51":
+        for offer in root.findall(".//offer"):
+            if ((offer.findtext("vendorCode") or "").strip() == "720474 - 142"
+                    and to_int(offer.findtext("price")) == 1056
+                    and "6 × 400 г" in (offer.findtext("name") or "")):
+                offer.find("price").text = "176"
+                if offer.find("oldprice") is not None:
+                    offer.find("oldprice").text = "270"
+                offer.find("name").text = (
+                    "Вологий корм MERA VITAL Skin Control для дорослих собак "
+                    "при дерматозах та надмірному випаданні шерсті, 400 г"
+                )
+                print("Corrected stale MERA single SKU mistakenly exported as a kit")
     if not catalog_date or catalog_date > "2026-12-15 13:58":
         return
     for offer in root.findall(".//offer"):

@@ -43,6 +43,18 @@ class MonoBlackFridayTests(unittest.TestCase):
                 self.assertEqual(int(root[0].findtext("price")), expected)
                 self.assertEqual(int(root[1].findtext("price")), 664)
 
+    def test_stale_mera_kit_on_single_snapshot_is_corrected_only_until_refresh(self):
+        for date, expected in [("2026-12-16 09:51", "176"), ("2026-12-16 10:20", "1056")]:
+            root = etree.Element("yml_catalog", date=date)
+            row = offer("720474 - 142", 1056, regular=1625, vendor="MERA")
+            row.find("name").text = "Набір MERA Skin Control, 6 × 400 г"
+            root.append(row)
+            other = offer("720474 - 142 - 6", 1056, regular=1625, vendor="MERA")
+            root.append(other)
+            mono.apply_confirmed_catalog_prices(root)
+            self.assertEqual(row.findtext("price"), expected)
+            self.assertEqual(other.findtext("price"), "1056")
+
     def test_new_contract_assortment_is_identical_in_both_mono_formats(self):
         source = etree.Element("yml_catalog")
         offers = etree.SubElement(etree.SubElement(source, "shop"), "offers")
