@@ -4,6 +4,7 @@ from manual_availability import MANUAL_UNAVAILABLE_SKUS
 from lxml import etree
 from generate_home_food_stock import download
 from normalize_feed_prices import normalize_feed_prices, normalize_price
+from petimpex_retail_units import apply_retail_pack
 
 SOURCE_URL = "https://files.petimpex.com/shimanskay/Shimanskaya.xml.yml"
 OUTPUT_FILE = "public/petimpex-clean.xml"
@@ -22,6 +23,7 @@ def clean_catalog(payload):
         if not code or code in seen:
             raise RuntimeError(f"Missing or duplicate PetImpex article: {code}")
         seen.add(code)
+        apply_retail_pack(offer, code)
         if code in MANUAL_UNAVAILABLE_SKUS:
             offer.set("available", "false")
             for field, value in (("quantity_in_stock", "0"), ("stock", "0"), ("in_stock", "0")):

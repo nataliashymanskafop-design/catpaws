@@ -23,6 +23,8 @@ on:
       - scripts/test_petimpex_site_stock.py
       - scripts/normalize_feed_prices.py
       - scripts/generate_petimpex_catalog.py
+      - scripts/petimpex_retail_units.py
+      - scripts/test_petimpex_retail_units.py
       - scripts/generate_terravet_stock.py
       - scripts/josera_stock.py
       - scripts/generate_josera_crm_stock.py
@@ -64,6 +66,9 @@ jobs:
 
       - name: Verify site availability and manual confirmations
         run: python -m unittest discover -s scripts -p test_petimpex_site_stock.py
+
+      - name: Verify confirmed PetImpex retail pack prices
+        run: python -m unittest discover -s scripts -p test_petimpex_retail_units.py
 
       - name: Verify Darwin stock survives missing CRM products
         run: python -m unittest discover -s scripts -p test_darwin_stock.py

@@ -10,6 +10,7 @@ from lxml import etree
 from generate_home_food_stock import download
 from generate_feed import FORCE_ZERO_SKUS, is_modes_bowl
 from normalize_feed_prices import normalize_price
+from petimpex_retail_units import retail_pack_price
 from generate_petimpex_catalog import OUTPUT_FILE as CLEAN_PETIMPEX_FILE
 from discontinued_products import is_discontinued_offer
 from manual_availability import MANUAL_AVAILABLE_SKUS
@@ -72,7 +73,7 @@ def load_petimpex_prices(payload, tracked_skus):
         # Supplier bundles without retail prices must not overwrite site prices.
         if value is None:
             continue
-        price = normalize_price(value)
+        price = retail_pack_price(sku, value)
         if float(price) <= 0:
             continue
         prices[sku] = price
