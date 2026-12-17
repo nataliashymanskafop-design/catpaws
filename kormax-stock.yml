@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-17 08:53">
+<yml_catalog date="2026-12-17 15:58">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -740,14 +740,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK45100" available="true">
+      <offer id="KIK45100" available="false">
         <name>Вологий корм для кошенят з індичкою та лососем Nature's Protection Kitten Turkey&amp;Salmon 400г</name>
         <vendorCode>KIK45100</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="KIK45514" available="true">
         <name>Мус для цуценят Nature's Protection Puppy Starter Mousse Chicken 200 г</name>
@@ -1375,8 +1375,8 @@
         <vendorCode>NPB46051</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPB46244" available="false">
@@ -1762,8 +1762,8 @@
         <vendorCode>NPPR47924</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>60</quantity_in_stock>
-        <stock>60</stock>
+        <quantity_in_stock>54</quantity_in_stock>
+        <stock>54</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPPR47924_box" available="true">
@@ -1771,8 +1771,8 @@
         <vendorCode>NPPR47924_box</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>4</quantity_in_stock>
+        <stock>4</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPPR47925" available="true">
@@ -3116,23 +3116,23 @@
         <stock>3</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC47912-K2" available="true">
+      <offer id="NPSC47912-K2" available="false">
         <name>Вологий корм для юніорів з кроликом і крилем Superior Care Junior Grain Free Rabbit and Krill, 85 г, 85 г</name>
         <vendorCode>NPSC47912-K2</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>48</quantity_in_stock>
-        <stock>48</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="NPSC47912-K2_box" available="true">
+      <offer id="NPSC47912-K2_box" available="false">
         <name>Вологий корм для юніорів з кроликом і крилем Superior Care Junior Grain Free Rabbit and Krill, 85 г, 85 г * 12 шт</name>
         <vendorCode>NPSC47912-K2_box</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>4</quantity_in_stock>
-        <stock>4</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPSC48464" available="true">
         <name>Nature's Protection Superior Care White Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з качкою, 1,5 кг</name>
@@ -3256,8 +3256,8 @@
         <vendorCode>NPSCVET47581</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="SNK46087" available="true">
@@ -3440,14 +3440,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="SNK46143" available="true">
+      <offer id="SNK46143" available="false">
         <name>Ласощі для собак, скибочки качки з морською капустою, Nature's Protection Lifestyle snack for dogs soft duck dices with seaweed, 75г</name>
         <vendorCode>SNK46143</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="SNK46144" available="true">
         <name>Ласощі для собак, скибочки кролятини з насінням Чіа, Nature's Protection Lifestyle snack for dogs soft rabbit dices with chia seeds, 75г</name>
