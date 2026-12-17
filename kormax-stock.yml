@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-17 15:58">
+<yml_catalog date="2026-12-17 20:55">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -997,8 +997,8 @@
         <vendorCode>KIKNPSC47273</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIKNPSC47651" available="true">
@@ -1357,8 +1357,8 @@
         <vendorCode>NPB46047</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPB46050" available="false">
@@ -1942,8 +1942,8 @@
         <vendorCode>NPS45727</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45728" available="true">
@@ -1951,8 +1951,8 @@
         <vendorCode>NPS45728</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45729" available="true">
@@ -2959,8 +2959,8 @@
         <vendorCode>NPSC47630</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC47631" available="true">
@@ -3193,8 +3193,8 @@
         <vendorCode>NPSC48476</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC48477" available="false">
@@ -3242,14 +3242,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSCVET47580" available="true">
+      <offer id="NPSCVET47580" available="false">
         <name>Ветеринарний дієтичний корм для здоров'я шкіри та шерсті собак NP Superior Care Veterinary Diet Dermatosis Salmon Adult All Breed Dogs з лососем, 1,5кг</name>
         <vendorCode>NPSCVET47580</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPSCVET47581" available="true">
         <name>Ветеринарний дієтичний корм для здоров'я шкіри та шерсті собак NP Superior Care Veterinary Diet Dermatosis Salmon Adult All Breed Dogs з лососем, 10кг</name>
@@ -4223,14 +4223,14 @@
         <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPLRAN70381" available="false">
+      <offer id="TPLRAN70381" available="true">
         <name>Рушник круглий для домашніх тварин з мікрофібри Tauro Pro Line, рожевий із блакитними деталями та китицями, 150×150 см</name>
         <vendorCode>TPLRAN70381</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPLRAN70402" available="true">
         <name>Рушник високопоглинальний для домашніх тварин з мікрофібри Tauro Pro Line, принт «австралійські вівчарки», 80×160 см</name>
@@ -4250,14 +4250,14 @@
         <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPLRAN70404" available="false">
+      <offer id="TPLRAN70404" available="true">
         <name>Рушник високопоглинальний для домашніх тварин з мікрофібри Tauro Pro Line, принт «тер’єри», 80×160 см</name>
         <vendorCode>TPLRAN70404</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPLUNC70594" available="true">
         <name>Tauro Pro Line Ultra Natural Care Wire Coat Шампунь для собак і котів з жорсткою шерстю, 400 мл</name>
