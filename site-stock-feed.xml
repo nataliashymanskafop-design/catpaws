@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-18 09:51">
+<yml_catalog date="2026-12-18 10:31">
   <shop>
     <offers>
       <offer id="1018100" available="true">
@@ -3157,7 +3157,7 @@
       </offer>
       <offer id="ЗС000202" available="true">
         <vendorCode>ЗС000202</vendorCode>
-        <quantity_in_stock>36</quantity_in_stock>
+        <quantity_in_stock>33</quantity_in_stock>
       </offer>
       <offer id="ЗС000349" available="true">
         <vendorCode>ЗС000349</vendorCode>
@@ -4304,7 +4304,7 @@
       </offer>
       <offer id="ЗС000454" available="true">
         <vendorCode>ЗС000454</vendorCode>
-        <quantity_in_stock>29</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
       </offer>
       <offer id="ЗС000452" available="true">
         <vendorCode>ЗС000452</vendorCode>
@@ -4316,7 +4316,7 @@
       </offer>
       <offer id="ЗС000425" available="true">
         <vendorCode>ЗС000425</vendorCode>
-        <quantity_in_stock>36</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
       </offer>
       <offer id="ЗС000426" available="true">
         <vendorCode>ЗС000426</vendorCode>
@@ -5150,7 +5150,7 @@
       </offer>
       <offer id="ЗС000492" available="true">
         <vendorCode>ЗС000492</vendorCode>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
       </offer>
       <offer id="ЗС000493" available="true">
         <vendorCode>ЗС000493</vendorCode>
@@ -8741,7 +8741,7 @@
         <price>221.76</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AG0380" available="true">
+      <offer id="AG0380" available="false">
         <vendorCode>AG0380</vendorCode>
         <price>101.64</price>
         <currencyId>UAH</currencyId>
@@ -8816,7 +8816,7 @@
         <price>425.52</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B781/B" available="true">
+      <offer id="B781/B" available="false">
         <vendorCode>B781/B</vendorCode>
         <price>330.24</price>
         <currencyId>UAH</currencyId>
@@ -8921,7 +8921,7 @@
         <price>452.52</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B781/A" available="true">
+      <offer id="B781/A" available="false">
         <vendorCode>B781/A</vendorCode>
         <price>308.04</price>
         <currencyId>UAH</currencyId>
@@ -9036,7 +9036,7 @@
         <price>374.7</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B335/B" available="true">
+      <offer id="B335/B" available="false">
         <vendorCode>B335/B</vendorCode>
         <price>317.52</price>
         <currencyId>UAH</currencyId>
@@ -9301,7 +9301,7 @@
         <price>122.28</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AH4177" available="true">
+      <offer id="AH4177" available="false">
         <vendorCode>AH4177</vendorCode>
         <price>422.34</price>
         <currencyId>UAH</currencyId>
@@ -9731,7 +9731,7 @@
         <price>228.66</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AF255" available="true">
+      <offer id="AF255" available="false">
         <vendorCode>AF255</vendorCode>
         <price>115.92</price>
         <currencyId>UAH</currencyId>
@@ -9881,7 +9881,7 @@
         <price>176.28</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B189/D" available="true">
+      <offer id="B189/D" available="false">
         <vendorCode>B189/D</vendorCode>
         <price>274.68</price>
         <currencyId>UAH</currencyId>
@@ -9891,7 +9891,7 @@
         <price>214.38</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AG102" available="true">
+      <offer id="AG102" available="false">
         <vendorCode>AG102</vendorCode>
         <price>157.2</price>
         <currencyId>UAH</currencyId>
@@ -10446,7 +10446,7 @@
         <price>132.06</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="S10030100" available="true">
+      <offer id="S10030100" available="false">
         <vendorCode>S10030100</vendorCode>
         <price>73.02</price>
         <currencyId>UAH</currencyId>
@@ -11993,7 +11993,7 @@
         <price>170.76</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="EU133" available="false">
+      <offer id="EU133" available="true">
         <vendorCode>EU133</vendorCode>
         <price>808.26</price>
         <currencyId>UAH</currencyId>

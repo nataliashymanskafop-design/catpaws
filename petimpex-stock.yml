@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-18 09:51">
+<yml_catalog date="2026-12-18 10:30">
   <shop>
     <name>CatPaws PETIMPEX stock</name>
     <company>CatPaws</company>
@@ -331,8 +331,8 @@
         <vendorCode>024645</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="024674" available="true">
@@ -1640,14 +1640,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="10.214" available="true">
+      <offer id="10.214" available="false">
         <name>Переноска IATA BRACCO TRAVEL 4, з поїлкою, 70х50х51,5 см (6шт в кор)</name>
         <vendorCode>10.214</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="10.215" available="false">
         <name>Переноска IATA BRACCO TRAVEL 5, з поїлкою, 81х60х61см (3шт в кор)</name>
@@ -2221,8 +2221,8 @@
         <vendorCode>15659</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
+        <quantity_in_stock>2</quantity_in_stock>
+        <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="15660" available="true">
@@ -2909,14 +2909,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="26.5KDK.00290" available="true">
+      <offer id="26.5KDK.00290" available="false">
         <name>Бентонітовий наповнювач KOTIX Baby Powder рожевий, 5л</name>
         <vendorCode>26.5KDK.00290</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="26.5KDK.00291" available="true">
         <name>Бентонітовий наповнювач KOTIX марсельске мило, бірюзові гранули, 5л</name>
@@ -3094,8 +3094,8 @@
         <vendorCode>30010-5</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="30010-6" available="false">
@@ -3121,8 +3121,8 @@
         <vendorCode>30012-5</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="30012-6" available="true">
@@ -3251,32 +3251,32 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="30101-8" available="true">
+      <offer id="30101-8" available="false">
         <name>Іграшка "AGILITY"для котів вудочка дерев'яна з пір'ям та шкіряними смужками 40 см</name>
         <vendorCode>30101-8</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="30102-8" available="true">
+      <offer id="30102-8" available="false">
         <name>Іграшка "AGILITY"для котів вудочка дерев'яна бантик з бубонами та дзвіночком 40 см</name>
         <vendorCode>30102-8</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="30103-8" available="true">
+      <offer id="30103-8" available="false">
         <name>Іграшка "AGILITY"для котів вудочка пластик метелик з пір'ям та дзвіночком 35 см</name>
         <vendorCode>30103-8</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="30104-8" available="true">
         <name>Іграшка "AGILITY"для котів вудочка пластик котик з пір'ям та дзвіночком 35 см</name>
@@ -3292,8 +3292,8 @@
         <vendorCode>30105-8</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="3012" available="true">
@@ -4178,32 +4178,32 @@
         <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="417,26" available="true">
+      <offer id="417,26" available="false">
         <name>Шлея нейлонова Benny,1 х25-40 см (10 шт/уп.)</name>
         <vendorCode>417,26</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="417,27" available="true">
+      <offer id="417,27" available="false">
         <name>Шлея нейлонова Benny,1,5 х30-45 см (10 шт/уп.)</name>
         <vendorCode>417,27</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="417,28" available="true">
+      <offer id="417,28" available="false">
         <name>Шлея нейлонова Benny,2х40-60 см (10 шт/уп.)</name>
         <vendorCode>417,28</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="417,31" available="true">
         <name>Повідець світловідбиваючий Benny,1,0х120см (різні кольори) (10 шт/уп.)</name>
@@ -4259,14 +4259,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="417,74" available="true">
+      <offer id="417,74" available="false">
         <name>Шлея нейлонова Benny,2 х40-60 см (10 шт/уп.)</name>
         <vendorCode>417,74</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="417,75" available="true">
         <name>Шлея нейлонова Benny,2,5х50-75см (10 шт/уп.)</name>
@@ -4313,14 +4313,14 @@
         <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="419,85" available="true">
+      <offer id="419,85" available="false">
         <name>Шлея нейлонова Expert, 28-32 см ,1-3 кг (голуба, коричнева) (10 шт/уп.)</name>
         <vendorCode>419,85</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="4210800" available="false">
         <name>Підставка для ножиць із плексигласу Iv San Bernard, прозора</name>
@@ -5389,8 +5389,8 @@
         <vendorCode>482,37</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="482,41" available="true">
@@ -5461,8 +5461,8 @@
         <vendorCode>482,53</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="482,54" available="true">
@@ -6932,14 +6932,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="487,92" available="true">
+      <offer id="487,92" available="false">
         <name>Іграшка для собак York латексне кільце з шипами , 9 см (різні кольори) (12 шт/уп)</name>
         <vendorCode>487,92</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="487,93" available="false">
         <name>Іграшка для собак York латексні динозаврики,7-8 см (різні кольори) (12 шт/уп)</name>
@@ -7787,14 +7787,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="582,62" available="true">
+      <offer id="582,62" available="false">
         <name>Пуходерка для котів Caty salon ,9*14 см (12шт.уп.)</name>
         <vendorCode>582,62</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="582,71" available="false">
         <name>Когтеріз для котів Caty salon, (ножиці) , 5,4*8.5 cм (6шт.уп.)</name>
@@ -9083,14 +9083,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="899,05" available="true">
+      <offer id="899,05" available="false">
         <name>Іграшка для котів, миша пухнаста,5 см (10 шт/уп) (мін. кратно 10)</name>
         <vendorCode>899,05</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="899,06" available="false">
         <name>Іграшка для котів, хутряна миша,5 см (10 шт/уп) (мін. кратно 10)</name>
@@ -9119,14 +9119,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="899,09" available="true">
+      <offer id="899,09" available="false">
         <name>Іграшка для котів,миша механічна ,5 см (2 шт/уп) (мін. кратно 2)</name>
         <vendorCode>899,09</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="899,32" available="false">
         <name>Іграшка для котів, м'ячик мотузковий,6 см (10 шт/уп) (мін. кратно 10)</name>
@@ -10060,8 +10060,8 @@
         <vendorCode>A6000993</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="A6000995" available="true">
@@ -10073,14 +10073,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="A6001019" available="true">
+      <offer id="A6001019" available="false">
         <name>Сачок з довгою ручкою 8", 20х14см</name>
         <vendorCode>A6001019</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="A6006270" available="true">
         <name>Тумба під акваріум AMTRA STATION TANK 90 REEF, біла, 90х45х80см</name>
@@ -10577,14 +10577,14 @@
         <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="A6117406" available="true">
+      <offer id="A6117406" available="false">
         <name>Розпилювач у формі шару синій, 3 см, (6шт/уп)</name>
         <vendorCode>A6117406</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="A6149260" available="true">
         <name>Лампа PLAFONIERA VEGA LED FRESH, з диммером, 6,8Вт, 640Лм</name>
@@ -13052,14 +13052,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="AF255" available="true">
+      <offer id="AF255" available="false">
         <name>Ласощі м'ясні Actibones зі смаком тріски, лосося, пивних дріжджів та котячої м'яти, 45 гр, 8.5x1.0x0.8 см, (флоупак) 12 упак./короб. (ціна за упак)</name>
         <vendorCode>AF255</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="AG008/C" available="false">
         <name>Іграшка для котів мишка, штучне хутро (біла,сіра,чорна) 5см, 3шт/уп, 36 шт/кор.(ціна за уп.)</name>
@@ -13196,14 +13196,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="AG0380" available="true">
+      <offer id="AG0380" available="false">
         <name>Іграшка для котів вудочка Мататабі (срібляста лоза) з пір'ям, 33 см, 12 шт/уп (ціна за 1шт)</name>
         <vendorCode>AG0380</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="AG0389" available="false">
         <name>Іграшка для котів мишка, поліестерова з дзвіночком в двох кольорах, 10 см, 6 шт/уп, .(ціна за 1 шт.)</name>
@@ -13232,14 +13232,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="AG102" available="true">
+      <offer id="AG102" available="false">
         <name>Іграшка для котів паличка Мататабі (срібляста лоза) з м'ячиком з котячої м'яти та пір'ям, 30 см, Ø 3,5 см, 6 шт/уп (ціна за 1шт)</name>
         <vendorCode>AG102</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="AG109" available="false">
         <name>Іграшка для котів паличка Мататабі (срібл. лоза) з фігурками з котячої м'яти( куля,зірка,сердечко,кішка,собачка) 6 видів, 14 см, 6 шт/уп (ціна за 1шт)</name>
@@ -13565,14 +13565,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="AH4177" available="true">
+      <offer id="AH4177" available="false">
         <name>Іграшка для собак горила та єнот плюшеві з пищалкою, 23 см, 4 шт/уп, (ціна за 1 шт)</name>
         <vendorCode>AH4177</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="AH4178" available="false">
         <name>Іграшка для собак качка, собака та черепаха плюшеві з пищалкою, 25 см, 6 шт/уп, (ціна за 1 шт)</name>
@@ -13786,8 +13786,8 @@
         <vendorCode>B153</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="B189/B" available="true">
@@ -13808,14 +13808,14 @@
         <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="B189/D" available="true">
+      <offer id="B189/D" available="false">
         <name>Рукавичка для вичісування та видалення шерсті для собак і котів, 1 шт. (ціна за 1 шт.)</name>
         <vendorCode>B189/D</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="B189/E" available="false">
         <name>Рукавичка для масажу та видалення шерсті з (TPR) у формі долоні для собак та котів, в чотирьох кольорах 1шт., 6 шт/уп (ціна за 1 шт.)</name>
@@ -13862,22 +13862,22 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="B335/B" available="true">
+      <offer id="B335/B" available="false">
         <name>Пуходерка зі штифтами з нержавіючої сталі з пластиковим покриттям, 8,5x4,5 см, MD 1 шт/уп (ціна за 1 шт.)</name>
         <vendorCode>B335/B</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="B335/C" available="true">
         <name>Пуходерка зі штифтами з нержавіючої сталі з пластиковим покриттям, 12x5,5 см, LG 1 шт/уп (ціна за 1 шт.)</name>
         <vendorCode>B335/C</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="B335/D" available="true">
@@ -14011,8 +14011,8 @@
         <vendorCode>B523/E1</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="B523/H" available="true">
@@ -14339,23 +14339,23 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="B781/A" available="true">
+      <offer id="B781/A" available="false">
         <name>Пуходерка зі штифтами з нержавіючої сталі з пластиковим покриттям, з дерев'яною ручкою 6x4,5 см, SM 6 шт/уп (ціна за 1 шт.)</name>
         <vendorCode>B781/A</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="B781/B" available="true">
+      <offer id="B781/B" available="false">
         <name>Пуходерка зі штифтами з нержавіючої сталі з пластиковим покриттям, з дерев'яною ручкою 9x4,5 см, MD 6 шт/уп (ціна за 1 шт.)</name>
         <vendorCode>B781/B</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="B781/C" available="true">
         <name>Пуходерка зі штифтами з нержавіючої сталі з пластиковим покриттям, з дерев'яною ручкою 12 x6 см, LG 6 шт/уп (ціна за 1 шт.)</name>
@@ -14794,8 +14794,8 @@
         <vendorCode>BW335</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="BW366" available="true">
@@ -17318,14 +17318,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="C6020389" available="true">
+      <offer id="C6020389" available="false">
         <name>Намордник пластиковий,ХХХL для ньюфаундленда, 17х8,5х10х57см</name>
         <vendorCode>C6020389</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="C6020390" available="true">
         <name>Фонтан для котів CROCI блакитний Happy Drink, з фільтром, (1шт), 2 л.8,7*22 см</name>
@@ -17651,14 +17651,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="C6028171" available="true">
+      <offer id="C6028171" available="false">
         <name>Пелюшки для собак з активованим вугіллям 84х57, 14шт / уп (8уп. В ящ.) (ціна за упаков.)</name>
         <vendorCode>C6028171</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="C6028269" available="false">
         <name>Туалет-рамка під пелюшку, 60х60см (6 шт/ящ)</name>
@@ -18043,8 +18043,8 @@
         <vendorCode>C6059438</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="C6059440" available="false">
@@ -20473,8 +20473,8 @@
         <vendorCode>C9020311</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="C9020703" available="true">
@@ -21800,14 +21800,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="EU133" available="false">
+      <offer id="EU133" available="true">
         <name>Ласощі INABA "Churu" HAIRBALL CONTROL для котів, вершк. мус в стіках,"Різновиди курка/тунець",14гр (20 шт.уп.) (16шт/ящ.)</name>
         <vendorCode>EU133</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
+        <stock>2</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="EU135" available="true">
         <name>Ласощі INABA "Churu" for Kitten для котів, вершк. мус в стіках,"Різновиди курка/тунець",14гр (20 шт.уп.) (16шт/ящ.)</name>
@@ -22507,8 +22507,8 @@
         <vendorCode>EUD613-1</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="EUD614-1" available="false">
@@ -23263,8 +23263,8 @@
         <vendorCode>H1SH2DV3800HYKNN</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="H1SH2MO0100HYKNN" available="true">
@@ -23956,8 +23956,8 @@
         <vendorCode>LSC-04</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
+        <quantity_in_stock>2</quantity_in_stock>
+        <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="LSC-14" available="true">
@@ -24005,22 +24005,22 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="LSC-29" available="true">
+      <offer id="LSC-29" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,курячі шашлички,ніжні, 6-10см, 500г (20уп./ящ)</name>
         <vendorCode>LSC-29</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="LSC-32" available="true">
         <name>Ласощі "Селянські Смаколики"для собак,кальцієва кісточка з куркою,8-9 см,</name>
         <vendorCode>LSC-32</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="LSC-36" available="true">
@@ -24032,14 +24032,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="LSC-37" available="true">
+      <offer id="LSC-37" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,роли з куркою та тріскою, 3,5-4см, 500г</name>
         <vendorCode>LSC-37</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="LSC-38" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,суши-роли з куркою та тріскою, 2,2-2,8 см, 500г</name>
@@ -24050,14 +24050,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="LSC-40" available="true">
+      <offer id="LSC-40" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,рулет з куркою та тріскою,8,5-12 см, 500г</name>
         <vendorCode>LSC-40</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="LSC-41" available="true">
         <name>Ласощі "Селянські Смаколики" для собак,сендвіч з куркою та тріскою, 12 см, 500г</name>
@@ -24068,14 +24068,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="LSC-52" available="true">
+      <offer id="LSC-52" available="false">
         <name>Ласощі "Селянські Смаколики"для собак,курячі cирні палички,кручені,4-4,5 см, 500г</name>
         <vendorCode>LSC-52</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="LSC-53" available="true">
         <name>Ласощі "Селянські Смаколики"для собак,кальцієві кісточки з куркою, 7 см, 500г</name>
@@ -24095,14 +24095,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="LSC-62" available="true">
+      <offer id="LSC-62" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,пенне з куркою та тріскою , 6-7 см ,500г</name>
         <vendorCode>LSC-62</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="LSD-02 (972)" available="false">
         <name>Ласощі "Селянські Смаколики"для собак,качині стріпси м'які, 11-14 см, 500г</name>
@@ -24122,14 +24122,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="LSD-07 (325)" available="false">
+      <offer id="LSD-07 (325)" available="true">
         <name>Ласощі "Селянські Смаколики" для собак,кальцієві кісточки з качкою , 7 см, 500г (20уп./ящ)</name>
         <vendorCode>LSD-07 (325)</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="LSD-10" available="true">
         <name>Ласощі "Селянські Смаколики" для собак,суши-роли з подвійною качкою та тріскою, 3-3,5 см, 500г</name>
@@ -24239,14 +24239,14 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="LSDC-01 (733)" available="true">
+      <offer id="LSDC-01 (733)" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,палички для догляду за зубами(вівсянка) , 12 см, 500г (20уп./ящ)</name>
         <vendorCode>LSDC-01 (733)</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="LSDC-02 (740)" available="false">
         <name>Ласощі "Селянські Смаколики" для собак,палички для догляду за зубами(м'ята) , 12 см,500г</name>
@@ -24298,8 +24298,8 @@
         <vendorCode>LSDC-12 (479)</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="LSDC-43" available="true">
@@ -25571,14 +25571,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="S10030100" available="true">
+      <offer id="S10030100" available="false">
         <name>Миска подвійна для корма та води MAYA DOUBLE S MIX COL. 11,5×21,5x6h (24шт/уп)</name>
         <vendorCode>S10030100</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="S10030200" available="false">
         <name>Миска подвійна для корма та води MAYA DOUBLE M MIX COL. 26x15x8h (24шт/уп)</name>
@@ -25904,23 +25904,23 @@
         <stock>2</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="ММ-20" available="true">
+      <offer id="ММ-20" available="false">
         <name>Лежак для тварин Пончик "Пухнастики"(бежевий) 50*50</name>
         <vendorCode>ММ-20</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
-      <offer id="ММ-22" available="true">
+      <offer id="ММ-22" available="false">
         <name>Лежак для тварин Пончик "Пухнастики"(сірий) 50*50</name>
         <vendorCode>ММ-22</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <stock>1</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="ММ-24" available="false">
         <name>Лежак для тварин Пончик "Пухнастики"(капучино ) 50*50</name>
@@ -26899,8 +26899,8 @@
         <vendorCode>НФ-00005402</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="НФ-00005484" available="true">
@@ -27565,8 +27565,8 @@
         <vendorCode>СС-15</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
+        <quantity_in_stock>1</quantity_in_stock>
+        <stock>1</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="СС-16" available="true">
@@ -28028,14 +28028,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="сено 6л" available="true">
+      <offer id="сено 6л" available="false">
         <name>Сіно д/гриз. "Пухнастики. Магія Карпат", 6л 10 шт/уп</name>
         <vendorCode>сено 6л</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <stock>2</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
     </offers>
   </shop>
