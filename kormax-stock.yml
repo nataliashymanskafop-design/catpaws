@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-18 10:55">
+<yml_catalog date="2026-12-18 16:41">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -587,14 +587,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK24632" available="false">
+      <offer id="KIK24632" available="true">
         <name>Вологий корм для дорослих собак всіх порід з ягнятиною Nature's Protection Adult Lamb 800г</name>
         <vendorCode>KIK24632</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>40</quantity_in_stock>
+        <stock>40</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="KIK24633" available="true">
         <name>Вологий корм для дорослих собак всіх порід з телятиною Nature's Protection Adult Veal 800г</name>
@@ -695,23 +695,23 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK45093" available="false">
+      <offer id="KIK45093" available="true">
         <name>Вологий корм для дорослих собак всіх порід з дичиною Nature's Protection Adult Game 400г</name>
         <vendorCode>KIK45093</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
+        <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK45094" available="false">
+      <offer id="KIK45094" available="true">
         <name>Вологий корм для дорослих собак всіх порід з дичиною Nature's Protection Adult Game 800г</name>
         <vendorCode>KIK45094</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>40</quantity_in_stock>
+        <stock>40</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="KIK45095" available="true">
         <name>Вологий корм для собак малих порід з телятиною і качкою, 200 г Nature's Protection Adult Small Breeds Veal &amp; Duck</name>
@@ -1280,14 +1280,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPB46035" available="false">
+      <offer id="NPB46035" available="true">
         <name>Сухий корм для дорослих котів мешкаючих у будинку Nature's Protection Indoor 18кг</name>
         <vendorCode>NPB46035</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPB46036" available="true">
         <name>Сухий корм для цуценят великих порід Maxi Junior Large Breeds 18кг</name>
@@ -1307,14 +1307,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPB46038" available="false">
+      <offer id="NPB46038" available="true">
         <name>Сухий корм для дорослих стерилізованих котів та кішок для профілактики та лікування СКХ Nature's Protection Urinary Formula-S 18кг</name>
         <vendorCode>NPB46038</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPB46039" available="true">
         <name>Сухий корм для дорослих собак всіх порід з лососем Extra Salmon Adult All Breeds 18кг</name>
@@ -2252,14 +2252,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS45763" available="false">
+      <offer id="NPS45763" available="true">
         <name>Сухий корм для дорослих котів мешкаючих у будинку Nature's Protection Indoor 400г</name>
         <vendorCode>NPS45763</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45764" available="true">
         <name>Сухий корм для дорослих котів мешкаючих у будинку Nature's Protection Indoor 2кг</name>
@@ -2437,8 +2437,8 @@
         <vendorCode>NPS45783</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45784" available="true">
@@ -2459,14 +2459,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS47739" available="false">
+      <offer id="NPS47739" available="true">
         <name>Сухий корм для стерилізованих котів з птицею і лососем Nature`s Protection Sterilised 18 кг</name>
         <vendorCode>NPS47739</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPS48024" available="false">
         <name>Сухий корм для дорослих активних собак середніх і великих порід з ягням, 18 кг Nature's Protection High Performance Extra Lamb Adult</name>
@@ -2495,14 +2495,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS48482" available="false">
+      <offer id="NPS48482" available="true">
         <name>Nature's Protection Prime Sterilised Adult Cats Duck&amp;Turkey Сухий корм для стерилізованих дорослих котів з качкою та індичкою, 7 кг</name>
         <vendorCode>NPS48482</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPS48483" available="true">
         <name>Nature's Protection Prime Indoor Adult Cats Duck&amp;Turkey Сухий корм для хатніх дорослих котів з качкою та індичкою, 400 г</name>
@@ -3116,23 +3116,23 @@
         <stock>3</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC47912-K2" available="false">
+      <offer id="NPSC47912-K2" available="true">
         <name>Вологий корм для юніорів з кроликом і крилем Superior Care Junior Grain Free Rabbit and Krill, 85 г, 85 г</name>
         <vendorCode>NPSC47912-K2</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
+        <stock>60</stock>
+        <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC47912-K2_box" available="false">
+      <offer id="NPSC47912-K2_box" available="true">
         <name>Вологий корм для юніорів з кроликом і крилем Superior Care Junior Grain Free Rabbit and Krill, 85 г, 85 г * 12 шт</name>
         <vendorCode>NPSC47912-K2_box</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC48464" available="true">
         <name>Nature's Protection Superior Care White Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з качкою, 1,5 кг</name>
@@ -3206,14 +3206,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="NPSC70465-K2" available="false">
+      <offer id="NPSC70465-K2" available="true">
         <name>Вологий корм для собак з білим забарвленням з білою рибою і крилем, 85 г Nature's Protection Superior Care White Dogs Grain Free Adult All White Fish and Krill 85 г</name>
         <vendorCode>NPSC70465-K2</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC70465-K2-12" available="false">
         <name>Вологий корм для собак з білим забарвленням з білою рибою і крилем, 85 г Nature's Protection Superior Care White Dogs Grain Free Adult All White Fish and Krill 85 г * 12 шт</name>
@@ -3242,14 +3242,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSCVET47580" available="false">
+      <offer id="NPSCVET47580" available="true">
         <name>Ветеринарний дієтичний корм для здоров'я шкіри та шерсті собак NP Superior Care Veterinary Diet Dermatosis Salmon Adult All Breed Dogs з лососем, 1,5кг</name>
         <vendorCode>NPSCVET47580</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPSCVET47581" available="true">
         <name>Ветеринарний дієтичний корм для здоров'я шкіри та шерсті собак NP Superior Care Veterinary Diet Dermatosis Salmon Adult All Breed Dogs з лососем, 10кг</name>
