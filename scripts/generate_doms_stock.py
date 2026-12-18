@@ -86,6 +86,9 @@ SUPPLIER_SKUS = {
 SUPPLIER_SKU_ALIASES = {}
 
 FORCE_ZERO_SKUS = {
+    # 2026-12-18: red rows in TT price list dated 14.12.2026;
+    # Natalia requested unavailable, including rows marked low stock.
+    "023009", "015554", "017947", "76144186", "76144148", "144155",
     "017954",  # No longer available in Sviatopetrivske.
     "368208",
     "368215",
