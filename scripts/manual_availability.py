@@ -9,6 +9,9 @@ MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197", "1038100", "3199100"})
 # The supplier XML is stale (19.11); Natalia confirmed both sizes unavailable.
 # 2026-12-08: NUEVO ADULT Beef for cats, 400 g, single can and 6-can bundle.
 MANUAL_UNAVAILABLE_SKUS = frozenset({
+    # 2026-12-18: red rows in TT price list dated 14.12.2026;
+    # Natalia requested unavailable, including rows marked low stock.
+    "023009", "015554", "017947", "76144186", "76144148", "144155",
     "95111", "95111-6",
     "95105", "95105-6", "95117", "95117-6",
     "DN 185 (254)", "DN 185 (254)_box", "DN 185 (254)-12",
