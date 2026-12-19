@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:01:45Z",
+  "updatedAt": "2026-12-19T14:28:41Z",
   "total": 2417,
   "data": [
     {
@@ -7,11 +7,11 @@
       "price": 2460,
       "old_price": 2894,
       "availability": true,
-      "stock": 3,
+      "stock": 2,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 3
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -1211,11 +1211,11 @@
       "price": 542,
       "old_price": 677,
       "availability": true,
-      "stock": 16,
+      "stock": 15,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 16
+          "stock": 15
         }
       ],
       "warranty_type": "no",
@@ -1435,11 +1435,11 @@
       "price": 781,
       "old_price": null,
       "availability": true,
-      "stock": 13,
+      "stock": 12,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 13
+          "stock": 12
         }
       ],
       "warranty_type": "no",
@@ -1659,11 +1659,11 @@
       "price": 4022,
       "old_price": 4732,
       "availability": true,
-      "stock": 3,
+      "stock": 2,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 3
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -14707,11 +14707,11 @@
       "price": 230,
       "old_price": null,
       "availability": true,
-      "stock": 15,
+      "stock": 14,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 15
+          "stock": 14
         }
       ],
       "warranty_type": "no",
@@ -20167,11 +20167,11 @@
       "price": 99,
       "old_price": null,
       "availability": true,
-      "stock": 4,
+      "stock": 3,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 4
+          "stock": 3
         }
       ],
       "warranty_type": "no",
@@ -20503,11 +20503,11 @@
       "price": 189,
       "old_price": null,
       "availability": true,
-      "stock": 2,
+      "stock": 50,
       "warehouses": [
         {
-          "id": "SUPPLIER",
-          "stock": 2
+          "id": "TERRAVET",
+          "stock": 50
         }
       ],
       "warranty_type": "no",
