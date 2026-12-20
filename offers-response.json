@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:39:37Z",
+  "updatedAt": "2026-12-20T16:52:04Z",
   "total": 2417,
   "data": [
     {
@@ -14371,11 +14371,11 @@
       "price": 117,
       "old_price": null,
       "availability": true,
-      "stock": 3,
+      "stock": 4,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 3
+          "stock": 4
         }
       ],
       "warranty_type": "no",
@@ -14539,11 +14539,11 @@
       "price": 527,
       "old_price": 585,
       "availability": true,
-      "stock": 17,
+      "stock": 16,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 17
+          "stock": 16
         }
       ],
       "warranty_type": "no",
@@ -20475,11 +20475,11 @@
       "price": 189,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "TERRAVET",
-          "stock": 50
+          "id": "SUPPLIER",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -40046,12 +40046,12 @@
       "code": "NPSC47781",
       "price": 391,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
