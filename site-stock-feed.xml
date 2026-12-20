@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-20 02:30">
+<yml_catalog date="2026-12-20 10:39">
   <shop>
     <offers>
       <offer id="1018100" available="true">
@@ -1341,10 +1341,6 @@
       <offer id="KIK24630" available="true">
         <vendorCode>KIK24630</vendorCode>
         <quantity_in_stock>40</quantity_in_stock>
-      </offer>
-      <offer id="KIK45093" available="false">
-        <vendorCode>KIK45093</vendorCode>
-        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="KIK45094" available="true">
         <vendorCode>KIK45094</vendorCode>
@@ -4176,11 +4172,11 @@
       </offer>
       <offer id="NPSC47912-K2" available="true">
         <vendorCode>NPSC47912-K2</vendorCode>
-        <quantity_in_stock>60</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
       </offer>
       <offer id="NPSC47912-K2_box" available="true">
         <vendorCode>NPSC47912-K2_box</vendorCode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
       </offer>
       <offer id="7010050_box1" available="true">
         <vendorCode>7010050_box1</vendorCode>
@@ -5540,6 +5536,10 @@
       </offer>
       <offer id="045006" available="false">
         <vendorCode>045006</vendorCode>
+        <quantity_in_stock>0</quantity_in_stock>
+      </offer>
+      <offer id="KIK45093" available="false">
+        <vendorCode>KIK45093</vendorCode>
         <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="NPB46032" available="false">
