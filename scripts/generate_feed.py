@@ -1,4 +1,4 @@
-from home_food_treats import UNAVAILABLE_TREAT_SKUS, restore_confirmed_treats
+from home_food_treats import PAUSED_TREAT_BUNDLE_SKUS, UNAVAILABLE_TREAT_SKUS, restore_confirmed_treats
 import json
 import os
 import re
@@ -450,6 +450,25 @@ def build_offer(offer, stock_by_sku, own_stock):
     }
 
 
+def keep_paused_bundle_offers(offers, previous_feed):
+    """Send explicit zero stock for paused sets missing from the hidden site catalog."""
+    present = {item.get("code") for item in offers}
+    for previous in (previous_feed or {}).get("data", []):
+        code = previous.get("code")
+        if code not in PAUSED_TREAT_BUNDLE_SKUS or code in present:
+            continue
+        item = dict(previous)
+        item["availability"] = False
+        item["stock"] = 0
+        item["warehouses"] = [
+            {**warehouse, "stock": 0}
+            for warehouse in previous.get("warehouses") or []
+        ]
+        offers.append(item)
+        present.add(code)
+    return offers
+
+
 def stock_snapshot(offers):
     """
     Формуємо знімок даних, зміна яких повинна змусити
@@ -605,6 +624,8 @@ def main():
 
         if item is not None:
             offers.append(item)
+
+    offers = keep_paused_bundle_offers(offers, previous_feed)
 
     updated_at = get_updated_at(
         offers,
