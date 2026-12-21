@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:42:35Z",
+  "updatedAt": "2026-12-21T12:23:28Z",
   "total": 2417,
   "data": [
     {
@@ -2303,11 +2303,11 @@
       "price": 3810,
       "old_price": null,
       "availability": true,
-      "stock": 18,
+      "stock": 17,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 18
+          "stock": 17
         }
       ],
       "warranty_type": "no",
@@ -9218,12 +9218,12 @@
       "code": "NPB46047",
       "price": 5048,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -19467,11 +19467,11 @@
       "price": 136,
       "old_price": null,
       "availability": true,
-      "stock": 37,
+      "stock": 36,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 37
+          "stock": 36
         }
       ],
       "warranty_type": "no",
@@ -19579,11 +19579,11 @@
       "price": 131,
       "old_price": null,
       "availability": true,
-      "stock": 43,
+      "stock": 42,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 43
+          "stock": 42
         }
       ],
       "warranty_type": "no",
@@ -19607,11 +19607,11 @@
       "price": 131,
       "old_price": null,
       "availability": true,
-      "stock": 16,
+      "stock": 15,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 16
+          "stock": 15
         }
       ],
       "warranty_type": "no",
@@ -20279,11 +20279,11 @@
       "price": 210,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 18,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 20
+          "stock": 18
         }
       ],
       "warranty_type": "no",
@@ -23891,11 +23891,11 @@
       "price": 97,
       "old_price": null,
       "availability": true,
-      "stock": 48,
+      "stock": 45,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 48
+          "stock": 45
         }
       ],
       "warranty_type": "no",
@@ -35343,11 +35343,11 @@
       "price": 244,
       "old_price": null,
       "availability": true,
-      "stock": 34,
+      "stock": 33,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 34
+          "stock": 33
         }
       ],
       "warranty_type": "no",
@@ -35595,11 +35595,11 @@
       "price": 144,
       "old_price": null,
       "availability": true,
-      "stock": 40,
+      "stock": 36,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 40
+          "stock": 36
         }
       ],
       "warranty_type": "no",
@@ -41755,11 +41755,11 @@
       "price": 544,
       "old_price": null,
       "availability": true,
-      "stock": 45,
+      "stock": 44,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 45
+          "stock": 44
         }
       ],
       "warranty_type": "no",
@@ -54327,11 +54327,11 @@
       "price": 112,
       "old_price": null,
       "availability": true,
-      "stock": 26,
+      "stock": 25,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 26
+          "stock": 25
         }
       ],
       "warranty_type": "no",
@@ -54747,11 +54747,11 @@
       "price": 1059,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 20
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -56874,12 +56874,12 @@
       "code": "017947",
       "price": 870,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -56902,12 +56902,12 @@
       "code": "015554",
       "price": 1350,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -56930,12 +56930,12 @@
       "code": "023009",
       "price": 1350,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
