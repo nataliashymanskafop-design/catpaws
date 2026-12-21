@@ -117,8 +117,10 @@ class DiscontinuedProductsTests(unittest.TestCase):
 
     def test_unavailable_treats_and_dependent_sets_cannot_be_restored_by_stale_stock(self):
         self.assertEqual(UNAVAILABLE_TREAT_SKUS,{
-            '1016060','1090018','1038028','7010028','7010029',
+            '1090018','1038028','7010028','7010029',
         } | {f'70100_box{i}' for i in range(1,11)})
+        self.assertNotIn('1016060', UNAVAILABLE_TREAT_SKUS)
+        self.assertGreater(home_food.stock_policy('1016060', TREAT_CATALOG['1016060']['name'])[0], 0)
         catalog={s:d['name'] for s,d in TREAT_CATALOG.items()}
         for bundle in ('70100_box1','70100_box2','70100_box3','70100_box4'):
             catalog[bundle]=f'Набір ласощів для котів HOME FOOD {bundle}'
