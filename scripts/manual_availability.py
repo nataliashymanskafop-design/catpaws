@@ -13,9 +13,8 @@ MANUAL_UNAVAILABLE_SKUS = frozenset({
     "244215",
     # 2026-12-21: Natalia confirmed Ambrosia Mediterranean Lamb, 5 kg unavailable.
     "5691",
-    # 2026-12-18: red rows in TT price list dated 14.12.2026;
-    # Natalia requested unavailable, including rows marked low stock.
-    "023009", "015554", "017947", "76144186", "76144148", "144155",
+    # 2026-12-21: these litters remain absent from the new supplier snapshot.
+    "76144186", "76144148", "144155",
     "95111", "95111-6",
     "95105", "95105-6", "95117", "95117-6",
     "DN 185 (254)", "DN 185 (254)_box", "DN 185 (254)-12",

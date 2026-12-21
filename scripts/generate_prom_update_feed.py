@@ -13,6 +13,7 @@ from generate_feed import DISCONTINUED_SKUS, FORCE_ZERO_SKUS, is_modes_bowl
 from josera_stock import JOSERA_URL, read_supplier, map_catalog
 from discontinued_products import is_discontinued
 from manual_availability import MANUAL_AVAILABLE_SKUS
+from doms_availability import DOMS_AVAILABLE_SKUS, DOMS_BRANDS
 from mono_black_friday import (
     HOME_FOOD_BLACK_FRIDAY_DISCOUNTS,
     JOSERA_BLACK_FRIDAY_SKUS,
@@ -127,6 +128,37 @@ def parse_price(value):
     except (ValueError, TypeError):
         return None
 
+
+
+
+OWN_STOCK_URL = "https://nataliashymanskafop-design.github.io/catpaws/own-stock-state.json"
+
+
+def apply_doms_source(products, own_stock=None):
+    """Use the confirmed supplier list while preserving real own stock."""
+    if own_stock is None:
+        response = requests.get(OWN_STOCK_URL, timeout=60)
+        response.raise_for_status()
+        own_stock = response.json().get("published_stock")
+        if not isinstance(own_stock, dict) or not own_stock:
+            raise RuntimeError("Own stock is unavailable; refusing DOMS availability update")
+    result = dict(products)
+    changed = []
+    for sku, original in products.items():
+        brand = "".join(ch for ch in get_text(original, "vendor").casefold() if ch.isalnum())
+        if brand not in DOMS_BRANDS and sku not in DOMS_AVAILABLE_SKUS:
+            continue
+        if is_discontinued(sku, get_text(original, "name"), brand):
+            continue
+        offer = deepcopy(original)
+        available = sku in DOMS_AVAILABLE_SKUS or float(own_stock.get(sku, 0) or 0) > 0
+        value = "true" if available else "false"
+        if offer.get("available") != value:
+            changed.append(sku)
+        offer.set("available", value)
+        result[sku] = offer
+    print("DOMS snapshot 2026-12-21 availability changes:", sorted(changed))
+    return result
 
 
 TERRAVET_STATE_URL = "https://nataliashymanskafop-design.github.io/catpaws/terravet-stock-state.json"
@@ -931,6 +963,7 @@ def main():
     )
 
     horoshop_products = apply_josera_source(horoshop_products)
+    horoshop_products = apply_doms_source(horoshop_products)
 
     rafi_skus = get_rafi_skus(horoshop_products)
 

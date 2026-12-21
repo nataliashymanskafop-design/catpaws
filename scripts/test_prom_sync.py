@@ -17,6 +17,36 @@ import generate_prom_update_feed as sync
 
 
 class SyncTests(unittest.TestCase):
+    def test_doms_snapshot_restores_listed_stock_and_preserves_own_stock(self):
+        def offer(sku, vendor, available):
+            node = etree.Element("offer", available=available)
+            for tag, value in (("vendorCode", sku), ("vendor", vendor),
+                               ("name", "Example"), ("price", "123.45")):
+                etree.SubElement(node, tag).text = value
+            return node
+        source = {
+            "017947": offer("017947", "Chicopee", "false"),
+            "023696": offer("023696", "Chicopee", "false"),
+            "003063": offer("003063", "Chicopee", "true"),
+            "003445": offer("003445", "Chicopee", "true"),
+            "OTHER": offer("OTHER", "Other", "false"),
+        }
+        result = sync.apply_doms_source(source, {"003445": 2})
+        for sku, expected in (("017947", "true"), ("023696", "true"),
+                              ("003063", "false"), ("003445", "true"),
+                              ("OTHER", "false")):
+            self.assertEqual(result[sku].get("available"), expected)
+            self.assertEqual(result[sku].findtext("price"), "123.45")
+        self.assertEqual(source["017947"].get("available"), "false")
+
+    def test_doms_snapshot_rejects_missing_own_stock(self):
+        response = unittest.mock.Mock()
+        response.json.return_value = {"published_stock": {}}
+        with patch.object(sync.requests, "get", return_value=response):
+            with self.assertRaisesRegex(RuntimeError, "Own stock is unavailable"):
+                sync.apply_doms_source({})
+
+
     def test_storefront_fallback_requires_exact_sku_price_currency_and_stock(self):
         item = {'id': 2977675125, 'price': 930,
                 'discount': {'type': 'amount', 'value': 324}}
