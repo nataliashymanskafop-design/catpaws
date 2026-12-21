@@ -851,7 +851,8 @@ def readback(updates):
     for item in updates:
         product = products.get(str(item["id"]), {})
         code = normalize_code(product.get("sku"))
-        control = (code in {"653651", "5578", "018197", "7000008", "50014710", "50014710Р", "30001660_BOX", "50009044", "50005182", "7010029", "70100_BOX3", "70100_BOX4"}
+        control = (code in {sku.upper() for sku in PAUSED_TREAT_BUNDLE_SKUS}
+                   or code in {"653651", "5578", "018197", "7000008", "50014710", "50014710Р", "30001660_BOX", "50009044", "50005182", "7010029", "70100_BOX3", "70100_BOX4"}
                    or code in DOMS_DECEMBER_PROMO_SKUS
                    or code in JOSERA_BLACK_FRIDAY_SKUS
                    or code in HOME_FOOD_BLACK_FRIDAY_DISCOUNTS
@@ -920,6 +921,10 @@ def send_updates(updates, initial_products):
 def main():
 
     prom_products = get_prom_products()
+
+    actual_skus = {normalize_code(product.get("sku")) for product in prom_products}
+    print("Paused HOME FOOD sets absent from Prom:",
+          sorted(sku for sku in PAUSED_TREAT_BUNDLE_SKUS if normalize_code(sku) not in actual_skus))
 
     horoshop_products = (
         get_horoshop_products()
