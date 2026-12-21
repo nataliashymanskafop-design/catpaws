@@ -1,4 +1,4 @@
-from home_food_treats import restore_confirmed_treats
+from home_food_treats import PAUSED_TREAT_BUNDLE_SKUS, restore_confirmed_treats
 import json
 import os
 from collections import Counter
@@ -267,6 +267,13 @@ def build_feed(catalog_root, own_stock, supplier_stock, retail_prices=None,
         if sku in retail_prices:
             etree.SubElement(offer, "price").text = normalize_price(retail_prices[sku])
             etree.SubElement(offer, "currencyId").text = "UAH"
+
+    # Hidden cards still need explicit zeros in every future site stock import.
+    emitted_skus = {offer.findtext("vendorCode") for offer in offers}
+    for sku in sorted(PAUSED_TREAT_BUNDLE_SKUS - emitted_skus):
+        offer = etree.SubElement(offers, "offer", id=sku, available="false")
+        etree.SubElement(offer, "vendorCode").text = sku
+        etree.SubElement(offer, "quantity_in_stock").text = "0"
 
     if len(seen_skus) < 2000:
         raise RuntimeError(
