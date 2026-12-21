@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-21 14:22">
+<yml_catalog date="2026-12-21 19:25">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -1222,8 +1222,8 @@
         <vendorCode>NPB46028</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPB46029" available="true">
@@ -3134,14 +3134,14 @@
         <stock>4</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPSC48464" available="true">
+      <offer id="NPSC48464" available="false">
         <name>Nature's Protection Superior Care White Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з качкою, 1,5 кг</name>
         <vendorCode>NPSC48464</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPSC48465" available="true">
         <name>Nature's Protection Superior Care White Coat Grain Free Duck Adult Small Breeds Сухий беззерновий корм для дорослих собак малих порід з качкою, 10 кг</name>
@@ -3278,14 +3278,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="SNK46096" available="true">
+      <offer id="SNK46096" available="false">
         <name>Ласощі для собак, снеки з курки, Nature's Protection snack for dogs with chicken, 75г</name>
         <vendorCode>SNK46096</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="SNK46102" available="false">
         <name>Ласощі для собак, смужки з курки з кунжутом, Nature's Protection snack for dogs chicken strips with sesame, 75г</name>
