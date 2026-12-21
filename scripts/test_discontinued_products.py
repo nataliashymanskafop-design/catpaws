@@ -166,6 +166,17 @@ class DiscontinuedProductsTests(unittest.TestCase):
             self.assertEqual(site_rows[sku].get('available'),'false')
             self.assertFalse(mono.build_offer(restored[sku],{},stale)['availability'])
 
+    def test_hidden_paused_bundles_are_explicitly_zero_in_site_import(self):
+        root=etree.fromstring(b'<yml_catalog><shop><offers/></shop></yml_catalog>')
+        site.ensure_paused_bundle_zeros(root)
+        site.ensure_paused_bundle_zeros(root)
+        rows=root.findall('.//offer')
+        self.assertEqual(len(rows),10)
+        self.assertEqual({r.findtext('vendorCode') for r in rows},set(PAUSED_TREAT_BUNDLE_SKUS))
+        for row in rows:
+            self.assertEqual(row.get('available'),'false')
+            self.assertEqual(row.findtext('quantity_in_stock'),'0')
+
     def test_hidden_paused_bundles_keep_zero_offers_without_reactivating_cached_stock(self):
         previous={'data':[{'code':sku,'stock':21,'availability':True,
                            'warehouses':[{'id':'HOME_FOOD','stock':21}]}
@@ -263,11 +274,7 @@ class DiscontinuedProductsTests(unittest.TestCase):
             offers.append(offer(row))
         quantities={s:999 for s,_,_ in RETIRED+[ACTIVE[1]]}
         feed,_=site.build_feed(root,quantities,quantities)
-        self.assertEqual(set(feed.xpath('.//vendorCode/text()')), {ACTIVE[1][0]} | set(PAUSED_TREAT_BUNDLE_SKUS))
-        for sku in PAUSED_TREAT_BUNDLE_SKUS:
-            row=feed.xpath('.//offer[vendorCode=$sku]',sku=sku)[0]
-            self.assertEqual(row.get('available'),'false')
-            self.assertEqual(row.findtext('quantity_in_stock'),'0')
+        self.assertEqual(feed.xpath('.//vendorCode/text()'),[ACTIVE[1][0]])
 
     def test_manual_platform_removal_is_not_overwritten_by_prom_sync(self):
         with patch.dict(os.environ,{'PROM_API_TOKEN':'test-only'}):
