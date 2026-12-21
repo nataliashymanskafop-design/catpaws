@@ -268,13 +268,6 @@ def build_feed(catalog_root, own_stock, supplier_stock, retail_prices=None,
             etree.SubElement(offer, "price").text = normalize_price(retail_prices[sku])
             etree.SubElement(offer, "currencyId").text = "UAH"
 
-    # Hidden cards still need explicit zeros in every future site stock import.
-    emitted_skus = {offer.findtext("vendorCode") for offer in offers}
-    for sku in sorted(PAUSED_TREAT_BUNDLE_SKUS - emitted_skus):
-        offer = etree.SubElement(offers, "offer", id=sku, available="false")
-        etree.SubElement(offer, "vendorCode").text = sku
-        etree.SubElement(offer, "quantity_in_stock").text = "0"
-
     if len(seen_skus) < 2000:
         raise RuntimeError(
             "Site catalog is empty or incomplete: "
@@ -287,6 +280,16 @@ def build_feed(catalog_root, own_stock, supplier_stock, retail_prices=None,
         raise RuntimeError("Promotional or purchase price fields are forbidden")
 
     return root, source_counts
+
+
+def ensure_paused_bundle_zeros(root):
+    """Keep hidden sets unavailable in production stock imports."""
+    offers = root.find(".//offers")
+    emitted_skus = {offer.findtext("vendorCode") for offer in offers}
+    for sku in sorted(PAUSED_TREAT_BUNDLE_SKUS - emitted_skus):
+        offer = etree.SubElement(offers, "offer", id=sku, available="false")
+        etree.SubElement(offer, "vendorCode").text = sku
+        etree.SubElement(offer, "quantity_in_stock").text = "0"
 
 
 def petimpex_payload():
@@ -349,6 +352,8 @@ def main():
         petimpex_catalog_root,
         petimpex_availability,
     )
+
+    ensure_paused_bundle_zeros(root)
 
     os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
     temporary = f"{OUTPUT_FILE}.tmp"
