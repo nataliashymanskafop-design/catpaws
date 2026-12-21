@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:31:00Z",
+  "updatedAt": "2026-12-21T09:12:27Z",
   "total": 2417,
   "data": [
     {
@@ -14315,11 +14315,11 @@
       "price": 210,
       "old_price": 262,
       "availability": true,
-      "stock": 10,
+      "stock": 9,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 10
+          "stock": 9
         }
       ],
       "warranty_type": "no",
@@ -14595,11 +14595,11 @@
       "price": 585,
       "old_price": null,
       "availability": true,
-      "stock": 18,
+      "stock": 17,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 18
+          "stock": 17
         }
       ],
       "warranty_type": "no",
@@ -14623,11 +14623,11 @@
       "price": 330,
       "old_price": null,
       "availability": true,
-      "stock": 19,
+      "stock": 18,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 19
+          "stock": 18
         }
       ],
       "warranty_type": "no",
@@ -20279,11 +20279,11 @@
       "price": 210,
       "old_price": null,
       "availability": true,
-      "stock": 25,
+      "stock": 24,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 25
+          "stock": 24
         }
       ],
       "warranty_type": "no",
@@ -23611,11 +23611,11 @@
       "price": 107,
       "old_price": null,
       "availability": true,
-      "stock": 28,
+      "stock": 26,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 28
+          "stock": 26
         }
       ],
       "warranty_type": "no",
@@ -23891,11 +23891,11 @@
       "price": 97,
       "old_price": null,
       "availability": true,
-      "stock": 49,
+      "stock": 48,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 49
+          "stock": 48
         }
       ],
       "warranty_type": "no",
@@ -31534,12 +31534,12 @@
       "code": "5691",
       "price": 3684,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -35371,11 +35371,11 @@
       "price": 244,
       "old_price": null,
       "availability": true,
-      "stock": 29,
+      "stock": 28,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 29
+          "stock": 28
         }
       ],
       "warranty_type": "no",
