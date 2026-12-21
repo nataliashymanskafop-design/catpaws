@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:48:16Z",
+  "updatedAt": "2026-12-21T08:27:12Z",
   "total": 2417,
   "data": [
     {
@@ -2247,11 +2247,11 @@
       "price": 2280,
       "old_price": null,
       "availability": true,
-      "stock": 17,
+      "stock": 16,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 17
+          "stock": 16
         }
       ],
       "warranty_type": "no",
@@ -7707,11 +7707,11 @@
       "price": 906,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",
@@ -8883,11 +8883,11 @@
       "price": 2320,
       "old_price": null,
       "availability": true,
-      "stock": 18,
+      "stock": 17,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 18
+          "stock": 17
         }
       ],
       "warranty_type": "no",
@@ -9275,11 +9275,11 @@
       "price": 3795,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 5
         }
       ],
       "warranty_type": "no",
@@ -9694,12 +9694,12 @@
       "code": "KIK24632",
       "price": 386,
       "old_price": null,
-      "availability": true,
-      "stock": 10,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -14539,11 +14539,11 @@
       "price": 527,
       "old_price": 585,
       "availability": true,
-      "stock": 16,
+      "stock": 14,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 16
+          "stock": 14
         }
       ],
       "warranty_type": "no",
@@ -20167,11 +20167,11 @@
       "price": 99,
       "old_price": null,
       "availability": true,
-      "stock": 6,
+      "stock": 7,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 6
+          "stock": 7
         }
       ],
       "warranty_type": "no",
@@ -20279,11 +20279,11 @@
       "price": 210,
       "old_price": null,
       "availability": true,
-      "stock": 30,
+      "stock": 25,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 30
+          "stock": 25
         }
       ],
       "warranty_type": "no",
@@ -23891,11 +23891,11 @@
       "price": 97,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 49,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 50
+          "stock": 49
         }
       ],
       "warranty_type": "no",
@@ -27027,11 +27027,11 @@
       "price": 95,
       "old_price": null,
       "availability": true,
-      "stock": 7,
+      "stock": 6,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 7
+          "stock": 6
         }
       ],
       "warranty_type": "no",
@@ -27055,11 +27055,11 @@
       "price": 76,
       "old_price": null,
       "availability": true,
-      "stock": 14,
+      "stock": 13,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 14
+          "stock": 13
         }
       ],
       "warranty_type": "no",
@@ -27083,11 +27083,11 @@
       "price": 85,
       "old_price": null,
       "availability": true,
-      "stock": 21,
+      "stock": 20,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 21
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -27503,11 +27503,11 @@
       "price": 88,
       "old_price": null,
       "availability": true,
-      "stock": 21,
+      "stock": 20,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 21
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -27531,11 +27531,11 @@
       "price": 85,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",
@@ -28510,12 +28510,12 @@
       "code": "70100_box1",
       "price": 555,
       "old_price": null,
-      "availability": true,
-      "stock": 13,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 13
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -28538,12 +28538,12 @@
       "code": "70100_box2",
       "price": 419,
       "old_price": null,
-      "availability": true,
-      "stock": 6,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 6
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -35343,11 +35343,11 @@
       "price": 244,
       "old_price": null,
       "availability": true,
-      "stock": 35,
+      "stock": 34,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 35
+          "stock": 34
         }
       ],
       "warranty_type": "no",
@@ -35371,11 +35371,11 @@
       "price": 244,
       "old_price": null,
       "availability": true,
-      "stock": 31,
+      "stock": 29,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 31
+          "stock": 29
         }
       ],
       "warranty_type": "no",
@@ -41782,12 +41782,12 @@
       "code": "70100_box5",
       "price": 734,
       "old_price": null,
-      "availability": true,
-      "stock": 8,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 8
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -41810,12 +41810,12 @@
       "code": "70100_box6",
       "price": 619,
       "old_price": null,
-      "availability": true,
-      "stock": 18,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 18
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -41838,12 +41838,12 @@
       "code": "70100_box8",
       "price": 794,
       "old_price": null,
-      "availability": true,
-      "stock": 8,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 8
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -41950,12 +41950,12 @@
       "code": "70100_box10",
       "price": 679,
       "old_price": null,
-      "availability": true,
-      "stock": 18,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 18
+          "stock": 0
         }
       ],
       "warranty_type": "no",
