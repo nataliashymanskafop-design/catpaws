@@ -1,4 +1,4 @@
-from home_food_treats import restore_confirmed_treats
+from home_food_treats import PAUSED_TREAT_BUNDLE_SKUS, restore_confirmed_treats
 import os
 import json
 import math
@@ -487,6 +487,7 @@ def build_updates(
             sku in SITE_ONLY_MODES_SKUS
             or sku in DISCONTINUED_SKUS
             or sku in FORCE_ZERO_SKUS
+            or sku in {code.upper() for code in PAUSED_TREAT_BUNDLE_SKUS}
         ):
             updates.append({"id": prom_id, "presence": "not_available"})
             unavailable_count += 1
