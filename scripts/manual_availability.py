@@ -3,7 +3,8 @@
 # 2026-11-23: Barpi beef-liver appetiser, 280 ml.
 # 2026-12-06: Chicopee HNL Urinary for cats, 8 kg (Sviatopetrivske).
 # 2026-12-14: HOME FOOD duck/chickpeas and British/Scottish cats, 10 kg.
-MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197", "1038100", "3199100"})
+# 2026-12-21: Natalia confirmed HOME FOOD beef lungs, 60 g (1016060), available.
+MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197", "1038100", "3199100", "1016060"})
 
 # 2026-12-07: Dolina Noteci Perfect Care Intestinal, 185 g / 400 g.
 # The supplier XML is stale (19.11); Natalia confirmed both sizes unavailable.
