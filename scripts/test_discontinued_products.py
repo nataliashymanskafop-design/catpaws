@@ -9,7 +9,7 @@ from unittest.mock import patch
 from lxml import etree
 
 from discontinued_products import is_discontinued, is_discontinued_offer
-from home_food_treats import TREAT_CATALOG, UNAVAILABLE_TREAT_SKUS, restore_confirmed_treats
+from home_food_treats import PAUSED_TREAT_BUNDLE_SKUS, TREAT_CATALOG, UNAVAILABLE_TREAT_SKUS, restore_confirmed_treats
 import generate_feed as mono
 import generate_products_feed as products_feed
 import generate_doms_stock as doms
@@ -118,8 +118,7 @@ class DiscontinuedProductsTests(unittest.TestCase):
     def test_unavailable_treats_and_dependent_sets_cannot_be_restored_by_stale_stock(self):
         self.assertEqual(UNAVAILABLE_TREAT_SKUS,{
             '1016060','1090018','1038028','7010028','7010029',
-            '70100_box3','70100_box4','70100_box7','70100_box9',
-        })
+        } | {f'70100_box{i}' for i in range(1,11)})
         catalog={s:d['name'] for s,d in TREAT_CATALOG.items()}
         for bundle in ('70100_box1','70100_box2','70100_box3','70100_box4'):
             catalog[bundle]=f'Набір ласощів для котів HOME FOOD {bundle}'
@@ -161,11 +160,24 @@ class DiscontinuedProductsTests(unittest.TestCase):
             mono_offer=mono.build_offer(restored[sku],{},stale)
             self.assertFalse(mono_offer['availability'])
             self.assertEqual(mono_offer['stock'],0)
-        self.assertEqual(home_food.calculate_stock('70100_box6',base),998)
+        self.assertEqual(home_food.calculate_stock('70100_box6',base),0)
         for sku in ('70100_box1','70100_box2'):
-            self.assertEqual(home_food.calculate_stock(sku,base),998)
-            self.assertEqual(site_rows[sku].get('available'),'true')
-            self.assertTrue(mono.build_offer(restored[sku],{},stale)['availability'])
+            self.assertEqual(home_food.calculate_stock(sku,base),0)
+            self.assertEqual(site_rows[sku].get('available'),'false')
+            self.assertFalse(mono.build_offer(restored[sku],{},stale)['availability'])
+
+    def test_hidden_paused_bundles_keep_zero_offers_without_reactivating_cached_stock(self):
+        previous={'data':[{'code':sku,'stock':21,'availability':True,
+                           'warehouses':[{'id':'HOME_FOOD','stock':21}]}
+                          for sku in sorted(PAUSED_TREAT_BUNDLE_SKUS)]}
+        current=mono.keep_paused_bundle_offers([],previous)
+        self.assertEqual({item['code'] for item in current},set(PAUSED_TREAT_BUNDLE_SKUS))
+        for item in current:
+            self.assertFalse(item['availability'])
+            self.assertEqual(item['stock'],0)
+            self.assertTrue(all(w['stock']==0 for w in item['warehouses']))
+        self.assertTrue(all(item['stock']==21 for item in previous['data']))
+        self.assertEqual(len(mono.keep_paused_bundle_offers(current,previous)),10)
 
     def test_prom_marks_unavailable_treats_and_their_sets_unavailable(self):
         with patch.dict(os.environ,{'PROM_API_TOKEN':'test-only'}):
@@ -251,7 +263,11 @@ class DiscontinuedProductsTests(unittest.TestCase):
             offers.append(offer(row))
         quantities={s:999 for s,_,_ in RETIRED+[ACTIVE[1]]}
         feed,_=site.build_feed(root,quantities,quantities)
-        self.assertEqual(feed.xpath('.//vendorCode/text()'),[ACTIVE[1][0]])
+        self.assertEqual(set(feed.xpath('.//vendorCode/text()')), {ACTIVE[1][0]} | set(PAUSED_TREAT_BUNDLE_SKUS))
+        for sku in PAUSED_TREAT_BUNDLE_SKUS:
+            row=feed.xpath('.//offer[vendorCode=$sku]',sku=sku)[0]
+            self.assertEqual(row.get('available'),'false')
+            self.assertEqual(row.findtext('quantity_in_stock'),'0')
 
     def test_manual_platform_removal_is_not_overwritten_by_prom_sync(self):
         with patch.dict(os.environ,{'PROM_API_TOKEN':'test-only'}):
