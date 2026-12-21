@@ -35,7 +35,10 @@ CAT_TREAT_BUNDLES = {
 # Temporary unavailability confirmed on 2026-11-17 and 2026-11-19. Keep these cards, but do
 # not let the previous all-available confirmation restore them on the next run.
 TEMPORARILY_UNAVAILABLE_TREATS = {"1016060", "1090018", "1038028", "7010028", "7010029"}
-UNAVAILABLE_TREAT_SKUS = TEMPORARILY_UNAVAILABLE_TREATS | {
+# 2026-12-21: Natalia paused all ten authored treat sets across site and marketplaces.
+# Keep their feed records unavailable so cached supplier stock cannot revive them.
+PAUSED_TREAT_BUNDLE_SKUS = frozenset(f"70100_box{i}" for i in range(1, 11))
+UNAVAILABLE_TREAT_SKUS = TEMPORARILY_UNAVAILABLE_TREATS | PAUSED_TREAT_BUNDLE_SKUS | {
     sku for sku, components in {
         **CAT_TREAT_BUNDLES,
         **{sku: record.get("components") or [] for sku, record in TREAT_CATALOG.items()},
