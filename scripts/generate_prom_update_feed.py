@@ -12,7 +12,7 @@ from lxml import etree
 from generate_feed import DISCONTINUED_SKUS, FORCE_ZERO_SKUS, is_modes_bowl
 from josera_stock import JOSERA_URL, read_supplier, map_catalog
 from discontinued_products import is_discontinued
-from manual_availability import MANUAL_AVAILABLE_SKUS
+from manual_availability import MANUAL_AVAILABLE_SKUS, MANUAL_NO_PROMOTION_SKUS
 from doms_availability import DOMS_AVAILABLE_SKUS, DOMS_BRANDS
 from mono_black_friday import (
     HOME_FOOD_BLACK_FRIDAY_DISCOUNTS,
@@ -41,7 +41,7 @@ BATCH_SIZE = 50
 MIN_SOURCE_PRODUCTS = 2000
 # Natalia removed this promotion on Prom twice. Keep the supplier's regular
 # retail price, but never recreate its sale_price for this exact 18 kg SKU.
-NO_PROMOTION_SKUS = {"50005182"}  # BAVARO Task 23/9, 18 kg (2026-11-03).
+NO_PROMOTION_SKUS = {"50005182"} | MANUAL_NO_PROMOTION_SKUS  # BAVARO Task 23/9, 18 kg (2026-11-03).
 # Supplier workbook Акція_ТТ_12.2026: exact dates, inclusive. Prom's
 # oldprice shortcut chooses a 30-day window. Send the documented explicit
 # discount so the campaign ends on the supplier's exact date.

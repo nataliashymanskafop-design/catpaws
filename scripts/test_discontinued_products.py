@@ -63,6 +63,27 @@ def offer(row, price="2000"):
 
 
 class DiscontinuedProductsTests(unittest.TestCase):
+    def test_confirmed_regular_price_removes_only_the_selected_promotion(self):
+        root = etree.Element("yml_catalog", date="2026-12-22 12:00")
+        offers = etree.SubElement(root, "offers")
+        current = offer(("144117", "CAT ROYAL lavender", "CATROYALE"), price="527")
+        etree.SubElement(current, "oldprice").text = "585"
+        offers.append(current)
+        other = offer(("OTHER", "Other", "Other"), price="100")
+        etree.SubElement(other, "oldprice").text = "120"
+        offers.append(other)
+        mono.apply_confirmed_catalog_prices(root)
+        self.assertEqual(current.findtext("price"), "585")
+        self.assertIsNone(current.find("oldprice"))
+        self.assertEqual(other.findtext("price"), "100")
+        self.assertEqual(other.findtext("oldprice"), "120")
+        current.find("price").text = "600"
+        mono.apply_confirmed_catalog_prices(root)
+        self.assertEqual(current.findtext("price"), "600")
+        self.assertNotIn("144117", mono.FORCE_ZERO_SKUS)
+        self.assertGreater(doms.stock_policy("144117", {"name": "Lavender", "brand": "catroyale"})[0], 0)
+
+
     def test_current_pack_recipes_respect_temporary_unavailability(self):
         for sku, item in TREAT_CATALOG.items():
             with self.subTest(sku=sku):

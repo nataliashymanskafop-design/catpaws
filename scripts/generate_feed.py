@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 import requests
 from lxml import etree
 from discontinued_products import DISCONTINUED_SKUS, is_discontinued_offer
-from manual_availability import MANUAL_UNAVAILABLE_SKUS
+from manual_availability import MANUAL_UNAVAILABLE_SKUS, MANUAL_NO_PROMOTION_SKUS
 
 
 XML_URL = "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml"
@@ -98,7 +98,17 @@ def is_modes_bowl(offer):
 
 
 def apply_confirmed_catalog_prices(root):
-    """Correct only the stale catalog snapshot predating Natalia's site fix."""
+    """Apply confirmed promotion removals and correct known stale snapshots."""
+    for offer in root.findall(".//offer"):
+        if (offer.findtext("vendorCode") or "").strip() not in MANUAL_NO_PROMOTION_SKUS:
+            continue
+        price = to_int(offer.findtext("price"))
+        regular = to_int(offer.findtext("oldprice"))
+        if regular > price > 0:
+            offer.find("price").text = str(regular)
+        for tag in ("oldprice", "old_price"):
+            for node in offer.findall(tag):
+                offer.remove(node)
     catalog_date = root.get("date", "")
     # The 09:51 export still reflects the temporary kit-on-single edit. The
     # site single was restored and separate kit variants saved afterwards.
