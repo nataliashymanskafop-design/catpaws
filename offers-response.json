@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:31:53Z",
+  "updatedAt": "2026-12-22T09:45:29Z",
   "total": 2417,
   "data": [
     {
@@ -7,11 +7,11 @@
       "price": 2460,
       "old_price": 2894,
       "availability": true,
-      "stock": 19,
+      "stock": 2,
       "warehouses": [
         {
-          "id": "HOME_FOOD",
-          "stock": 19
+          "id": "SUPPLIER",
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -13783,11 +13783,11 @@
       "price": 413,
       "old_price": null,
       "availability": true,
-      "stock": 49,
+      "stock": 46,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 49
+          "stock": 46
         }
       ],
       "warranty_type": "no",
@@ -14536,14 +14536,14 @@
     },
     {
       "code": "144117",
-      "price": 527,
-      "old_price": 585,
-      "availability": false,
-      "stock": 0,
+      "price": 585,
+      "old_price": null,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -17171,11 +17171,11 @@
       "price": 258,
       "old_price": null,
       "availability": true,
-      "stock": 14,
+      "stock": 1,
       "warehouses": [
         {
-          "id": "HOME_FOOD",
-          "stock": 14
+          "id": "SUPPLIER",
+          "stock": 1
         }
       ],
       "warranty_type": "no",
@@ -20139,11 +20139,11 @@
       "price": 99,
       "old_price": null,
       "availability": true,
-      "stock": 6,
+      "stock": 7,
       "warehouses": [
         {
           "id": "SUPPLIER",
-          "stock": 6
+          "stock": 7
         }
       ],
       "warranty_type": "no",
@@ -20251,11 +20251,11 @@
       "price": 210,
       "old_price": null,
       "availability": true,
-      "stock": 16,
+      "stock": 12,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 16
+          "stock": 12
         }
       ],
       "warranty_type": "no",
@@ -23863,11 +23863,11 @@
       "price": 97,
       "old_price": null,
       "availability": true,
-      "stock": 44,
+      "stock": 41,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 44
+          "stock": 41
         }
       ],
       "warranty_type": "no",
@@ -35259,11 +35259,11 @@
       "price": 244,
       "old_price": null,
       "availability": true,
-      "stock": 27,
+      "stock": 26,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 27
+          "stock": 26
         }
       ],
       "warranty_type": "no",
@@ -35315,17 +35315,17 @@
       "price": 157,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 1,
       "warehouses": [
         {
-          "id": "TERRAVET",
-          "stock": 50
+          "id": "SUPPLIER",
+          "stock": 1
         }
       ],
       "warranty_type": "no",
       "warranty_period": 0,
       "max_pay_in_parts": 6,
-      "days_to_dispatch": 0,
+      "days_to_dispatch": 1,
       "delivery_methods": [
         {
           "method": "nova-post:branch",
