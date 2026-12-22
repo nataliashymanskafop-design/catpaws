@@ -109,7 +109,7 @@
     "KIKNPSC47202": 20,
     "KIKNPSC47271": 20,
     "KIKNPSC47272": 10,
-    "KIKNPSC47273": 10,
+    "KIKNPSC47273": 5,
     "KIKNPSC47651": 20,
     "KIKNPSC47653": 20,
     "KIKNPSC47654": 20,
@@ -481,7 +481,7 @@
     "АКЦ_NPSC47439": 0,
     "АКЦ_NPSC47441": 0
   },
-  "last_sync": "2026-12-22 04:33:52",
+  "last_sync": "2026-12-22 10:31:02",
   "order_snapshots": {
     "1581": {},
     "1771": {},
@@ -2821,7 +2821,9 @@
     "4102": {},
     "4103": {},
     "4104": {},
-    "4105": {}
+    "4105": {},
+    "4106": {},
+    "4107": {}
   },
   "published_stock": {
     "041004": 0,
@@ -2933,7 +2935,7 @@
     "KIKNPSC47202": 20,
     "KIKNPSC47271": 20,
     "KIKNPSC47272": 10,
-    "KIKNPSC47273": 10,
+    "KIKNPSC47273": 5,
     "KIKNPSC47651": 20,
     "KIKNPSC47653": 20,
     "KIKNPSC47654": 20,
@@ -3429,7 +3431,7 @@
     "KIKNPSC47202": "high",
     "KIKNPSC47271": "high",
     "KIKNPSC47272": "high",
-    "KIKNPSC47273": "medium",
+    "KIKNPSC47273": "low",
     "KIKNPSC47651": "high",
     "KIKNPSC47653": "high",
     "KIKNPSC47654": "high",
