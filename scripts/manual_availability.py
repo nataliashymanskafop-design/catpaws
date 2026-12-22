@@ -10,6 +10,8 @@ MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197", "1038100", "3199100", "1
 # The supplier XML is stale (19.11); Natalia confirmed both sizes unavailable.
 # 2026-12-08: NUEVO ADULT Beef for cats, 400 g, single can and 6-can bundle.
 MANUAL_UNAVAILABLE_SKUS = frozenset({
+    # 2026-12-22: Natalia confirmed CAT ROYAL lavender litter, 10 l, unavailable.
+    "144117",
     # 2026-12-21: Clear Cat Blanco activated carbon litter, 10 l, unavailable.
     "244215",
     # 2026-12-21: Natalia confirmed Ambrosia Mediterranean Lamb, 5 kg unavailable.
