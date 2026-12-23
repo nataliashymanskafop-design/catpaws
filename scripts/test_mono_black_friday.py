@@ -242,5 +242,42 @@ class MonoBlackFridayTests(unittest.TestCase):
             os.chdir(cwd)
 
 
+
+class MonoDomsChristmasDispatchTests(unittest.TestCase):
+    def test_doms_cutoff_countdown_and_automatic_expiry(self):
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        cases = [
+            ("2026-12-23T14:59:59", 2),
+            ("2026-12-23T15:00:00", 5),
+            ("2026-12-24T08:00:00", 4),
+            ("2026-12-24T12:01:00", 4),
+            ("2026-12-25T10:00:00", 3),
+            ("2026-12-26T10:00:00", 2),
+            ("2026-12-27T23:59:59", 1),
+            ("2026-12-28T00:00:00", 2),
+        ]
+        for timestamp, expected in cases:
+            with self.subTest(timestamp=timestamp):
+                now = datetime.fromisoformat(timestamp).replace(tzinfo=ZoneInfo("Europe/Kyiv"))
+                with patch.object(mono, "datetime", wraps=datetime) as clock:
+                    clock.now.return_value = now
+                    self.assertEqual(mono.get_days_to_dispatch(
+                        {0, 2, 4}, 15, 30, warehouse_id="DOMS"), expected)
+
+    def test_other_warehouse_dispatch_is_unaffected(self):
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        for warehouse in ("HOME_FOOD", "KORMAX", "PETIMPEX", "TERRAVET", "DARWIN", "SUPPLIER"):
+            for day in range(23, 29):
+                with self.subTest(warehouse=warehouse, day=day):
+                    now = datetime(2026, 12, day, 16, tzinfo=ZoneInfo("Europe/Kyiv"))
+                    with patch.object(mono, "datetime", wraps=datetime) as clock:
+                        clock.now.return_value = now
+                        args = ({0, 1, 2, 3, 4}, 12, 0, warehouse in {"TERRAVET", "DARWIN"})
+                        self.assertEqual(mono.get_days_to_dispatch(*args),
+                                         mono.get_days_to_dispatch(*args, warehouse_id=warehouse))
+
+
 if __name__ == "__main__":
     unittest.main()
