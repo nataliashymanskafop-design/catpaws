@@ -394,13 +394,10 @@ def build_offer(offer, stock_by_sku, own_stock):
     stock_source = stock_by_sku.get(" ".join(normalized_code.split()))
     own_quantity = own_stock.get(normalized_code, own_stock.get(" ".join(normalized_code.split()), 0))
 
-    if own_quantity > 0:
-        # Викуплений або повернений товар фізично лежить на власному складі,
-        # незалежно від його початкового постачальника.
-        stock = own_quantity
-        warehouse_id = DEFAULT_WAREHOUSE_ID
-        days_to_dispatch = get_days_to_dispatch()
-    elif stock_source:
+    # Mono groups shipments by supplier location. Keep mapped products at
+    # that location even when a few units also exist in our own warehouse.
+    # Supplier stock and dispatch schedule remain authoritative.
+    if stock_source:
         # Для підключених складів джерелом наявності є складський стан,
         # а не ознака available із сайту, яка може оновитися пізніше.
         stock = stock_source["stock"]
@@ -411,6 +408,11 @@ def build_offer(offer, stock_by_sku, own_stock):
             stock_source["cutoff_minute"],
             stock_source.get("allow_same_day", False),
         )
+    elif own_quantity > 0:
+        # Products without a supplier mapping can only use exact own stock.
+        stock = own_quantity
+        warehouse_id = DEFAULT_WAREHOUSE_ID
+        days_to_dispatch = get_days_to_dispatch()
     else:
         # Ознака available на сайті не містить точну кількість і може
         # агрегувати кілька складів. Не підміняємо її умовними 999.
