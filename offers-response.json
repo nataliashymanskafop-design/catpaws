@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:52:23Z",
+  "updatedAt": "2026-12-23T12:58:09Z",
   "total": 2417,
   "data": [
     {
@@ -1211,11 +1211,11 @@
       "price": 542,
       "old_price": 677,
       "availability": true,
-      "stock": 13,
+      "stock": 12,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 13
+          "stock": 12
         }
       ],
       "warranty_type": "no",
@@ -1323,11 +1323,11 @@
       "price": 201,
       "old_price": null,
       "availability": true,
-      "stock": 16,
+      "stock": 14,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 16
+          "stock": 14
         }
       ],
       "warranty_type": "no",
@@ -13138,12 +13138,12 @@
       "code": "NPSC47630",
       "price": 1103,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -13783,11 +13783,11 @@
       "price": 413,
       "old_price": null,
       "availability": true,
-      "stock": 44,
+      "stock": 42,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 44
+          "stock": 42
         }
       ],
       "warranty_type": "no",
@@ -21090,12 +21090,12 @@
       "code": "ЗС000294",
       "price": 267,
       "old_price": null,
-      "availability": true,
-      "stock": 3,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -41643,11 +41643,11 @@
       "price": 525,
       "old_price": null,
       "availability": true,
-      "stock": 24,
+      "stock": 23,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 24
+          "stock": 23
         }
       ],
       "warranty_type": "no",
