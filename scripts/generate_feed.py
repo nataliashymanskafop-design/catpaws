@@ -213,8 +213,17 @@ def get_days_to_dispatch(
     cutoff_hour=12,
     cutoff_minute=0,
     allow_same_day=False,
+    warehouse_id=None,
 ):
     now = datetime.now(ZoneInfo("Europe/Kyiv"))
+    # Confirmed 23 December: DOMS orders after 15:00 ship on 28 December.
+    # This dated exception supersedes the earlier Christmas 24 December plan.
+    # Count calendar days so the lead time decreases and expires automatically.
+    if warehouse_id == "DOMS":
+        pause_start = datetime(2026, 12, 23, 15, tzinfo=now.tzinfo)
+        next_dispatch = datetime(2026, 12, 28, tzinfo=now.tzinfo)
+        if pause_start <= now < next_dispatch:
+            return (next_dispatch.date() - now.date()).days
     allowed_days = dispatch_days or {0, 1, 2, 3, 4}
     before_cutoff = (now.hour, now.minute) < (
         cutoff_hour,
@@ -407,6 +416,7 @@ def build_offer(offer, stock_by_sku, own_stock):
             stock_source["cutoff_hour"],
             stock_source["cutoff_minute"],
             stock_source.get("allow_same_day", False),
+            warehouse_id=warehouse_id,
         )
     elif own_quantity > 0:
         # Products without a supplier mapping can only use exact own stock.
