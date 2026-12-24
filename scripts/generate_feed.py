@@ -224,6 +224,14 @@ def get_days_to_dispatch(
         next_dispatch = datetime(2026, 12, 28, tzinfo=now.tzinfo)
         if pause_start <= now < next_dispatch:
             return (next_dispatch.date() - now.date()).days
+    # Confirmed 24 December: all remaining warehouses accept orders until
+    # 12:00, then resume dispatch on 28 December. Includes own SUPPLIER stock.
+    # DOMS keeps its earlier pause above. This exception expires automatically.
+    pause_start = datetime(2026, 12, 24, 12, tzinfo=now.tzinfo)
+    next_dispatch = datetime(2026, 12, 28, tzinfo=now.tzinfo)
+    if pause_start <= now < next_dispatch:
+        return (next_dispatch.date() - now.date()).days
+
     allowed_days = dispatch_days or {0, 1, 2, 3, 4}
     before_cutoff = (now.hour, now.minute) < (
         cutoff_hour,
