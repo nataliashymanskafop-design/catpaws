@@ -505,6 +505,24 @@ def keep_paused_bundle_offers(offers, previous_feed):
             {**warehouse, "stock": 0}
             for warehouse in previous.get("warehouses") or []
         ]
+        # Paused bundles also need the current dispatch calendar so they
+        # cannot retain an obsolete lead time across dated holiday rules.
+        warehouse_id = next(
+            (warehouse.get("id") for warehouse in item["warehouses"]),
+            DEFAULT_WAREHOUSE_ID,
+        )
+        source = next(
+            (source for source in STOCK_SOURCES
+             if source["warehouse_id"] == warehouse_id),
+            {},
+        )
+        item["days_to_dispatch"] = get_days_to_dispatch(
+            source.get("dispatch_days"),
+            source.get("cutoff_hour", 12),
+            source.get("cutoff_minute", 0),
+            source.get("allow_same_day", False),
+            warehouse_id=warehouse_id,
+        )
         offers.append(item)
         present.add(code)
     return offers
