@@ -279,5 +279,34 @@ class MonoDomsChristmasDispatchTests(unittest.TestCase):
                                          mono.get_days_to_dispatch(*args, warehouse_id=warehouse))
 
 
+
+class MonoAllWarehousesChristmasDispatchTests(unittest.TestCase):
+    def test_all_warehouses_noon_cutoff_countdown_and_expiry(self):
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        for warehouse in ("HOME_FOOD", "KORMAX", "PETIMPEX", "TERRAVET",
+                          "DARWIN", "SUPPLIER", None):
+            for same_day in (False, True):
+                cases = [
+                    ("2026-12-24T11:59:59", 0 if same_day else 1),
+                    ("2026-12-24T12:00:00", 4),
+                    ("2026-12-24T23:59:59", 4),
+                    ("2026-12-25T00:00:00", 3),
+                    ("2026-12-26T12:00:00", 2),
+                    ("2026-12-27T23:59:59", 1),
+                    ("2026-12-28T00:00:00", 0 if same_day else 1),
+                ]
+                for timestamp, expected in cases:
+                    with self.subTest(warehouse=warehouse, same_day=same_day,
+                                      timestamp=timestamp):
+                        now = datetime.fromisoformat(timestamp).replace(
+                            tzinfo=ZoneInfo("Europe/Kyiv"))
+                        with patch.object(mono, "datetime", wraps=datetime) as clock:
+                            clock.now.return_value = now
+                            self.assertEqual(mono.get_days_to_dispatch(
+                                cutoff_hour=15, cutoff_minute=30,
+                                allow_same_day=same_day,
+                                warehouse_id=warehouse), expected)
+
 if __name__ == "__main__":
     unittest.main()
