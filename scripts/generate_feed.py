@@ -232,6 +232,17 @@ def get_days_to_dispatch(
     if pause_start <= now < next_dispatch:
         return (next_dispatch.date() - now.date()).days
 
+    # TERRAVET holiday closure: 31 Dec 2026 through 3 Jan 2027 inclusive.
+    # After the normal 30 Dec cutoff, the next dispatch is 4 Jan.
+    # Keep this exception dated and isolated from other warehouse schedules.
+    if warehouse_id == "TERRAVET":
+        pause_start = datetime(
+            2026, 12, 30, cutoff_hour, cutoff_minute, tzinfo=now.tzinfo
+        )
+        next_dispatch = datetime(2027, 1, 4, tzinfo=now.tzinfo)
+        if pause_start <= now < next_dispatch:
+            return (next_dispatch.date() - now.date()).days
+
     allowed_days = dispatch_days or {0, 1, 2, 3, 4}
     before_cutoff = (now.hour, now.minute) < (
         cutoff_hour,
