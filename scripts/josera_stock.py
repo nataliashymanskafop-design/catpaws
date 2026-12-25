@@ -21,10 +21,15 @@ SITE_MANAGED_PRICE_SKUS = {"50006966р"}
 # On 2026-11-12 the supplier reused these existing SKUs/barcodes for new
 # LargeCat and Senior Grainfree offers, including different package sizes.
 # The original recipes were checked against the site's title, weight and GTIN.
-# Only a single matching identity may resolve these two known collisions.
+# On 2026-12-25 JosiCat 400 g singles and 12-can cases also shared SKUs.
+# These exact single-can identities were verified in the partner feed;
+# a case price must never replace the single-can price.
+# Only a single matching identity may resolve these known collisions.
 VERIFIED_DUPLICATE_IDENTITIES = {
     "50003279": ("корм для котів josera sensicat 10 кг", "4032254749219", "josera"),
     "50009986": ("корм для котів josera kitten grainfree 10 кг", "4032254754992", "josera"),
+    "30003661": ("корм для котів josicat beef in jelly 400 г", "4032254787273", "josicat"),
+    "30003662": ("корм для котів 400 г", "4032254787297", "josicat"),
 }
 
 

@@ -36,6 +36,32 @@ class JoseraTests(unittest.TestCase):
             {"code": "50009986", "title": "Корм для котів 2 x 10 кг", "weight": "20.000", "price": "8780.00", "sale_price": "7902.00", "barcode": "4032254754992"},
         ]
 
+    def test_josicat_single_and_case_collisions_keep_single_price_and_stock(self):
+        for code, barcode, title in (
+            ("30003661", "4032254787273", "Корм для котів JosiCat Beef in Jelly 400 г"),
+            ("30003662", "4032254787297", "Корм для котів  400 г"),
+        ):
+            single = {"code": code, "barcode": barcode, "brand": "JosiCat",
+                      "title": title, "weight": "0.400", "price": "117.00",
+                      "sale_price": "99.00", "status": "out of stock"}
+            case = {**single, "title": title.replace("400 г", "12 * 400 г"),
+                    "weight": "4.800", "price": "1404.00", "sale_price": "1188.00",
+                    "status": "in stock"}
+            for rows in ([single, case], [case, single]):
+                with self.subTest(code=code, reversed=rows[0] is case), patch.object(j, "MIN_SOURCE_PRODUCTS", 1):
+                    product = j.read_supplier(self.collision_payload(rows))[code]
+                self.assertEqual(product["pack_size"], 1)
+                self.assertEqual(product["unit_grams"], j.Decimal("400"))
+                self.assertEqual(product["price"], j.Decimal("117"))
+                self.assertEqual(product["sale_price"], j.Decimal("99"))
+                self.assertFalse(product["available"])
+            for changes in ({"barcode": "0000000000000"}, {"brand": "Other"}, {}):
+                rows = [dict(single, **changes), case]
+                if not changes:
+                    rows.append(dict(single))
+                with self.subTest(code=code, changes=changes), patch.object(j, "MIN_SOURCE_PRODUCTS", 1), self.assertRaisesRegex(RuntimeError, "Duplicate Josera source SKU"):
+                    j.read_supplier(self.collision_payload(rows))
+
     def test_known_supplier_collisions_select_verified_recipes_not_other_sizes(self):
         with patch.object(j, "MIN_SOURCE_PRODUCTS", 2):
             supplier = j.read_supplier(self.collision_payload(self.known_collisions()))
