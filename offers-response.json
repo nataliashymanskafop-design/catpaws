@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:04:26Z",
+  "updatedAt": "2026-12-26T15:50:47Z",
   "total": 2417,
   "data": [
     {
@@ -203,11 +203,11 @@
       "price": 192,
       "old_price": 240,
       "availability": true,
-      "stock": 6,
+      "stock": 20,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 6
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -371,11 +371,11 @@
       "price": 2884,
       "old_price": null,
       "availability": true,
-      "stock": 8,
+      "stock": 7,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 8
+          "stock": 7
         }
       ],
       "warranty_type": "no",
@@ -2695,11 +2695,11 @@
       "price": 264,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",
@@ -6222,12 +6222,12 @@
       "code": "NPB46051",
       "price": 6271,
       "old_price": 7378,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -8575,11 +8575,11 @@
       "price": 454,
       "old_price": null,
       "availability": true,
-      "stock": 40,
+      "stock": 39,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 40
+          "stock": 39
         }
       ],
       "warranty_type": "no",
@@ -10787,11 +10787,11 @@
       "price": 2141,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 8,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 10
+          "stock": 8
         }
       ],
       "warranty_type": "no",
@@ -14427,11 +14427,11 @@
       "price": 330,
       "old_price": null,
       "availability": true,
-      "stock": 17,
+      "stock": 16,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 17
+          "stock": 16
         }
       ],
       "warranty_type": "no",
@@ -14567,11 +14567,11 @@
       "price": 2497,
       "old_price": 2938,
       "availability": true,
-      "stock": 10,
+      "stock": 9,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 10
+          "stock": 9
         }
       ],
       "warranty_type": "no",
@@ -26747,11 +26747,11 @@
       "price": 65,
       "old_price": 76,
       "availability": true,
-      "stock": 12,
+      "stock": 11,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 12
+          "stock": 11
         }
       ],
       "warranty_type": "no",
@@ -26775,11 +26775,11 @@
       "price": 91,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",
@@ -27335,11 +27335,11 @@
       "price": 110,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",

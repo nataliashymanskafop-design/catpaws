@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-26 11:26">
+<yml_catalog date="2026-12-26 17:50">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -709,8 +709,8 @@
         <vendorCode>KIK45094</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>40</quantity_in_stock>
-        <stock>40</stock>
+        <quantity_in_stock>39</quantity_in_stock>
+        <stock>39</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIK45095" available="true">
@@ -1370,14 +1370,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="NPB46051" available="true">
+      <offer id="NPB46051" available="false">
         <name>Сухий корм для дорослих котів великих порід Nature's Protection Large cat 18кг</name>
         <vendorCode>NPB46051</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="NPB46244" available="false">
         <name>Сухий корм для дорослих собак великих порід з ягням Nature's Protection Lamb Adult Maxi Breeds 18 кг</name>
@@ -2284,8 +2284,8 @@
         <vendorCode>NPS45766</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>19</quantity_in_stock>
+        <stock>19</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45767" available="true">
