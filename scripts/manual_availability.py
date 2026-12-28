@@ -25,4 +25,5 @@ MANUAL_UNAVAILABLE_SKUS = frozenset({
 })
 
 # 2026-12-22: CAT ROYAL lavender, 10 l, is available at the regular price.
-MANUAL_NO_PROMOTION_SKUS = frozenset({"144117"})
+# 2026-12-28: Chicopee Cat Adult Sensible Lamb 1.5 kg promotion has ended.
+MANUAL_NO_PROMOTION_SKUS = frozenset({"144117", "018036"})
