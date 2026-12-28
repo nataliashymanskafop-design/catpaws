@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-28 10:45">
+<yml_catalog date="2026-12-28 13:35">
   <shop>
     <offers>
       <offer id="1018100" available="true">
         <vendorCode>1018100</vendorCode>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
       </offer>
       <offer id="3028004" available="true">
         <vendorCode>3028004</vendorCode>
@@ -2100,7 +2100,7 @@
       </offer>
       <offer id="ЗС000239" available="true">
         <vendorCode>ЗС000239</vendorCode>
-        <quantity_in_stock>34</quantity_in_stock>
+        <quantity_in_stock>32</quantity_in_stock>
       </offer>
       <offer id="TPL63613" available="true">
         <vendorCode>TPL63613</vendorCode>
@@ -2234,8 +2234,9 @@
         <vendorCode>76144100</vendorCode>
         <quantity_in_stock>12</quantity_in_stock>
       </offer>
-      <offer id="144117" available="true">
+      <offer id="144117" available="false">
         <vendorCode>144117</vendorCode>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="76144124" available="true">
         <vendorCode>76144124</vendorCode>
@@ -2251,7 +2252,7 @@
       </offer>
       <offer id="144179" available="true">
         <vendorCode>144179</vendorCode>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
       </offer>
       <offer id="653651" available="true">
         <vendorCode>653651</vendorCode>
@@ -3585,7 +3586,7 @@
       </offer>
       <offer id="ЗС000413" available="true">
         <vendorCode>ЗС000413</vendorCode>
-        <quantity_in_stock>22</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
       </offer>
       <offer id="7010019" available="true">
         <vendorCode>7010019</vendorCode>
@@ -3625,11 +3626,11 @@
       </offer>
       <offer id="ЗС000418" available="true">
         <vendorCode>ЗС000418</vendorCode>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
       </offer>
       <offer id="ЗС000423" available="true">
         <vendorCode>ЗС000423</vendorCode>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>24</quantity_in_stock>
       </offer>
       <offer id="ЗС000419" available="true">
         <vendorCode>ЗС000419</vendorCode>
@@ -4256,7 +4257,7 @@
       </offer>
       <offer id="ЗС000453" available="true">
         <vendorCode>ЗС000453</vendorCode>
-        <quantity_in_stock>39</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
       </offer>
       <offer id="ЗС000452" available="true">
         <vendorCode>ЗС000452</vendorCode>
@@ -4268,11 +4269,11 @@
       </offer>
       <offer id="ЗС000425" available="true">
         <vendorCode>ЗС000425</vendorCode>
-        <quantity_in_stock>28</quantity_in_stock>
+        <quantity_in_stock>23</quantity_in_stock>
       </offer>
       <offer id="ЗС000426" available="true">
         <vendorCode>ЗС000426</vendorCode>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
       </offer>
       <offer id="ЗС000427" available="true">
         <vendorCode>ЗС000427</vendorCode>
@@ -4336,7 +4337,7 @@
       </offer>
       <offer id="ЗС000384" available="true">
         <vendorCode>ЗС000384</vendorCode>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
       </offer>
       <offer id="ЗС000385" available="true">
         <vendorCode>ЗС000385</vendorCode>
@@ -4360,7 +4361,7 @@
       </offer>
       <offer id="ЗС000284" available="true">
         <vendorCode>ЗС000284</vendorCode>
-        <quantity_in_stock>35</quantity_in_stock>
+        <quantity_in_stock>34</quantity_in_stock>
       </offer>
       <offer id="ЗС000309" available="true">
         <vendorCode>ЗС000309</vendorCode>
@@ -4380,7 +4381,7 @@
       </offer>
       <offer id="ЗС000432" available="true">
         <vendorCode>ЗС000432</vendorCode>
-        <quantity_in_stock>41</quantity_in_stock>
+        <quantity_in_stock>39</quantity_in_stock>
       </offer>
       <offer id="ЗС000433" available="true">
         <vendorCode>ЗС000433</vendorCode>
@@ -4934,11 +4935,11 @@
       </offer>
       <offer id="ЗС000475" available="true">
         <vendorCode>ЗС000475</vendorCode>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
       </offer>
       <offer id="ЗС000476" available="true">
         <vendorCode>ЗС000476</vendorCode>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
       </offer>
       <offer id="ЗС000477" available="true">
         <vendorCode>ЗС000477</vendorCode>
@@ -4946,7 +4947,7 @@
       </offer>
       <offer id="ЗС000479" available="true">
         <vendorCode>ЗС000479</vendorCode>
-        <quantity_in_stock>39</quantity_in_stock>
+        <quantity_in_stock>38</quantity_in_stock>
       </offer>
       <offer id="NPSC45834N" available="true">
         <vendorCode>NPSC45834N</vendorCode>
@@ -6525,7 +6526,7 @@
         <price>2683.44</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="044490" available="true">
+      <offer id="044490" available="false">
         <vendorCode>044490</vendorCode>
         <price>2886.36</price>
         <currencyId>UAH</currencyId>
@@ -6570,7 +6571,7 @@
         <price>2665.98</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="041190" available="true">
+      <offer id="041190" available="false">
         <vendorCode>041190</vendorCode>
         <price>2886.36</price>
         <currencyId>UAH</currencyId>
@@ -7686,12 +7687,12 @@
         <price>1881.48</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="4685 VBALERB0300" available="true">
+      <offer id="4685 VBALERB0300" available="false">
         <vendorCode>4685 VBALERB0300</vendorCode>
         <price>557.52</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="4708 VSHALG0300" available="true">
+      <offer id="4708 VSHALG0300" available="false">
         <vendorCode>4708 VSHALG0300</vendorCode>
         <price>453.06</price>
         <currencyId>UAH</currencyId>
@@ -7801,7 +7802,7 @@
         <price>1873.74</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="9836 SERUMSL150" available="true">
+      <offer id="9836 SERUMSL150" available="false">
         <vendorCode>9836 SERUMSL150</vendorCode>
         <price>1533.06</price>
         <currencyId>UAH</currencyId>
@@ -7951,7 +7952,7 @@
         <price>3720.3</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="0411 PRUBOX150" available="true">
+      <offer id="0411 PRUBOX150" available="false">
         <vendorCode>0411 PRUBOX150</vendorCode>
         <price>828.54</price>
         <currencyId>UAH</currencyId>
@@ -8796,7 +8797,7 @@
         <price>315.96</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B905" available="true">
+      <offer id="B905" available="false">
         <vendorCode>B905</vendorCode>
         <price>166.74</price>
         <currencyId>UAH</currencyId>
@@ -8981,7 +8982,7 @@
         <price>168.3</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B900" available="true">
+      <offer id="B900" available="false">
         <vendorCode>B900</vendorCode>
         <price>173.1</price>
         <currencyId>UAH</currencyId>
@@ -9196,7 +9197,7 @@
         <price>447.72</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AE608" available="true">
+      <offer id="AE608" available="false">
         <vendorCode>AE608</vendorCode>
         <price>136.56</price>
         <currencyId>UAH</currencyId>
@@ -9376,7 +9377,7 @@
         <price>166.74</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AG0107" available="true">
+      <offer id="AG0107" available="false">
         <vendorCode>AG0107</vendorCode>
         <price>112.74</price>
         <currencyId>UAH</currencyId>
@@ -9676,7 +9677,7 @@
         <price>120.72</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AG135" available="true">
+      <offer id="AG135" available="false">
         <vendorCode>AG135</vendorCode>
         <price>109.56</price>
         <currencyId>UAH</currencyId>
@@ -10031,7 +10032,7 @@
         <price>808.26</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="EU133" available="true">
+      <offer id="EU133" available="false">
         <vendorCode>EU133</vendorCode>
         <price>808.26</price>
         <currencyId>UAH</currencyId>
@@ -10511,7 +10512,7 @@
         <price>1282.38</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="S 01050400" available="true">
+      <offer id="S 01050400" available="false">
         <vendorCode>S 01050400</vendorCode>
         <price>3614.1</price>
         <currencyId>UAH</currencyId>
@@ -10956,18 +10957,14 @@
       </offer>
       <offer id="4845 NVSHATT300" available="false">
         <vendorCode>4845 NVSHATT300</vendorCode>
-        <price>654.24</price>
-        <currencyId>UAH</currencyId>
       </offer>
-      <offer id="4722 VSHGIN0300" available="false">
+      <offer id="4722 VSHGIN0300" available="true">
         <vendorCode>4722 VSHGIN0300</vendorCode>
         <price>453.06</price>
         <currencyId>UAH</currencyId>
       </offer>
       <offer id="4784 VSHERB0300" available="false">
         <vendorCode>4784 VSHERB0300</vendorCode>
-        <price>453.06</price>
-        <currencyId>UAH</currencyId>
       </offer>
       <offer id="4760 VSHMID0300" available="false">
         <vendorCode>4760 VSHMID0300</vendorCode>
@@ -10982,8 +10979,6 @@
       </offer>
       <offer id="4852 NVSHATT10000" available="false">
         <vendorCode>4852 NVSHATT10000</vendorCode>
-        <price>6445.62</price>
-        <currencyId>UAH</currencyId>
       </offer>
       <offer id="4630 NVSHMID10000" available="false">
         <vendorCode>4630 NVSHMID10000</vendorCode>
@@ -11007,8 +11002,6 @@
       </offer>
       <offer id="0274 DERMSH1000" available="false">
         <vendorCode>0274 DERMSH1000</vendorCode>
-        <price>3367.98</price>
-        <currencyId>UAH</currencyId>
       </offer>
       <offer id="9798 NK101" available="false">
         <vendorCode>9798 NK101</vendorCode>
@@ -11314,12 +11307,12 @@
         <price>125.46</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="A954" available="false">
+      <offer id="A954" available="true">
         <vendorCode>A954</vendorCode>
         <price>123.84</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AE601/A" available="false">
+      <offer id="AE601/A" available="true">
         <vendorCode>AE601/A</vendorCode>
         <price>119.1</price>
         <currencyId>UAH</currencyId>
@@ -11339,7 +11332,7 @@
         <price>279.42</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AE600" available="false">
+      <offer id="AE600" available="true">
         <vendorCode>AE600</vendorCode>
         <price>122.28</price>
         <currencyId>UAH</currencyId>
@@ -11379,7 +11372,7 @@
         <price>158.82</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AD0501" available="false">
+      <offer id="AD0501" available="true">
         <vendorCode>AD0501</vendorCode>
         <price>325.5</price>
         <currencyId>UAH</currencyId>
@@ -11910,7 +11903,7 @@
         <price>154.08</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AD0468" available="false">
+      <offer id="AD0468" available="true">
         <vendorCode>AD0468</vendorCode>
         <price>195.3</price>
         <currencyId>UAH</currencyId>
@@ -11980,23 +11973,17 @@
       </offer>
       <offer id="EUD722-1" available="false">
         <vendorCode>EUD722-1</vendorCode>
-        <price>52.8</price>
-        <currencyId>UAH</currencyId>
       </offer>
-      <offer id="EUD723-1" available="false">
+      <offer id="EUD723-1" available="true">
         <vendorCode>EUD723-1</vendorCode>
         <price>52.8</price>
         <currencyId>UAH</currencyId>
       </offer>
       <offer id="EUD732-1" available="false">
         <vendorCode>EUD732-1</vendorCode>
-        <price>52.8</price>
-        <currencyId>UAH</currencyId>
       </offer>
       <offer id="EUD614-1" available="false">
         <vendorCode>EUD614-1</vendorCode>
-        <price>45.78</price>
-        <currencyId>UAH</currencyId>
       </offer>
       <offer id="EU712" available="false">
         <vendorCode>EU712</vendorCode>
@@ -12010,10 +11997,8 @@
       </offer>
       <offer id="S10030100" available="false">
         <vendorCode>S10030100</vendorCode>
-        <price>73.02</price>
-        <currencyId>UAH</currencyId>
       </offer>
-      <offer id="PR 2 ПЛАСТ СИНІЙ" available="false">
+      <offer id="PR 2 ПЛАСТ СИНІЙ" available="true">
         <vendorCode>PR 2 ПЛАСТ СИНІЙ</vendorCode>
         <price>785.22</price>
         <currencyId>UAH</currencyId>
