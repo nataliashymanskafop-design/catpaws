@@ -4,12 +4,14 @@
 # 2026-12-06: Chicopee HNL Urinary for cats, 8 kg (Sviatopetrivske).
 # 2026-12-14: HOME FOOD duck/chickpeas and British/Scottish cats, 10 kg.
 # 2026-12-21: Natalia confirmed HOME FOOD beef lungs, 60 g (1016060), available.
-MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197", "1038100", "3199100", "1016060", "144117"})
+MANUAL_AVAILABLE_SKUS = frozenset({"A-00003", "018197", "1038100", "3199100", "1016060"})
 
 # 2026-12-07: Dolina Noteci Perfect Care Intestinal, 185 g / 400 g.
 # The supplier XML is stale (19.11); Natalia confirmed both sizes unavailable.
 # 2026-12-08: NUEVO ADULT Beef for cats, 400 g, single can and 6-can bundle.
 MANUAL_UNAVAILABLE_SKUS = frozenset({
+    # 2026-12-28: Natalia confirmed CAT ROYALE Lavender litter, 10 l unavailable.
+    "144117",
     # 2026-12-21: Clear Cat Blanco activated carbon litter, 10 l, unavailable.
     "244215",
     # 2026-12-21: Natalia confirmed Ambrosia Mediterranean Lamb, 5 kg unavailable.

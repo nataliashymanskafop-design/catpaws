@@ -63,6 +63,7 @@ SUPPLIER_SKUS = DOMS_AVAILABLE_SKUS
 SUPPLIER_SKU_ALIASES = {}
 
 FORCE_ZERO_SKUS = {
+    "144117",  # CAT ROYALE Lavender 10 l: unavailable, confirmed 2026-12-28.
     # 2026-12-21 snapshot confirms the three Chicopee articles restored.
     "76144186", "76144148", "144155", "244215",
     "017954",  # No longer available in Sviatopetrivske.
