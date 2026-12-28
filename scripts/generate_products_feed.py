@@ -11,6 +11,23 @@ from manual_availability import MANUAL_AVAILABLE_SKUS
 XML_URL = "https://catpaws.com.ua/content/export/5d007701b07c6dab399214f2c0d6743c.xml"
 
 
+def apply_confirmed_product_picture(offer):
+    """Replace the rejected Nogga thumbnail with the supplier's larger image."""
+    if (offer.findtext("vendorCode") or "").strip() != "041015":
+        return
+    picture = offer.find("picture")
+    if picture is None:
+        return
+    # Match the rejected image so a future catalog photo can supersede this fix.
+    if (picture.text or "").strip() == (
+        "https://catpaws.com.ua/content/images/27/58780002693198_+d63a5791a3.png"
+    ):
+        picture.text = (
+            "https://kormaxtrade.com.ua/vendor/laravel-files/files/content/images/"
+            "29/__thumbnails__/79189771555724_%20b43430282a625_611resizebg.png"
+        )
+
+
 def main():
     print("Downloading product XML...")
 
@@ -55,6 +72,8 @@ def main():
             offer.set("available", "false")
         elif vendor_code.strip() in MANUAL_AVAILABLE_SKUS:
             offer.set("available", "true")
+
+        apply_confirmed_product_picture(offer)
 
         old_code = offer.find("code")
 
