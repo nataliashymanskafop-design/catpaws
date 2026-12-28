@@ -80,8 +80,8 @@ class DiscontinuedProductsTests(unittest.TestCase):
         current.find("price").text = "600"
         mono.apply_confirmed_catalog_prices(root)
         self.assertEqual(current.findtext("price"), "600")
-        self.assertNotIn("144117", mono.FORCE_ZERO_SKUS)
-        self.assertGreater(doms.stock_policy("144117", {"name": "Lavender", "brand": "catroyale"})[0], 0)
+        self.assertIn("144117", mono.FORCE_ZERO_SKUS)
+        self.assertEqual(doms.stock_policy("144117", {"name": "Lavender", "brand": "catroyale"})[0], 0)
 
 
     def test_current_pack_recipes_respect_temporary_unavailability(self):
