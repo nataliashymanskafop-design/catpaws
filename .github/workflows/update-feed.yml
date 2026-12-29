@@ -15,6 +15,7 @@ on:
       - scripts/test_prom_sync.py
       - scripts/generate_darwin_stock.py
       - scripts/test_darwin_stock.py
+      - data/darwin-availability.json
       - scripts/generate_doms_stock.py
       - scripts/generate_home_food_stock.py
       - scripts/generate_kormax_stock.py

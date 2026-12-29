@@ -16,6 +16,8 @@ from generate_home_food_stock import (
 
 
 STATE_FILE = "public/darwin-stock-state.json"
+SNAPSHOT_FILE = "data/darwin-availability.json"
+SITE_FILE = "public/darwin-site-stock.xml"
 DARWIN_BRANDS = {"ambrosia", "happyone", "exclusion"}
 AVAILABLE_STOCK = 2
 BOOTSTRAP_ORDER_ID = 2773
@@ -24,6 +26,36 @@ WAREHOUSE_VARIABLE = "SALESDRIVE_DARWIN_STOCK_ID"
 
 def clean(value):
     return " ".join(str(value or "").split())
+
+
+def load_supplier_snapshot():
+    if not os.path.exists(SNAPSHOT_FILE):
+        return {}
+    with open(SNAPSHOT_FILE, encoding="utf-8") as file:
+        products = json.load(file)["products"]
+    for sku, item in products.items():
+        if (not sku or item.get("brand") not in DARWIN_BRANDS
+                or type(item.get("available")) is not bool):
+            raise ValueError(f"Invalid Darwin supplier snapshot entry: {sku}")
+    return products
+
+
+def apply_supplier_snapshot(stock, snapshot):
+    for sku, item in snapshot.items():
+        stock[sku] = AVAILABLE_STOCK if item["available"] and sku not in FORCE_ZERO_SKUS else 0
+
+
+def save_site_feed(snapshot, stock):
+    # Targeted availability-only import: HOME FOOD, prices and quantities are absent.
+    root = etree.Element("yml_catalog")
+    offers = etree.SubElement(etree.SubElement(root, "shop"), "offers")
+    for sku in sorted(snapshot):
+        offer = etree.SubElement(offers, "offer", id=sku,
+                                 available="true" if stock[sku] > 0 else "false")
+        etree.SubElement(offer, "vendorCode").text = sku
+    os.makedirs(os.path.dirname(SITE_FILE), exist_ok=True)
+    etree.ElementTree(root).write(SITE_FILE, encoding="utf-8", xml_declaration=True,
+                                  pretty_print=True)
 
 
 def load_state():
@@ -157,11 +189,14 @@ def main():
             else 0
         )
 
+    snapshot = load_supplier_snapshot()
+    apply_supplier_snapshot(published_stock, snapshot)
+
     # Clear confirmed unavailable products in SalesDrive even if the site
     # has stopped exporting their cards.
     for sku in FORCE_ZERO_SKUS:
         # Keep unavailable HOME FOOD and other supplier SKUs out of Darwin.
-        if sku == "5578" or sku in published_stock:
+        if sku in published_stock:
             published_stock[sku] = 0
 
     if len(published_stock) < 100:
@@ -184,6 +219,8 @@ def main():
     # can be missing from the CRM catalog; a 422 must not freeze site/Mono stock.
     # Every run retries the full CRM snapshot, so no failed write is skipped.
     save_state(warehouse_id, published_stock)
+    if snapshot:
+        save_site_feed(snapshot, published_stock)
     update_salesdrive_stock(
         api_key,
         warehouse_id,
