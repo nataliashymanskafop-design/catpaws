@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:46:37Z",
+  "updatedAt": "2026-12-29T09:08:46Z",
   "total": 2417,
   "data": [
     {
@@ -1379,11 +1379,11 @@
       "price": 651,
       "old_price": 814,
       "availability": true,
-      "stock": 12,
+      "stock": 11,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 12
+          "stock": 11
         }
       ],
       "warranty_type": "no",
@@ -1435,11 +1435,11 @@
       "price": 781,
       "old_price": null,
       "availability": true,
-      "stock": 12,
+      "stock": 11,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 12
+          "stock": 11
         }
       ],
       "warranty_type": "no",
@@ -1547,11 +1547,11 @@
       "price": 4465,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",
@@ -3003,11 +3003,11 @@
       "price": 5465,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 20
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -6222,12 +6222,12 @@
       "code": "NPB46051",
       "price": 6271,
       "old_price": 7378,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -17282,12 +17282,12 @@
       "code": "5160",
       "price": 370,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22126,12 +22126,12 @@
       "code": "5661",
       "price": 5378,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22154,12 +22154,12 @@
       "code": "5662",
       "price": 1099,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22210,12 +22210,12 @@
       "code": "5664",
       "price": 1143,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22350,12 +22350,12 @@
       "code": "5672",
       "price": 1132,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22378,12 +22378,12 @@
       "code": "5673",
       "price": 3156,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22406,12 +22406,12 @@
       "code": "5674",
       "price": 923,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22434,12 +22434,12 @@
       "code": "5675",
       "price": 2441,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -22966,12 +22966,12 @@
       "code": "5677",
       "price": 3079,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23106,12 +23106,12 @@
       "code": "5682",
       "price": 1044,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23134,12 +23134,12 @@
       "code": "5683",
       "price": 2859,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23162,12 +23162,12 @@
       "code": "5684",
       "price": 1055,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -26635,11 +26635,11 @@
       "price": 65,
       "old_price": 76,
       "availability": true,
-      "stock": 11,
+      "stock": 10,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 11
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -26747,11 +26747,11 @@
       "price": 85,
       "old_price": null,
       "availability": true,
-      "stock": 19,
+      "stock": 18,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 19
+          "stock": 18
         }
       ],
       "warranty_type": "no",
@@ -31030,12 +31030,12 @@
       "code": "5688",
       "price": 1275,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -35343,11 +35343,11 @@
       "price": 412,
       "old_price": null,
       "availability": true,
-      "stock": 39,
+      "stock": 38,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 39
+          "stock": 38
         }
       ],
       "warranty_type": "no",
@@ -56874,12 +56874,12 @@
       "code": "5161",
       "price": 1150,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 0
+          "stock": 2
         }
       ],
       "warranty_type": "no",
@@ -57798,12 +57798,12 @@
       "code": "5660",
       "price": 1198,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 2,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 0
+          "stock": 2
         }
       ],
       "warranty_type": "no",
