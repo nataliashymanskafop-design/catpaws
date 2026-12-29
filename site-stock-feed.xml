@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-29 20:14">
+<yml_catalog date="2026-12-30 01:52">
   <shop>
     <offers>
       <offer id="1018100" available="true">
@@ -6286,7 +6286,7 @@
         <price>649.02</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="056350" available="true">
+      <offer id="056350" available="false">
         <vendorCode>056350</vendorCode>
         <price>4971.54</price>
         <currencyId>UAH</currencyId>
@@ -9012,7 +9012,7 @@
         <price>227.1</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="A954" available="true">
+      <offer id="A954" available="false">
         <vendorCode>A954</vendorCode>
         <price>123.84</price>
         <currencyId>UAH</currencyId>
@@ -9317,7 +9317,7 @@
         <price>657.3</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="AD057/F" available="true">
+      <offer id="AD057/F" available="false">
         <vendorCode>AD057/F</vendorCode>
         <price>463.62</price>
         <currencyId>UAH</currencyId>
@@ -9347,7 +9347,7 @@
         <price>184.2</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="B153" available="true">
+      <offer id="B153" available="false">
         <vendorCode>B153</vendorCode>
         <price>379.5</price>
         <currencyId>UAH</currencyId>
@@ -9372,7 +9372,7 @@
         <price>109.56</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="A952/D" available="true">
+      <offer id="A952/D" available="false">
         <vendorCode>A952/D</vendorCode>
         <price>284.22</price>
         <currencyId>UAH</currencyId>
@@ -11990,7 +11990,7 @@
         <price>170.76</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="EU133" available="false">
+      <offer id="EU133" available="true">
         <vendorCode>EU133</vendorCode>
         <price>808.26</price>
         <currencyId>UAH</currencyId>
