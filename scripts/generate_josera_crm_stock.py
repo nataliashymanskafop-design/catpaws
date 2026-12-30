@@ -52,6 +52,13 @@ def build_feed(state, catalog, purchase_prices):
         purchase = purchase_prices.get(base)
         weight = next((p.text for p in offer.findall("param") if p.get("name") == "Вага"), None)
         pack = pack_weight(weight)
+        # The catalog can store a bundle's total weight (4.5 kg) while its
+        # name retains the unit/count (900 g * 5). Accept that representation
+        # only when the two weights agree exactly.
+        named_pack = pack_weight(names[sku])
+        if (pack and pack[1] == 1 and named_pack and named_pack[1] > 1
+                and abs(pack[0] - named_pack[0] * named_pack[1]) <= 1):
+            pack = named_pack
         if not purchase or not pack or abs(pack[0] - Decimal(purchase["unit_grams"])) > 1:
             raise RuntimeError(f"Unmatched Josera purchase price or unit size: {sku}")
         cost = Decimal(purchase["unit_cost"])
