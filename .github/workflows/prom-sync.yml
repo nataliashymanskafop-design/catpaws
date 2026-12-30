@@ -9,6 +9,8 @@ on:
       - scripts/test_discontinued_products.py
       - scripts/generate_prom_update_feed.py
       - scripts/test_prom_sync.py
+      - scripts/petimpex_retail_units.py
+      - data/petimpex-skus.txt
       - scripts/manual_availability.py
       - scripts/mono_black_friday.py
       - scripts/test_mono_black_friday.py
