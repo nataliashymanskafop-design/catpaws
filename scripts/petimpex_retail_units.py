@@ -4,6 +4,10 @@ from decimal import Decimal
 from normalize_feed_prices import normalize_price
 
 RETAIL_PACKS = {
+    "EU842-4": {"component":"EU842","units":4,"name":"Ласощі для котів INABA \"CIAO Stew\" шматочки в пюре тушкована курка, 40 г × 4 шт"},
+    "EU844-4": {"component":"EU844","units":4,"name":"Ласощі для котів INABA \"CIAO Stew\" шматочки в пюре тушкована курка з морським гребінцем, 40 г × 4 шт"},
+    "EU843-4": {"component":"EU843","units":4,"name":"Ласощі для котів INABA \"CIAO Stew\" шматочки в пюре тушкована курка з лососем, 40 г × 4 шт"},
+    "EU841-4": {"component":"EU841","units":4,"name":"Ласощі для котів INABA \"CIAO Stew\" шматочки в пюре тушкована курка з тунцем, 40 г × 4 шт"},
     "720474 - 142 - 6": {
         "component": "720474 - 142", "units": 6,
         "name": "Набір вологого корму MERA VITAL Skin Control для дорослих собак при дерматозах та надмірному випаданні шерсті, 6 × 400 г",
