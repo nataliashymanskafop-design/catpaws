@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-30 14:55">
+<yml_catalog date="2026-12-30 17:54">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -551,14 +551,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK24628" available="true">
+      <offer id="KIK24628" available="false">
         <name>Вологий корм для дорослих собак всіх порід з ягнятиною Nature's Protection Adult Lamb 400г</name>
         <vendorCode>KIK24628</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
-        <stock>10</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="KIK24629" available="true">
         <name>Вологий корм для дорослих собак всіх порід з телятиною Nature's Protection Adult Veal 400г</name>
@@ -610,8 +610,8 @@
         <vendorCode>KIK24634</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>60</quantity_in_stock>
-        <stock>60</stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIK24635" available="true">
@@ -1960,8 +1960,8 @@
         <vendorCode>NPS45729</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45730" available="true">
@@ -2851,8 +2851,8 @@
         <vendorCode>NPSC47234</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
-        <stock>20</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="NPSC47235" available="true">
@@ -4295,14 +4295,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="TPLRAN70381" available="true">
+      <offer id="TPLRAN70381" available="false">
         <name>Рушник круглий для домашніх тварин з мікрофібри Tauro Pro Line, рожевий із блакитними деталями та китицями, 150×150 см</name>
         <vendorCode>TPLRAN70381</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="TPLRAN70402" available="false">
         <name>Рушник високопоглинальний для домашніх тварин з мікрофібри Tauro Pro Line, принт «австралійські вівчарки», 80×160 см</name>
