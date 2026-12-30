@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:55:27Z",
+  "updatedAt": "2026-12-30T20:04:21Z",
   "total": 2418,
   "data": [
     {
@@ -1015,11 +1015,11 @@
       "price": 3126,
       "old_price": null,
       "availability": true,
-      "stock": 17,
+      "stock": 16,
       "warehouses": [
         {
           "id": "HOME_FOOD",
-          "stock": 17
+          "stock": 16
         }
       ],
       "warranty_type": "no",
@@ -9498,12 +9498,12 @@
       "code": "NPSCVET47581",
       "price": 6339,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -14315,11 +14315,11 @@
       "price": 585,
       "old_price": null,
       "availability": true,
-      "stock": 20,
+      "stock": 19,
       "warehouses": [
         {
           "id": "DOMS",
-          "stock": 20
+          "stock": 19
         }
       ],
       "warranty_type": "no",
@@ -19383,11 +19383,11 @@
       "price": 229,
       "old_price": null,
       "availability": true,
-      "stock": 40,
+      "stock": 50,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 40
+          "stock": 50
         }
       ],
       "warranty_type": "no",
@@ -22855,11 +22855,11 @@
       "price": 107,
       "old_price": null,
       "availability": true,
-      "stock": 15,
+      "stock": 25,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 15
+          "stock": 25
         }
       ],
       "warranty_type": "no",
@@ -23163,11 +23163,11 @@
       "price": 112,
       "old_price": null,
       "availability": true,
-      "stock": 16,
+      "stock": 50,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 16
+          "stock": 50
         }
       ],
       "warranty_type": "no",
@@ -34391,11 +34391,11 @@
       "price": 157,
       "old_price": null,
       "availability": true,
-      "stock": 45,
+      "stock": 50,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 45
+          "stock": 50
         }
       ],
       "warranty_type": "no",
@@ -34783,11 +34783,11 @@
       "price": 606,
       "old_price": null,
       "availability": true,
-      "stock": 8,
+      "stock": 3,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 8
+          "stock": 3
         }
       ],
       "warranty_type": "no",
