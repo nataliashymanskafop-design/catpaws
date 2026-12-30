@@ -95,7 +95,8 @@ def build_feed(state, catalog, purchase_prices):
         etree.SubElement(offer, "vendorCode").text = sku
         etree.SubElement(offer, "name").text = names[sku]
         etree.SubElement(offer, "quantity_in_stock").text = str(quantity)
-        etree.SubElement(offer, "price").text = sale_prices.get(sku, prices[sku])
+        # CRM uses supplier regular prices; additional/promotional discounts are removed.
+        etree.SubElement(offer, "price").text = prices[sku]
         # Equal price/oldprice explicitly clears a discount after a promotion ends.
         etree.SubElement(offer, "oldprice").text = prices[sku]
         etree.SubElement(offer, "currencyId").text = "UAH"
