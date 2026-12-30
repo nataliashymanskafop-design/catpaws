@@ -24,6 +24,7 @@ on:
       - scripts/test_petimpex_site_stock.py
       - scripts/normalize_feed_prices.py
       - scripts/generate_petimpex_catalog.py
+      - data/petimpex-skus.txt
       - scripts/petimpex_retail_units.py
       - scripts/test_petimpex_retail_units.py
       - scripts/generate_terravet_stock.py
