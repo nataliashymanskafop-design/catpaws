@@ -216,6 +216,12 @@ def get_days_to_dispatch(
     warehouse_id=None,
 ):
     now = datetime.now(ZoneInfo("Europe/Kyiv"))
+    # Confirmed 30 December: all CatPaws locations resume on 4 January.
+    # Calendar-day lead time decreases daily and expires on reopening.
+    holiday_start = datetime(2026, 12, 30, tzinfo=now.tzinfo)
+    holiday_end = datetime(2027, 1, 4, tzinfo=now.tzinfo)
+    if holiday_start <= now < holiday_end:
+        return (holiday_end.date() - now.date()).days
     # Confirmed 23 December: DOMS orders after 15:00 ship on 28 December.
     # This dated exception supersedes the earlier Christmas 24 December plan.
     # Count calendar days so the lead time decreases and expires automatically.
