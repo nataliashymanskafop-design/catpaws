@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-30 11:18">
+<yml_catalog date="2026-12-30 14:04">
   <shop>
     <offers>
       <offer id="1018100" available="true">
         <vendorCode>1018100</vendorCode>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
       </offer>
       <offer id="3028004" available="true">
         <vendorCode>3028004</vendorCode>
@@ -279,7 +279,7 @@
       </offer>
       <offer id="3118110" available="true">
         <vendorCode>3118110</vendorCode>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
       </offer>
       <offer id="50014710р" available="true">
         <vendorCode>50014710р</vendorCode>
@@ -1453,7 +1453,7 @@
       </offer>
       <offer id="KIK24628" available="true">
         <vendorCode>KIK24628</vendorCode>
-        <quantity_in_stock>40</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
       </offer>
       <offer id="TPL63792" available="true">
         <vendorCode>TPL63792</vendorCode>
@@ -2318,9 +2318,9 @@
         <vendorCode>UNINPSC70011</vendorCode>
         <quantity_in_stock>40</quantity_in_stock>
       </offer>
-      <offer id="UNINPSC70010" available="true">
+      <offer id="UNINPSC70010" available="false">
         <vendorCode>UNINPSC70010</vendorCode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="UNINPSC63999" available="true">
         <vendorCode>UNINPSC63999</vendorCode>
@@ -2430,7 +2430,7 @@
       </offer>
       <offer id="50011945" available="true">
         <vendorCode>50011945</vendorCode>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <price>2385.00</price>
         <currencyId>UAH</currencyId>
       </offer>
@@ -3186,11 +3186,11 @@
       </offer>
       <offer id="ЗС000295" available="true">
         <vendorCode>ЗС000295</vendorCode>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>48</quantity_in_stock>
       </offer>
       <offer id="ЗС000298" available="true">
         <vendorCode>ЗС000298</vendorCode>
-        <quantity_in_stock>48</quantity_in_stock>
+        <quantity_in_stock>46</quantity_in_stock>
       </offer>
       <offer id="ЗС000297" available="true">
         <vendorCode>ЗС000297</vendorCode>
@@ -3688,7 +3688,7 @@
       </offer>
       <offer id="7000019" available="true">
         <vendorCode>7000019</vendorCode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>11</quantity_in_stock>
       </offer>
       <offer id="7010017_box" available="true">
         <vendorCode>7010017_box</vendorCode>
@@ -4069,7 +4069,7 @@
       </offer>
       <offer id="ЗС000329" available="true">
         <vendorCode>ЗС000329</vendorCode>
-        <quantity_in_stock>46</quantity_in_stock>
+        <quantity_in_stock>45</quantity_in_stock>
       </offer>
       <offer id="ЗС000330" available="true">
         <vendorCode>ЗС000330</vendorCode>
@@ -4191,9 +4191,9 @@
         <vendorCode>ЗС000252</vendorCode>
         <quantity_in_stock>50</quantity_in_stock>
       </offer>
-      <offer id="ЗС000453" available="true">
+      <offer id="ЗС000453" available="false">
         <vendorCode>ЗС000453</vendorCode>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
       </offer>
       <offer id="ЗС000452" available="true">
         <vendorCode>ЗС000452</vendorCode>
@@ -4309,7 +4309,7 @@
       </offer>
       <offer id="ЗС000432" available="true">
         <vendorCode>ЗС000432</vendorCode>
-        <quantity_in_stock>34</quantity_in_stock>
+        <quantity_in_stock>33</quantity_in_stock>
       </offer>
       <offer id="ЗС000433" available="true">
         <vendorCode>ЗС000433</vendorCode>
@@ -4979,7 +4979,7 @@
       </offer>
       <offer id="ЗС000490" available="true">
         <vendorCode>ЗС000490</vendorCode>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
       </offer>
       <offer id="ЗС000492" available="true">
         <vendorCode>ЗС000492</vendorCode>
@@ -5182,7 +5182,7 @@
       </offer>
       <offer id="ЗС000521" available="true">
         <vendorCode>ЗС000521</vendorCode>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
       </offer>
       <offer id="NPS48483" available="true">
         <vendorCode>NPS48483</vendorCode>
@@ -5314,7 +5314,7 @@
       </offer>
       <offer id="ЗС000522" available="true">
         <vendorCode>ЗС000522</vendorCode>
-        <quantity_in_stock>50</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
       </offer>
       <offer id="50009986" available="false">
         <vendorCode>50009986</vendorCode>

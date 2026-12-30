@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-30 11:17">
+<yml_catalog date="2026-12-30 14:03">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -556,8 +556,8 @@
         <vendorCode>KIK24628</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>40</quantity_in_stock>
-        <stock>40</stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIK24629" available="true">
@@ -4421,14 +4421,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="UNINPSC70010" available="true">
+      <offer id="UNINPSC70010" available="false">
         <name>NATURE'S PROTECTION SUPERIOR CARE White Dogs Adult All Breeds with Tuna, вологий корм з тунцем для дорослих білошерстих собак усіх порід, 70 г у пакетику</name>
         <vendorCode>UNINPSC70010</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
-        <in_stock>1</in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
+        <stock>0</stock>
+        <in_stock>0</in_stock>
       </offer>
       <offer id="UNINPSC70011" available="true">
         <name>NATURE'S PROTECTION SUPERIOR CARE Red Coat Adult All Breed Dogs with Tuna, вологий корм з тунцем для дорослих собак усіх порід, 70 г у пакетику</name>
