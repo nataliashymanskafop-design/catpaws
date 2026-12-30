@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:41:36Z",
+  "updatedAt": "2026-12-30T09:18:31Z",
   "total": 2418,
   "data": [
     {
@@ -10171,11 +10171,11 @@
       "price": 885,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 5
         }
       ],
       "warranty_type": "no",
@@ -13475,11 +13475,11 @@
       "price": 413,
       "old_price": null,
       "availability": true,
-      "stock": 28,
+      "stock": 27,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 28
+          "stock": 27
         }
       ],
       "warranty_type": "no",
@@ -19187,11 +19187,11 @@
       "price": 131,
       "old_price": null,
       "availability": true,
-      "stock": 34,
+      "stock": 32,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 34
+          "stock": 32
         }
       ],
       "warranty_type": "no",
@@ -19299,11 +19299,11 @@
       "price": 229,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 48,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 50
+          "stock": 48
         }
       ],
       "warranty_type": "no",
@@ -22855,11 +22855,11 @@
       "price": 107,
       "old_price": null,
       "availability": true,
-      "stock": 16,
+      "stock": 15,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 16
+          "stock": 15
         }
       ],
       "warranty_type": "no",
@@ -34363,11 +34363,11 @@
       "price": 244,
       "old_price": null,
       "availability": true,
-      "stock": 21,
+      "stock": 20,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 21
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -34783,11 +34783,11 @@
       "price": 526,
       "old_price": null,
       "availability": true,
-      "stock": 13,
+      "stock": 11,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 13
+          "stock": 11
         }
       ],
       "warranty_type": "no",
@@ -34867,11 +34867,11 @@
       "price": 412,
       "old_price": null,
       "availability": true,
-      "stock": 35,
+      "stock": 34,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 35
+          "stock": 34
         }
       ],
       "warranty_type": "no",
@@ -34895,11 +34895,11 @@
       "price": 589,
       "old_price": null,
       "availability": true,
-      "stock": 36,
+      "stock": 35,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 36
+          "stock": 35
         }
       ],
       "warranty_type": "no",
@@ -40663,11 +40663,11 @@
       "price": 564,
       "old_price": null,
       "availability": true,
-      "stock": 35,
+      "stock": 34,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 35
+          "stock": 34
         }
       ],
       "warranty_type": "no",
@@ -40691,11 +40691,11 @@
       "price": 525,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 4,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 5
+          "stock": 4
         }
       ],
       "warranty_type": "no",
@@ -40719,11 +40719,11 @@
       "price": 544,
       "old_price": null,
       "availability": true,
-      "stock": 36,
+      "stock": 35,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 36
+          "stock": 35
         }
       ],
       "warranty_type": "no",
@@ -57238,12 +57238,12 @@
       "code": "4773",
       "price": 1519,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -57266,12 +57266,12 @@
       "code": "4774",
       "price": 4167,
       "old_price": null,
-      "availability": true,
-      "stock": 2,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "DARWIN",
-          "stock": 2
+          "stock": 0
         }
       ],
       "warranty_type": "no",
