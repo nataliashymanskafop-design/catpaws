@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-31 10:20">
+<yml_catalog date="2026-12-31 18:38">
   <shop>
     <name>CatPaws Kormax stock</name>
     <company>CatPaws</company>
@@ -610,8 +610,8 @@
         <vendorCode>KIK24634</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>60</quantity_in_stock>
+        <stock>60</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="KIK24635" available="true">
@@ -695,14 +695,14 @@
         <stock>40</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIK45093" available="false">
+      <offer id="KIK45093" available="true">
         <name>Вологий корм для дорослих собак всіх порід з дичиною Nature's Protection Adult Game 400г</name>
         <vendorCode>KIK45093</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>40</quantity_in_stock>
+        <stock>40</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="KIK45094" available="true">
         <name>Вологий корм для дорослих собак всіх порід з дичиною Nature's Protection Adult Game 800г</name>
@@ -857,14 +857,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="KIKNPLF63358" available="false">
+      <offer id="KIKNPLF63358" available="true">
         <name>Суп для стерилізованих котів з лососем NP Lifestyle Sterilised Salmon, 140мл</name>
         <vendorCode>KIKNPLF63358</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="KIKNPLF63359" available="true">
         <name>Суп для котів з чутливим травленням, з тунцем NP Lifestyle Sensitive Digestion, 140мл</name>
@@ -1370,23 +1370,23 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="NPB46051" available="false">
+      <offer id="NPB46051" available="true">
         <name>Сухий корм для дорослих котів великих порід Nature's Protection Large cat 18кг</name>
         <vendorCode>NPB46051</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
-      <offer id="NPB46244" available="false">
+      <offer id="NPB46244" available="true">
         <name>Сухий корм для дорослих собак великих порід з ягням Nature's Protection Lamb Adult Maxi Breeds 18 кг</name>
         <vendorCode>NPB46244</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPB46245" available="true">
         <name>Сухий корм для дорослих собак малих порід з ягнятиною Mini Adult Lamb Small Breeds 18кг</name>
@@ -1946,14 +1946,14 @@
         <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS45728" available="false">
+      <offer id="NPS45728" available="true">
         <name>Сухий корм для цуценят великих порід Maxi Junior Large Breeds 4кг</name>
         <vendorCode>NPS45728</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45729" available="true">
         <name>Сухий корм для цуценят великих порід Maxi Junior Large Breeds 12кг</name>
@@ -2324,14 +2324,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="NPS45771" available="false">
+      <offer id="NPS45771" available="true">
         <name>Сухий корм для дорослих стерилізованих котів та кішок для профілактики та лікування СКХ Nature's Protection Urinary Formula-S 7кг</name>
         <vendorCode>NPS45771</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="NPS45772" available="false">
         <name>Сухий корм для зростаючих кошенят після стерилізації Sterilised Junior Poultry with krill 400г</name>
@@ -3359,14 +3359,14 @@
         <stock>0</stock>
         <in_stock>0</in_stock>
       </offer>
-      <offer id="SNK46102" available="false">
+      <offer id="SNK46102" available="true">
         <name>Ласощі для собак, смужки з курки з кунжутом, Nature's Protection snack for dogs chicken strips with sesame, 75г</name>
         <vendorCode>SNK46102</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="SNK46103" available="true">
         <name>Ласощі для собак, снеки з качки, Nature's Protection snack for dogs duck breast meat, 75г</name>
@@ -3512,14 +3512,14 @@
         <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="SNK46143" available="false">
+      <offer id="SNK46143" available="true">
         <name>Ласощі для собак, скибочки качки з морською капустою, Nature's Protection Lifestyle snack for dogs soft duck dices with seaweed, 75г</name>
         <vendorCode>SNK46143</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="SNK46144" available="true">
         <name>Ласощі для собак, скибочки кролятини з насінням Чіа, Nature's Protection Lifestyle snack for dogs soft rabbit dices with chia seeds, 75г</name>
@@ -3607,8 +3607,8 @@
         <vendorCode>TPL47282</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="TPL47408" available="true">
@@ -3634,18 +3634,18 @@
         <vendorCode>TPL47410</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL47411" available="false">
+      <offer id="TPL47411" available="true">
         <name>Еліксир для стимуляціії росту шерсті у собак і котів Tauro Pro Line Energizing Hair Elixir № 4, 30ml</name>
         <vendorCode>TPL47411</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
+        <stock>5</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL47414" available="true">
         <name>Масло для ухода за шерстью собак и котов Tauro Pro Line Pure Nature Magic Coat Oil</name>
@@ -3683,14 +3683,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63397" available="false">
+      <offer id="TPL63397" available="true">
         <name>Рушник для домашніх тварин з мікрофібри Tauro Pro Line, purple 60*90 cм</name>
         <vendorCode>TPL63397</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63398" available="true">
         <name>Рушник для домашніх тварин з мікрофібри Tauro Pro Line, grey 80*120 cм</name>
@@ -3764,14 +3764,14 @@
         <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63586" available="false">
+      <offer id="TPL63586" available="true">
         <name>Маска для надання об'єму шерсті собак і котів TAURO PRO LINE Ultra Natural Care Volume Boost Mask, 1000 мл</name>
         <vendorCode>TPL63586</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63587" available="true">
         <name>Маска для надання об'єму шерсті собак і котів TAURO PRO LINE Ultra Natural Care Volume Boost Mask, 3785 мл</name>
@@ -3782,32 +3782,32 @@
         <stock>5</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63588" available="false">
+      <offer id="TPL63588" available="true">
         <name>Незмивний спрей-кондиціонер для надання об'єму шерсті собак і котів TAURO PRO LINE Ultra Natural Care Volume Boost Leave - In Conditionier, 250 мл</name>
         <vendorCode>TPL63588</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63589" available="true">
         <name>Шампунь для глибокого очищення шкіри та шерсті собак і котів TAURO PRO LINE Ultra Natural Care Deep Clean Shampoo, 400 мл</name>
         <vendorCode>TPL63589</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63590" available="false">
+      <offer id="TPL63590" available="true">
         <name>Шампунь для глибокого очищення шкіри та шерсті собак і котів TAURO PRO LINE Ultra Natural Care Deep Clean Shampoo, 1000 мл</name>
         <vendorCode>TPL63590</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63592" available="true">
         <name>Інтенсивно зволожуючий шампунь для шерсті та шкіри собак та котів TAURO PRO LINE Ultra Natural Care Intense Hydrate Shampoo, 400 мл</name>
@@ -3895,8 +3895,8 @@
         <vendorCode>TPL63602</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63604" available="true">
@@ -4003,18 +4003,18 @@
         <vendorCode>TPL63616</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63617" available="false">
+      <offer id="TPL63617" available="true">
         <name>Шампунь для глибокого очищення шерсті та шкіри собак і котів білого, світлого забарвлення TAURO PRO LINE Ultra Natural Care, 3785 мл</name>
         <vendorCode>TPL63617</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63618" available="true">
         <name>Інтенсивно зволожуючий шампунь для шерсті та шкіри собак і котів білого, світлого забарвлення TAURO PRO LINE Ultra Natural Care, 400 мл</name>
@@ -4111,8 +4111,8 @@
         <vendorCode>TPL63689</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
-        <stock>5</stock>
+        <quantity_in_stock>20</quantity_in_stock>
+        <stock>20</stock>
         <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63690" available="true">
@@ -4178,14 +4178,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="TPL63794" available="false">
+      <offer id="TPL63794" available="true">
         <name>Кондиціонер для відновлення шерсті собак та котів Tauro Pro Line Pure Nature Magic-Plex, 400 ml</name>
         <vendorCode>TPL63794</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
+        <stock>10</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="TPL63795" available="true">
         <name>Зволожуючий шампунь для собак та котів Tauro Pro Line Pure Nature 5in1, 400 ml</name>
@@ -4349,14 +4349,14 @@
         <stock>10</stock>
         <in_stock>1</in_stock>
       </offer>
-      <offer id="UNINPSC63749" available="false">
+      <offer id="UNINPSC63749" available="true">
         <name>NATURE'S PROTECTION SUPERIOR CARE Skin and Coat Adult Cats All Breeds with Tuna and Shrimps, вологий корм з тунцем та креветками для догляду за шкірою та шерстю дорослих котів усіх порід, 70 г, у пакетику</name>
         <vendorCode>UNINPSC63749</vendorCode>
         <currencyId>UAH</currencyId>
         <categoryId>1</categoryId>
-        <quantity_in_stock>0</quantity_in_stock>
-        <stock>0</stock>
-        <in_stock>0</in_stock>
+        <quantity_in_stock>60</quantity_in_stock>
+        <stock>60</stock>
+        <in_stock>1</in_stock>
       </offer>
       <offer id="UNINPSC63750" available="true">
         <name>Вологий корм Nature's Protection Superior Care для стерилізованих дорослих котів усіх порід, шматочки у соусі з тунцем, 70 г</name>

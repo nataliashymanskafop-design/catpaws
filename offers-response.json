@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:21:12Z",
+  "updatedAt": "2026-12-31T16:40:41Z",
   "total": 2418,
   "data": [
     {
@@ -2863,11 +2863,11 @@
       "price": 281,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 60,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 60
         }
       ],
       "warranty_type": "no",
@@ -5803,11 +5803,11 @@
       "price": 1237,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -7007,11 +7007,11 @@
       "price": 1039,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -9555,11 +9555,11 @@
       "price": 919,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -9807,11 +9807,11 @@
       "price": 1326,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -10143,11 +10143,11 @@
       "price": 885,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -23638,12 +23638,12 @@
       "code": "50014841",
       "price": 311,
       "old_price": null,
-      "availability": true,
-      "stock": 18,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 18
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -23666,12 +23666,12 @@
       "code": "50014841p",
       "price": 1557,
       "old_price": null,
-      "availability": true,
-      "stock": 3,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -50771,11 +50771,11 @@
       "price": 750,
       "old_price": null,
       "availability": true,
-      "stock": 5,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -54662,12 +54662,12 @@
       "code": "NPS45728",
       "price": 1507,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -54886,12 +54886,12 @@
       "code": "KIKNPLF63358",
       "price": 127,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -55026,12 +55026,12 @@
       "code": "SNK46102",
       "price": 165,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -55054,12 +55054,12 @@
       "code": "SNK46143",
       "price": 168,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -55138,12 +55138,12 @@
       "code": "NPB46051",
       "price": 7378,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -55194,12 +55194,12 @@
       "code": "NPS45771",
       "price": 3094,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -55222,12 +55222,12 @@
       "code": "TPL47411",
       "price": 1372,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 5
         }
       ],
       "warranty_type": "no",
@@ -55250,12 +55250,12 @@
       "code": "TPL63794",
       "price": 890,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -55334,12 +55334,12 @@
       "code": "KIK45093",
       "price": 273,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 40,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 40
         }
       ],
       "warranty_type": "no",
@@ -55670,12 +55670,12 @@
       "code": "TPL63588",
       "price": 713,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -55698,12 +55698,12 @@
       "code": "TPL63617",
       "price": 3011,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -55726,12 +55726,12 @@
       "code": "TPL63586",
       "price": 1693,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -55754,12 +55754,12 @@
       "code": "TPL63590",
       "price": 1326,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 10,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 10
         }
       ],
       "warranty_type": "no",
@@ -56174,12 +56174,12 @@
       "code": "UNINPSC63749",
       "price": 89,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 60,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 60
         }
       ],
       "warranty_type": "no",
@@ -56258,12 +56258,12 @@
       "code": "TPL63397",
       "price": 776,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
@@ -59002,12 +59002,12 @@
       "code": "NPB46244",
       "price": 5324,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 20,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 0
+          "stock": 20
         }
       ],
       "warranty_type": "no",
