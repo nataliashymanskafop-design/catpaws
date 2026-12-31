@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:14:30Z",
+  "updatedAt": "2026-12-31T08:21:12Z",
   "total": 2418,
   "data": [
     {
@@ -4627,11 +4627,11 @@
       "price": 2313,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 5
         }
       ],
       "warranty_type": "no",
@@ -9336,34 +9336,6 @@
         {
           "id": "KORMAX",
           "stock": 40
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "KIK24628",
-      "price": 232,
-      "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "KORMAX",
-          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -14563,34 +14535,6 @@
       "manufacture": null
     },
     {
-      "code": "UNINPSC70010",
-      "price": 89,
-      "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "KORMAX",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
       "code": "UNINPSC63999",
       "price": 89,
       "old_price": null,
@@ -19018,12 +18962,12 @@
       "code": "NPSC47595",
       "price": 5169,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -19075,11 +19019,11 @@
       "price": 136,
       "old_price": null,
       "availability": true,
-      "stock": 26,
+      "stock": 36,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 26
+          "stock": 36
         }
       ],
       "warranty_type": "no",
@@ -19187,11 +19131,11 @@
       "price": 131,
       "old_price": null,
       "availability": true,
-      "stock": 32,
+      "stock": 42,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 32
+          "stock": 42
         }
       ],
       "warranty_type": "no",
@@ -19243,11 +19187,11 @@
       "price": 248,
       "old_price": null,
       "availability": true,
-      "stock": 37,
+      "stock": 50,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 37
+          "stock": 50
         }
       ],
       "warranty_type": "no",
@@ -34419,11 +34363,11 @@
       "price": 157,
       "old_price": null,
       "availability": true,
-      "stock": 50,
+      "stock": 49,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 50
+          "stock": 49
         }
       ],
       "warranty_type": "no",
@@ -43767,34 +43711,6 @@
       "manufacture": null
     },
     {
-      "code": "1579",
-      "price": 1025,
-      "old_price": 1281,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
       "code": "1487",
       "price": 1281,
       "old_price": null,
@@ -44579,34 +44495,6 @@
       "manufacture": null
     },
     {
-      "code": "9095",
-      "price": 732,
-      "old_price": 916,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
       "code": "4609 H270100",
       "price": 801,
       "old_price": null,
@@ -45086,34 +44974,6 @@
       "code": "9505",
       "price": 854,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "8089",
-      "price": 1192,
-      "old_price": 1491,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -45954,34 +45814,6 @@
       "code": "9789",
       "price": 2713,
       "old_price": 3391,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "9132",
-      "price": 1575,
-      "old_price": 1969,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -50991,34 +50823,6 @@
       "manufacture": null
     },
     {
-      "code": "TPLRAN70381",
-      "price": 2099,
-      "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "KORMAX",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
       "code": "JOY63236",
       "price": 473,
       "old_price": null,
@@ -52055,62 +51859,6 @@
       "manufacture": null
     },
     {
-      "code": "95017",
-      "price": 247,
-      "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "95017-6",
-      "price": 1259,
-      "old_price": 1481,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
       "code": "95013",
       "price": 129,
       "old_price": null,
@@ -52254,62 +52002,6 @@
       "code": "95010-6",
       "price": 775,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "95016",
-      "price": 142,
-      "old_price": null,
-      "availability": false,
-      "stock": 0,
-      "warehouses": [
-        {
-          "id": "SUPPLIER",
-          "stock": 0
-        }
-      ],
-      "warranty_type": "no",
-      "warranty_period": 0,
-      "max_pay_in_parts": 6,
-      "days_to_dispatch": 4,
-      "delivery_methods": [
-        {
-          "method": "nova-post:branch",
-          "price": 0
-        },
-        {
-          "method": "courier:nova-post",
-          "price": 0
-        }
-      ],
-      "manufacture": null
-    },
-    {
-      "code": "95016-6",
-      "price": 725,
-      "old_price": 853,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -53151,11 +52843,11 @@
       "price": 112,
       "old_price": null,
       "availability": true,
-      "stock": 17,
+      "stock": 32,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 17
+          "stock": 32
         }
       ],
       "warranty_type": "no",
@@ -55779,6 +55471,34 @@
       "manufacture": null
     },
     {
+      "code": "KIK24628",
+      "price": 232,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "KIK24632",
       "price": 386,
       "old_price": null,
@@ -56403,6 +56123,34 @@
       "warehouses": [
         {
           "id": "HOME_FOOD",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "UNINPSC70010",
+      "price": 89,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "KORMAX",
           "stock": 0
         }
       ],
@@ -63703,6 +63451,34 @@
       "manufacture": null
     },
     {
+      "code": "1579",
+      "price": 1025,
+      "old_price": 1281,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "1500",
       "price": 888,
       "old_price": null,
@@ -63955,6 +63731,34 @@
       "manufacture": null
     },
     {
+      "code": "9095",
+      "price": 732,
+      "old_price": 916,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "8951",
       "price": 7682,
       "old_price": null,
@@ -64014,6 +63818,34 @@
       "code": "664",
       "price": 6341,
       "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "8089",
+      "price": 1192,
+      "old_price": 1491,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -64574,6 +64406,34 @@
       "code": "5286",
       "price": 5828,
       "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "9132",
+      "price": 1575,
+      "old_price": 1969,
       "availability": false,
       "stock": 0,
       "warehouses": [
@@ -66167,6 +66027,34 @@
       "manufacture": null
     },
     {
+      "code": "TPLRAN70381",
+      "price": 2099,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "KORMAX",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "JOY63237",
       "price": 473,
       "old_price": null,
@@ -66895,6 +66783,62 @@
       "manufacture": null
     },
     {
+      "code": "95017",
+      "price": 247,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "95017-6",
+      "price": 1259,
+      "old_price": 1481,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
       "code": "95001",
       "price": 129,
       "old_price": null,
@@ -66982,6 +66926,62 @@
       "code": "95004-6",
       "price": 775,
       "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "95016",
+      "price": 142,
+      "old_price": null,
+      "availability": false,
+      "stock": 0,
+      "warehouses": [
+        {
+          "id": "SUPPLIER",
+          "stock": 0
+        }
+      ],
+      "warranty_type": "no",
+      "warranty_period": 0,
+      "max_pay_in_parts": 6,
+      "days_to_dispatch": 4,
+      "delivery_methods": [
+        {
+          "method": "nova-post:branch",
+          "price": 0
+        },
+        {
+          "method": "courier:nova-post",
+          "price": 0
+        }
+      ],
+      "manufacture": null
+    },
+    {
+      "code": "95016-6",
+      "price": 725,
+      "old_price": 853,
       "availability": false,
       "stock": 0,
       "warehouses": [
