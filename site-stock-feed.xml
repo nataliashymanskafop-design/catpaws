@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2027-01-01 13:40">
+<yml_catalog date="2027-01-01 21:28">
   <shop>
     <offers>
       <offer id="1018100" available="true">
@@ -5738,15 +5738,15 @@
         <vendorCode>50014957</vendorCode>
         <quantity_in_stock>0</quantity_in_stock>
       </offer>
-      <offer id="50014841" available="true">
+      <offer id="50014841" available="false">
         <vendorCode>50014841</vendorCode>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <price>311.40</price>
         <currencyId>UAH</currencyId>
       </offer>
-      <offer id="50014841p" available="true">
+      <offer id="50014841p" available="false">
         <vendorCode>50014841p</vendorCode>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <price>1557.00</price>
         <currencyId>UAH</currencyId>
       </offer>

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:29:57Z",
+  "updatedAt": "2027-01-01T19:28:44Z",
   "total": 2418,
   "data": [
     {
@@ -58106,12 +58106,12 @@
       "code": "50014841",
       "price": 311,
       "old_price": null,
-      "availability": true,
-      "stock": 20,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 20
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -58134,12 +58134,12 @@
       "code": "50014841p",
       "price": 1557,
       "old_price": null,
-      "availability": true,
-      "stock": 4,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "TERRAVET",
-          "stock": 4
+          "stock": 0
         }
       ],
       "warranty_type": "no",
