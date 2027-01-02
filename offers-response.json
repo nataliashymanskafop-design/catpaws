@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:55:27Z",
+  "updatedAt": "2027-01-02T15:06:59Z",
   "total": 2418,
   "data": [
     {
@@ -5382,12 +5382,12 @@
       "code": "KIK45604",
       "price": 368,
       "old_price": null,
-      "availability": true,
-      "stock": 5,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "no",
@@ -6279,11 +6279,11 @@
       "price": 2666,
       "old_price": null,
       "availability": true,
-      "stock": 10,
+      "stock": 5,
       "warehouses": [
         {
           "id": "KORMAX",
-          "stock": 10
+          "stock": 5
         }
       ],
       "warranty_type": "no",
